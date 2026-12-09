@@ -57,7 +57,7 @@ One or two sentences: as the requested length grows from 10 to 60 minutes, which
 For example: "The single-agent `c1-skills` loses more than `final` as lessons get longer, because one context writing a 60-minute lesson drifts from the plan, so its `teach_facts_correct` falls further from 10 to 60 minutes, and `final` wins more of the blind pairs at 60 minutes than at 10."
 It should be something you could be wrong about.
 
-TODO: your hypothesis.
+As the requested length grows I think the config that will lose more quality is c1 skills compared to final because the the longer the model runs on the context the more information it will be expected to produce for the tutor. A 10 minute length can quickly be able to identify lessons to discuss based on the plan however the 60 minute length will be required to contain more detail.
 
 ---
 
@@ -72,7 +72,7 @@ Across all three lengths there are nine pairs: 8 of 9 gives a p-value of about 0
 An objective measure, such as `teach_facts_correct` or the judge's level fit, gives three numbers per cell, and you can see a difference only when it is larger than the spread between the three runs.
 So choose a Δ that is large enough to matter and large enough for three runs to see.
 
-TODO: your primary measure and your Δ, with the reason.
+The primary measure I would choose is the teach_misconceptions_count. The delta of how large of a difference it would matter to a learner is 0.15 because this count determines how many known wrong ideas the lesson contains so if this value increases the student will be subjected to more incorrect information.
 
 ---
 
@@ -88,7 +88,7 @@ At least these:
 - **Cost against length:** tokens per minute of lesson for each config, and whether `final`'s overhead grows in step with length or faster.
   Say whether you divide by the minutes requested or by the estimated minutes.
 
-TODO: your measures, and how you compute each one.
+The measures I will report are the misconceptions count for each config at length 10 and length 60 minutes. The blind comparison will be against c1-skills and final. For a cell whose lessons miss their length, I will consider that to be a low length ratio that does not meet the minimum.For the cost against length I will divide by the minutes requested instead of the estimated minutes because there may be a chance that the estimated minutes the model comes up with are not accurate.
 
 ---
 
@@ -108,7 +108,7 @@ This is the default rule, and you can tighten it, but do not loosen it after you
 Then name the threats to validity you will report (lecture 22): blinding failures (your could-tell share at each length), judge bias toward longer outputs (lecture 24), the rough length estimate, and three runs per cell.
 Say which one worries you most for your hypothesis.
 
-TODO: confirm or tighten this rule, and name your threats to validity.
+I will confirm this rule as it, out of the three threats I think that judge bias towards the longer outputs will be the most impactful for my hypothesis.
 
 ---
 
