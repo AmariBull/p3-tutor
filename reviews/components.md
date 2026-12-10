@@ -44,3 +44,12 @@ An example of a finished entry:
 - With and without: reviews/c1-skills.md, Round 4 (without) and Round 5 (with)
 - Review: TODO
 - Kept in final: TODO
+
+### teach
+
+- Kind: skill
+- Step added: c1-skills
+- Purpose: TODO
+- With and without: no round rewrote it: teach ships in c0-baseline and is unchanged in configs/c1-skills/, so there is no with-and-without round; the baseline runs in bench/runs/c0-baseline/ show it as shipped
+- Review: TODO
+- Kept in final: TODO

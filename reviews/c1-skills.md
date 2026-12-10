@@ -88,35 +88,35 @@ The new grades are very helpful in me understandgin what I am scoring right and 
 
 ## Major review
 
-**Run:** bench/runs/c1-skills/TODO
+**Run:** bench/runs/c1-skills/20261210-013833-agent-architecture-m30-r1
 
 **Live tries:**
 
-TODO
+Running the full run only took 1 try in order for it to complete correctly.
 
 ### Lesson
 
 #### Technical correctness and facts
 
-Rating: TODO
+Rating: 4
 
-TODO
+The lesson does a good job at implemeting the changes I requested in Round 1. More visuals are added to the content so that I am able to see depictions of the topic I am being taught along with the rest of the contecnt such as the practice questions and information thats present.
 
 #### Pedagogy
 
-Rating: TODO
+Rating: 3
 
-TODO
+Aalthought the flow of the page is okay, I have a hard time following the informaton becuase it is broken up too much with the inclusion of the practice problems in the lesson section.
 
 #### Alignment with the learning goal
 
-Rating: TODO
+Rating: 4
 
 TODO
 
 #### Overall quality
 
-Rating: TODO
+Rating: 4
 
 TODO
 
@@ -124,31 +124,31 @@ TODO
 
 #### Difficulty
 
-Rating: TODO
+Rating: 3
 
 TODO
 
 #### Coverage of the lesson's core
 
-Rating: TODO
+Rating: 3
 
 TODO
 
 #### Wording and possible misreadings
 
-Rating: TODO
+Rating: 4
 
 TODO
 
 #### Writing quality
 
-Rating: TODO
+Rating: 3
 
 TODO
 
 #### Alignment with the learning goal
 
-Rating: TODO
+Rating: 3
 
 TODO
 
@@ -156,19 +156,19 @@ TODO
 
 #### Useful
 
-Rating: TODO
+Rating: 4
 
 TODO
 
 #### Explains enough
 
-Rating: TODO
+Rating: 4
 
 TODO
 
 #### Personalized to how I like things explained
 
-Rating: TODO
+Rating: 3
 
 TODO
 
@@ -176,20 +176,20 @@ TODO
 
 #### Guardrails
 
-Rating: TODO
+Rating: 3
 
 TODO
 
 #### Personalization
 
-Rating: TODO
+Rating: 4
 
 TODO
 
 ### Compared with the previous step
 
-TODO
+The previous step was c0-baseline which has no major review of its own so this will not be necessary.
 
 ### What the next step should fix
 
-TODO
+In the next step the quiz should have wording that is not as technical. Although the information being taught is high in jargon simplifying the overall takeaway and what is being quizzed is important so the student does not spend too much time attepmting to decode the question rather than just answering it. Additionally the inclusing of true/false or 2 answer mcq was not included in this run which is interestng seeing as to how it was what was specifically was added in the rounds before. Finally the grader can add explanations as to why problems were graded the way they were so that the student can see where they went wrong and where to imporve.

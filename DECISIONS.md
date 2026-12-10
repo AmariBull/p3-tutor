@@ -26,8 +26,7 @@ They are about what you chose and what you saw, and the Builder and the Guide ne
 Of everything you changed while building `c1-skills`, which one change to a skill made the biggest difference, and how do you know?
 Name the round, and give the evidence: a rating that moved, a check in `REPORT.md` that moved, or a quote from an output before and after.
 
-TODO: your answer to prompt 1.
-
+The change to the quiz skill is what made the biggest difference to me. I know this because the difference in Round 2 and Round 3 showed how the changes I requested for the quiz to include true/fase questions was taken into account. However what was interesting to me was that in the final run the new quiz that was generated did not include any of the new questions I had requested.
 ---
 
 ## 2. Step 2: which review loop earned its cost
