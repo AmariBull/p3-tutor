@@ -55,7 +55,7 @@ This round has improved the grading criteria. Now the grades provided reasons be
 
 ## Major review
 
-**Run:** bench/runs/c2-review/TODO
+**Run:** bench/runs/c2-review/20261210-030626-agent-architecture-m30-r1
 
 **Live tries:**
 
@@ -65,25 +65,25 @@ TODO
 
 #### Technical correctness and facts
 
-Rating: TODO
+Rating: 4
 
-TODO
+The language and tone being used in this run is much more digestable for the stundent while keeping the information and facts accurate to what is being taught.
 
 #### Pedagogy
 
-Rating: TODO
+Rating: 5
 
-TODO
+Since the complexity of the language has decreased the content being taught here feels much more understandable.
 
 #### Alignment with the learning goal
 
-Rating: TODO
+Rating: 4
 
 TODO
 
 #### Overall quality
 
-Rating: TODO
+Rating: 4
 
 TODO
 
@@ -91,31 +91,31 @@ TODO
 
 #### Difficulty
 
-Rating: TODO
+Rating: 4
 
 TODO
 
 #### Coverage of the lesson's core
 
-Rating: TODO
+Rating: 3
 
 TODO
 
 #### Wording and possible misreadings
 
-Rating: TODO
+Rating: 4
 
 TODO
 
 #### Writing quality
 
-Rating: TODO
+Rating: 4
 
 TODO
 
 #### Alignment with the learning goal
 
-Rating: TODO
+Rating: 4
 
 TODO
 
@@ -123,26 +123,26 @@ TODO
 
 #### Useful
 
-Rating: TODO
+Rating: 4
 
 TODO
 
 #### Explains enough
 
-Rating: TODO
+Rating: 4
 
 TODO
 
 #### Personalized to how I like things explained
 
-Rating: TODO
+Rating: 5
 
 TODO
 
 ### Compared with the previous step
 
-TODO
+Compared to c1 the reviews have made it so that the new lessons, quiz, and grades are much more understandable this time around. Additonally, usage during this run was much higher however that is to be expected. The number of facts appeared to remain the same along with the key arguments. 
 
 ### What the next step should fix
 
-TODO
+One of the quiz questions (p2) was marked as ambiguous because the language used in it can be interpreted in multiple ways. Moving forward this is something that could take a bit more review so that the students should not be confused while working through the quiz. The loops added up in terms of cost so whenit comes to comparing that against their perfromance I do not believe that they were necessary token wise. However, they were helpful in revising the process that is done for the student to learn the lesson and quiz.
