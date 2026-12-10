@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workflows, agents and who owns the control flow</title>
+<style>
+body{max-width:42rem;margin:0 auto;padding:1.5rem 1rem;font-family:Georgia,serif;line-height:1.55;color:#222;background:#faf8f4}
+h1{margin-bottom:.2rem}.meta{color:#555;margin-top:0}
+.card{background:#fff;border:1px solid #ddd;border-radius:8px;padding:1rem;margin:1rem 0}
+.tag{font:600 .8rem sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#8a5a00}
+.stem{margin:.4rem 0 .6rem}.opt{display:flex;gap:.5rem;padding:.3rem 0;cursor:pointer}
+.txt{width:100%;box-sizing:border-box;padding:.5rem;font-size:1rem}
+button{font-size:1rem;padding:.6rem 1.2rem;border:0;border-radius:6px;background:#8a5a00;color:#fff;cursor:pointer}
+#out{display:none;white-space:pre-wrap;background:#fff;border:1px solid #ddd;border-radius:8px;padding:1rem;margin-top:1rem;font-family:monospace}
+</style></head><body><main>
+<h1>Workflows, agents and who owns the control flow</h1>
+<p class="meta">Objective O4: Tell workflows and agents apart by who owns the control flow, and decide when a fixed workflow is the better choice.<br>6 items: 3 multiple choice, 1 true/false, 2 short answer.</p>
+
+<section class="card" data-id="q1" data-type="mcq"><div class="tag">1. Multiple choice</div><p class="stem">Two designs answer a student's question about a machine. Design A: the code always searches the manuals, hands the top pages to the model once, and returns what the model writes. Design B: the model is given a search tool and a calendar tool, and it decides which to call, how often, and when to stop. Which description is correct?</p>
+<label class="opt"><input type="radio" name="q1" value="a"> <span>Both are agents, because both of them call a language model and use tools</span></label>
+<label class="opt"><input type="radio" name="q1" value="b"> <span>A is a workflow and B is an agent, because they differ in who picks the steps</span></label>
+<label class="opt"><input type="radio" name="q1" value="c"> <span>A is an agent and B is a workflow, because A uses fewer model calls</span></label>
+<label class="opt"><input type="radio" name="q1" value="d"> <span>Both are workflows, because both of them are written as ordinary Python code</span></label></section>
+
+<section class="card" data-id="q2" data-type="mcq"><div class="tag">2. True/false</div><p class="stem">A system calls a language model three times in a row, and the order of those three calls is written in the program's code. This system is an agent.</p>
+<label class="opt"><input type="radio" name="q2" value="a"> <span>True</span></label>
+<label class="opt"><input type="radio" name="q2" value="b"> <span>False</span></label></section>
+
+<section class="card" data-id="q3" data-type="short"><div class="tag">3. Short answer</div><p class="stem">In a fixed workflow, what decides which step runs next?</p>
+<input type="text" name="q3" class="txt" autocomplete="off"></section>
+
+<section class="card" data-id="q4" data-type="mcq"><div class="tag">4. Multiple choice</div><p class="stem">Which part of the makerspace assistant is the strongest candidate for a fixed workflow rather than an agent?</p>
+<label class="opt"><input type="radio" name="q4" value="a"> <span>Diagnosing why a student's print keeps failing, using whichever manuals apply</span></label>
+<label class="opt"><input type="radio" name="q4" value="b"> <span>Planning a student's project and working out which machines it needs</span></label>
+<label class="opt"><input type="radio" name="q4" value="c"> <span>Booking a slot once the student has given a machine, a date and a time</span></label>
+<label class="opt"><input type="radio" name="q4" value="d"> <span>Handling any request a student types, whatever it turns out to be</span></label></section>
+
+<section class="card" data-id="q5" data-type="short"><div class="tag">5. Short answer</div><p class="stem">Complete the sentence in a few words: a fixed workflow is the better choice when the steps the task needs are ____ before the request arrives.</p>
+<input type="text" name="q5" class="txt" autocomplete="off"></section>
+
+<section class="card" data-id="q6" data-type="mcq"><div class="tag">6. Multiple choice</div><p class="stem">A teammate proposes making the whole assistant one agent, "because agents are more flexible." Your sponsor's model budget is small. Which reply is the strongest?</p>
+<label class="opt"><input type="radio" name="q6" value="a"> <span>Use fixed workflows for steps we already know, since each agent step costs a model call; keep an agent for open-ended parts</span></label>
+<label class="opt"><input type="radio" name="q6" value="b"> <span>Agree, because an agent is always more accurate than a workflow, and accuracy matters more than the cost per request</span></label>
+<label class="opt"><input type="radio" name="q6" value="c"> <span>Use fixed workflows everywhere, because a workflow can handle any request that a student might think of to ask</span></label>
+<label class="opt"><input type="radio" name="q6" value="d"> <span>Agree, because a workflow cannot call tools, so only an agent can check the calendar and book equipment</span></label></section>
+
+<button type="button" id="show">Show my answers</button>
+<div id="out"></div>
+</main>
+<script>
+document.getElementById('show').onclick=function(){
+  var lines=[];
+  document.querySelectorAll('.card').forEach(function(c){
+    var id=c.dataset.id,v='';
+    if(c.dataset.type==='mcq'){var r=c.querySelector('input:checked');v=r?r.value:'';}
+    else v=c.querySelector('input').value.trim();
+    lines.push(id+': '+v);
+  });
+  var o=document.getElementById('out');
+  o.style.display='block';
+  o.textContent=lines.join('\n')+'\n\nPaste these lines into the chat to have your answers graded.';
+};
+</script></body></html>

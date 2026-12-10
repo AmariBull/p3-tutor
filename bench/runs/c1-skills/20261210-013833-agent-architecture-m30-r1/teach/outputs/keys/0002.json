@@ -1,0 +1,32 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "a",
+      "rationale": "Each session starts with an empty transcript; the model's weights do not change from conversations and it keeps no hidden summary. The program re-sends the system prompt and tool descriptions on every call, so they are present. Anything else must be stored and loaded by the program."
+    },
+    {
+      "id": "q2",
+      "answer": "c",
+      "rationale": "The result is added to the transcript at call 2 and re-sent on every later call: calls 2, 3, 4, 5 and 6, which is five. It cannot be in the input of call 1, since it did not exist yet. Answering 1 or 2 treats results as read once; answering 6 forgets it only arrives at call 2."
+    },
+    {
+      "id": "q3",
+      "answer": "A full window is paid for on every call, and the model finds specific facts less reliably as the window fills, so retrieving only the relevant chunks is cheaper and works better.",
+      "accepted": ["it costs tokens on every call", "you pay for the whole window every call", "more tokens in context makes recall worse", "a bigger window costs more and the model recalls less accurately"],
+      "rationale": "Full credit for either cost (tokens billed on every call) or accuracy (recall declines as the window fills). Saying only that the window may be too small is wrong, since the proposal assumes it fits."
+    },
+    {
+      "id": "q4",
+      "answer": "d",
+      "rationale": "A manual is a document prepared in advance that the assistant must look up, which is what retrieval is for. The other options are things the agent learns or tracks during its work, so they suit notes."
+    },
+    {
+      "id": "q5",
+      "answer": "The chunk does not say which machine or material it applies to, so it may match the wrong question or be misleading; fix it by adding the machine name and section title to the chunk.",
+      "accepted": ["it lacks context; prepend the machine name and section heading to each chunk", "no machine named so wrong retrieval; add a title or context to each chunk"],
+      "rationale": "The problem is lost context: the chunk cannot be matched to the right machine or material. The cheap fix is to prepend the machine name and section title (the idea behind contextual retrieval). Full credit needs both a problem and a fix; only one is partial."
+    }
+  ]
+}

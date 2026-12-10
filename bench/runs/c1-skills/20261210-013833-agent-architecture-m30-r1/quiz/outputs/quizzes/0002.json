@@ -1,0 +1,65 @@
+{
+  "id": "0002",
+  "objective": "O4",
+  "title": "Workflows, agents and who owns the control flow",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Two designs answer a student's question about a machine. Design A: the code always searches the manuals, hands the top pages to the model once, and returns what the model writes. Design B: the model is given a search tool and a calendar tool, and it decides which to call, how often, and when to stop. Which description is correct?",
+      "options": [
+        {"id": "a", "text": "Both are agents, because both of them call a language model and use tools"},
+        {"id": "b", "text": "A is a workflow and B is an agent, because they differ in who picks the steps"},
+        {"id": "c", "text": "A is an agent and B is a workflow, because A uses fewer model calls"},
+        {"id": "d", "text": "Both are workflows, because both of them are written as ordinary Python code"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "A system calls a language model three times in a row, and the order of those three calls is written in the program's code. This system is an agent.",
+      "options": [
+        {"id": "a", "text": "True"},
+        {"id": "b", "text": "False"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "objective": "O4",
+      "stem": "In a fixed workflow, what decides which step runs next?"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Which part of the makerspace assistant is the strongest candidate for a fixed workflow rather than an agent?",
+      "options": [
+        {"id": "a", "text": "Diagnosing why a student's print keeps failing, using whichever manuals apply"},
+        {"id": "b", "text": "Planning a student's project and working out which machines it needs"},
+        {"id": "c", "text": "Booking a slot once the student has given a machine, a date and a time"},
+        {"id": "d", "text": "Handling any request a student types, whatever it turns out to be"}
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O4",
+      "stem": "Complete the sentence in a few words: a fixed workflow is the better choice when the steps the task needs are ____ before the request arrives."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "A teammate proposes making the whole assistant one agent, \"because agents are more flexible.\" Your sponsor's model budget is small. Which reply is the strongest?",
+      "options": [
+        {"id": "a", "text": "Use fixed workflows for steps we already know, since each agent step costs a model call; keep an agent for open-ended parts"},
+        {"id": "b", "text": "Agree, because an agent is always more accurate than a workflow, and accuracy matters more than the cost per request"},
+        {"id": "c", "text": "Use fixed workflows everywhere, because a workflow can handle any request that a student might think of to ask"},
+        {"id": "d", "text": "Agree, because a workflow cannot call tools, so only an agent can check the calendar and book equipment"}
+      ]
+    }
+  ]
+}

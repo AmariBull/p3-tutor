@@ -1,0 +1,58 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "The difference is who owns the control flow: in A the code fixes the path (search, then one model call), so it is a workflow; in B the model chooses the tools, their number and when to stop, so it is an agent. Calling a model and using tools (a) or being written in Python (d) is true of both, and the number of model calls (c) does not decide it."
+    },
+    {
+      "id": "q2",
+      "answer": "b",
+      "rationale": "False. Several model calls do not make an agent; what matters is who decides the next step. When the program's code fixes the order of the calls, the code owns the control flow and the system is a workflow."
+    },
+    {
+      "id": "q3",
+      "answer": "the program's code",
+      "accepted": [
+        "the code",
+        "code",
+        "the program",
+        "the developer's code",
+        "the developer",
+        "the programmer",
+        "predefined code",
+        "code written in advance",
+        "the code the developer wrote in advance",
+        "the program's code, written in advance"
+      ],
+      "rationale": "In a workflow the developer writes the path in code ahead of time, so the code decides what runs next. Answering 'the model' describes an agent."
+    },
+    {
+      "id": "q4",
+      "answer": "c",
+      "rationale": "Booking has the same known steps every time (check the calendar, check training, book, confirm), so code can run them in order, cheaper and more predictably. The other three are open-ended: the steps depend on what the model finds along the way, which is where an agent earns its cost."
+    },
+    {
+      "id": "q5",
+      "answer": "known in advance",
+      "accepted": [
+        "known",
+        "known ahead of time",
+        "known beforehand",
+        "known up front",
+        "predictable",
+        "predictable in advance",
+        "fixed",
+        "the same every time",
+        "decided in advance"
+      ],
+      "rationale": "A fixed workflow fits when the steps can be written down before the request arrives; when the needed steps depend on what turns up along the way, an agent is the better choice."
+    },
+    {
+      "id": "q6",
+      "answer": "a",
+      "rationale": "Each agent step is a model call, so an agent costs more and varies more per request; with a small budget, use fixed workflows where the steps are known and an agent only where they are not. An agent is not always more accurate (b), a workflow cannot handle every possible request because its path is fixed (c), and workflows can call tools, since code can run them (d)."
+    }
+  ]
+}

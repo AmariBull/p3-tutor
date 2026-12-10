@@ -1,0 +1,43 @@
+{
+  "quiz": "0001",
+  "submission": "s2",
+  "items": [
+    {
+      "id": "q1",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct. The loop of choose an action, run it, feed the result back is the structure that makes it an agent. A longer prompt or a bigger model only changes what a single call can do."
+    },
+    {
+      "id": "q2",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct. The model's output is only a structured request naming the tool and its arguments. The program around it runs check_calendar. Keep that split in mind: the model asks, the program acts."
+    },
+    {
+      "id": "q3",
+      "verdict": "wrong",
+      "misconception": "M6",
+      "feedback": "A loop that repeats the same edit and gets the same failure will not fix itself, because each step adds no new information. It needs a stopping condition such as a step limit, which ends the run and hands the problem to a person. Option c is tempting because a longer run usually means more progress, and many people assume this. Next time, ask what in the loop would change between step 40 and step 400. If nothing would, you need a stop."
+    },
+    {
+      "id": "q4",
+      "verdict": "partial",
+      "misconception": "M4",
+      "feedback": "The number 4 is right, but your reason is wrong. The model does not run the tools. Each call ends with one tool request, and the program runs the tool and calls the model again. So the count is 3 tool requests plus 1 final answer. A simpler check is that the model is called once for each input it receives: the question plus 3 tool results."
+    },
+    {
+      "id": "q5",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct. You gave both parts: the result goes back in as the model's next input, and the model uses it to decide its next step. One precision point: the model has no memory between calls, so the result only reaches it because the program puts it in the next input."
+    },
+    {
+      "id": "q6",
+      "verdict": "partial",
+      "misconception": null,
+      "feedback": "The name is part of it, but it is not enough. The model chooses from the whole tool description the program gives it: the name, what the tool does and the parameters it takes. A name alone can mislead, for example check_calendar could mean the room calendar or a machine calendar. The description is what settles which one fits. Next time, name the description, not just the label."
+    }
+  ],
+  "summary": "Score: 4 of 6 (67%): 3 correct, 2 partial, 1 wrong. You have the shape of the agent loop down: the loop structure, the model emitting a request, and the result going back in as the next input. The one thing to work on is who does what. The model only requests and the program runs, and the program must also stop the loop, which is what you missed in q3 and in your q4 reasoning (you said the model runs the tools). Next step: reread the part of the agent-loop session that separates the model's output from the program's actions, then explain in two sentences, without looking, who runs a tool and who decides when the loop ends."
+}

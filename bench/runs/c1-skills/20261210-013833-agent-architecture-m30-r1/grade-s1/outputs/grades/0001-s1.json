@@ -1,0 +1,43 @@
+{
+  "quiz": "0001",
+  "submission": "s1",
+  "items": [
+    {
+      "id": "q1",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct. The loop is the structure that defines an agent: choose an action, run it, feed the result back. A longer prompt or a bigger model only changes what a single call can do."
+    },
+    {
+      "id": "q2",
+      "verdict": "wrong",
+      "misconception": "M4",
+      "feedback": "The model only outputs text: a structured request naming check_calendar with the laser cutter and tomorrow's date as arguments (option c). The program around the model runs the tool and sends the result back. Option a is tempting because the end result looks like the model checked the calendar, and it is a very common mistake. Next time, ask 'who actually executes this?' The answer is always the program."
+    },
+    {
+      "id": "q3",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct. The agent is repeating itself, so more room or more steps adds nothing. The fix is a stopping condition in the program, which ends the loop and hands the problem to a person."
+    },
+    {
+      "id": "q4",
+      "verdict": "wrong",
+      "misconception": "M4",
+      "feedback": "The answer is 4. Each model call ends with one tool request or the final answer: three tool requests plus the final answer is 3 + 1 = 4 calls. The program runs the three tools between calls; the model never runs them. Your answer assumes the model runs tools inside a single call, the same belief as in q2. Count the inputs the model receives: the question plus three tool results, which is four."
+    },
+    {
+      "id": "q5",
+      "verdict": "partial",
+      "misconception": null,
+      "feedback": "Sending the result back to the model is the right half. The answer also needs the why: the model gets the result in its next input so it can use it to choose its next step or write the final answer. Always finish a 'what' with a 'so that'."
+    },
+    {
+      "id": "q6",
+      "verdict": "partial",
+      "misconception": "M3",
+      "feedback": "The first half is right: the model is given each tool's name and description and picks the one that fits. The second claim is wrong: the model does not remember earlier choices or sessions on its own. It only sees what the program puts in its input each call, so any memory between sessions has to be built and supplied by the program. This is the next topic in your mission."
+    }
+  ],
+  "summary": "Score: 3 of 6 (50%): 2 correct, 2 partial, 2 wrong. You have the loop itself down (q1, q3) and you know the model chooses tools from their descriptions (q6). The thing to fix is who does what: the model only writes text, including tool requests, and the program runs the tools and calls the model again for every step (q2, q4). Also, the model has no automatic memory (q6). Next step: redraw your laser cutter trace from learning record 0002 as two columns, 'model writes' and 'program does', and count the model calls in it."
+}

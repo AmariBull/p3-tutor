@@ -1,0 +1,55 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in an agent",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A student chats with your makerspace assistant on Monday and ends the session. On Wednesday they open a new session and ask a follow-up. The assistant's program has stored nothing. What does the model see on Wednesday?",
+      "options": [
+        {"id": "a", "text": "Only the system prompt, tool descriptions and the new question"},
+        {"id": "b", "text": "A short summary of Monday that the model keeps inside itself"},
+        {"id": "c", "text": "Monday's full transcript, because the model's weights were updated"},
+        {"id": "d", "text": "Nothing at all, because even the system prompt is lost between sessions"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "In one session the assistant makes six model calls. A 5,000-token tool result arrives at call 2 and is never removed. For how many model calls, counting call 2, is that result part of the input?",
+      "options": [
+        {"id": "a", "text": "One call, the one right after it arrives"},
+        {"id": "b", "text": "Two calls, the arrival call and the next"},
+        {"id": "c", "text": "Five calls, from call 2 through call 6"},
+        {"id": "d", "text": "Six calls, from the start of the session"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "objective": "O3",
+      "stem": "Your team proposes switching to a model with a much larger context window so the assistant can hold all the machine manuals on every call. Give one reason, in a sentence, why this may still be a poor design for a small budget."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Which item is the best fit for retrieval, meaning a search over stored documents, rather than for agent-written notes?",
+      "options": [
+        {"id": "a", "text": "A student's preference for evening bookings, learned during a chat"},
+        {"id": "b", "text": "The step the assistant was on before the old results were cleared"},
+        {"id": "c", "text": "The reminder that a student's booking request is still unconfirmed"},
+        {"id": "d", "text": "The cleaning procedure written in the 3D printer's manual"}
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O3",
+      "stem": "A chunk of a manual reads only \"Set the speed to 40.\" Name one problem this causes for retrieval, and one cheap fix, in one or two sentences."
+    }
+  ]
+}
