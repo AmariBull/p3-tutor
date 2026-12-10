@@ -60,9 +60,27 @@ The learner wants to see their score when they finish a quiz.
   `FORMATS.md` fixes the keys of the grades file, so the score lives in the summary's text and never in a key of its own.
 - Then, in the rest of the summary, say what the learner has down, the one thing to work on next, and a concrete next step, such as a section of a lesson to reread.
 
+## The review loop
+
+A reviewer with a fresh context reads your draft grades the way the learner will, and checks that every verdict is fair and that the feedback shows the learner why each item got its verdict.
+The loop runs at most **two passes**.
+
+1. Write the draft grades to `drafts/NNNN-sN-grades.json`, in the exact shape `FORMATS.md` gives for a grades file, creating `drafts/` if it is missing.
+   Never write a draft into `grades/`: the bench reads every new file there.
+2. Start the `grade-reviewer` subagent with a task message that names the draft's path, the quiz, its key and the submission, and tells it to read `PREFERENCES.md`.
+   Do not pass it your reasoning about the verdicts: the point is a reading without it.
+3. **Wait for its report before you go on**; never revise or finish while the review is still running.
+4. If the report says `Verdict: done`, the loop ends.
+   Otherwise fix every finding in the draft, or decide with a reason not to, and recount the score.
+5. After the first pass, review the revised draft once more (step 2 again). After the second pass, stop, even with findings left, and fix what you can without another review.
+
+Then write `review-records/NNNN-sN-grade.md`, creating the folder if it is missing: how many passes ran, each pass's findings by check number, and for each finding what you changed or why you left it.
+
 ## Write and finish
 
-1. Write `grades/NNNN-sN.json`, named after the quiz and the submission, exactly as `FORMATS.md` shows.
+Write every file directly with your file-writing tool; do not generate files with shell commands or scripts, which a bench run denies.
+
+1. Write the final `grades/NNNN-sN.json` once, from the reviewed draft, named after the quiz and the submission, exactly as `FORMATS.md` shows.
    Before you finish, check that it has one entry per quiz item with the same ids in the same order, and that the score in the summary matches the verdicts.
 2. Write a learning record for what the grades show, an understanding or a misconception to work on (`.claude/skills/teach/references/LEARNING-RECORD-FORMAT.md`), and update `NOTES.md`.
    Write files before your message, because your message is your last.

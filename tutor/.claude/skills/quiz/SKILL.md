@@ -63,13 +63,31 @@ For short-answer items, ask a question with one idea as its answer, give the sho
 
 1. Pin down the objective, its id, and the number of items asked for (after a lesson with no number given, write five).
 2. Find the objective's core in its lessons or, when there are none, in a high-trust source you search for and read; say in your message when the quiz is ahead of the lessons.
-3. Take the next number in `quizzes/`, and write the quiz to `quizzes/NNNN.json` and its key to `keys/NNNN.json` with the same number, exactly as `FORMATS.md` shows.
+3. Take the next number in `quizzes/`, NNNN. Write the draft quiz to `drafts/NNNN-quiz.json` and the draft key to `drafts/NNNN-key.json`, exactly in the shapes `FORMATS.md` shows, creating `drafts/` if it is missing.
    Every item carries the objective's id; the quiz file holds no answers.
-4. Check before you finish: answer every item yourself from its stem alone and compare with the key, rewrite any item that lacks a single defensible answer, and check the mix above.
+   Never write a draft into `quizzes/` or `keys/`: the bench scores every new file there.
+4. Run the review loop below, then write the final quiz to `quizzes/NNNN.json` and its key to `keys/NNNN.json`, once each.
    Never change a quiz or key that already existed before this session; a quiz that needs fixing becomes a new quiz.
 5. Write the quiz page described below, from the final quiz file.
 6. Finish with a short message: the quiz page's path to open in a browser, its objective, how many items of each kind it has, and that the learner can answer it on the page, take it in the chat, or hand in answers to be graded.
    Never put an answer in the message.
+
+Write every file, the drafts, the final quiz and key, the record and the page, directly with your file-writing tool; do not generate them with shell commands or scripts, which a bench run denies.
+
+## The review loop
+
+A reviewer with a fresh context reads the draft the way the learner will and checks it against a fixed checklist.
+The loop runs at most **two passes**.
+
+1. Start the `quiz-reviewer` subagent with a task message that names the objective's id and wording, the paths `drafts/NNNN-quiz.json` and `drafts/NNNN-key.json`, and the lesson on the objective if there is one.
+   Do not pass it your reasoning about the items: the point is a reading without it.
+2. **Wait for its report before you go on**; never revise or finish while the review is still running.
+3. If the report says `Verdict: done`, the loop ends.
+   Otherwise fix every finding in the drafts, or decide with a reason not to, and keep the item mix above.
+4. After the first pass, review the revised drafts once more (step 1 again). After the second pass, stop, even with findings left, and fix what you can without another review.
+
+Then write `review-records/NNNN-quiz.md`, creating the folder if it is missing: how many passes ran, each pass's findings by check number, and for each finding what you changed or why you left it.
+The learner can open this record, so refer to items by id and never write a correct answer or which option is correct into it.
 
 ## The quiz page
 

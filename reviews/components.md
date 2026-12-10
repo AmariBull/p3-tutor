@@ -22,34 +22,61 @@ An example of a finished entry:
 
 - Kind: skill
 - Step added: c1-skills
-- Purpose: TODO
+- Purpose: A way of testing what the student learned from the lesson and tutoring that was provided. So they can get concrete feedback as to how they are doing on the topic being taught.
 - With and without: reviews/c1-skills.md, Round 1 (without) and Round 2 (with)
-- Review: TODO
+- Review: Performed well in the first full run however did not implement all the changes I had requested.
 - Kept in final: TODO
 
 ### tutor
 
 - Kind: skill
 - Step added: c1-skills
-- Purpose: TODO
+- Purpose: Needed in order to be a form of practice for the student learning the information being taugh by /teach.
 - With and without: reviews/c1-skills.md, Round 3 (without) and Round 4 (with)
-- Review: TODO
+- Review: Was a good source in the first full run so it was helpful in preping the student before taking the quiz.
 - Kept in final: TODO
 
 ### grade
 
 - Kind: skill
 - Step added: c1-skills
-- Purpose: TODO
+- Purpose: Grades the work produced by the student so that they can have a form of feedback as to what they are getting right or wrong through their work.
 - With and without: reviews/c1-skills.md, Round 4 (without) and Round 5 (with)
-- Review: TODO
+- Review: Was able to provide the results of how the student was perfroming however did not give much of an explanation as to why they were receving the scores they recieved.
 - Kept in final: TODO
 
 ### teach
 
 - Kind: skill
 - Step added: c1-skills
-- Purpose: TODO
+- Purpose: Applied as a base skill used to create the lessons that are used to educate the student. Which can then be applied towards the tutor, quiz, and grade skills.
 - With and without: no round rewrote it: teach ships in c0-baseline and is unchanged in configs/c1-skills/, so there is no with-and-without round; the baseline runs in bench/runs/c0-baseline/ show it as shipped
+- Review: TODO
+- Kept in final: TODO
+
+### quiz-reviewer
+
+- Kind: subagent
+- Step added: c2-review
+- Purpose: TODO
+- With and without: reviews/c2-review.md, Round 1 (without) and Round 2 (with)
+- Review: TODO
+- Kept in final: TODO
+
+### grade-reviewer
+
+- Kind: subagent
+- Step added: c2-review
+- Purpose: TODO
+- With and without: reviews/c2-review.md, Round 2 (without) and Round 3 (with)
+- Review: TODO
+- Kept in final: TODO
+
+### lesson-reviewer
+
+- Kind: subagent
+- Step added: c2-review
+- Purpose: TODO
+- With and without: reviews/c2-review.md, Round 3 (without) and the c2-review full run (with)
 - Review: TODO
 - Kept in final: TODO
