@@ -116,6 +116,16 @@ Read `references/LESSONS.md` and `references/lesson-template.html`, then the tit
 3. **Plan to the minutes:** split the lesson into sections with a word budget for each, as `references/LESSONS.md` explains, so the whole lesson fits the requested length.
 4. **Draft the lesson** to `drafts/NNNN-<slug>.html`, following `FORMATS.md` and the template: beautiful and self-contained, with figures, worked examples, practice with immediate feedback, and citations.
    Never write a draft into `lessons/`: the bench expects exactly one new lesson there.
+   **Add the figures:** start the `visual-designer` subagent with a task message that names the draft's path, the objective's id and wording, and the lesson number NNNN, and **wait for its report**.
+   Then place each figure it made in the draft where `drafts/figures/NNNN-figures.md` says, inline: paste the SVG's markup into a `<figure>` with its caption in a `<figcaption>`, using targeted edits, so the lesson stays one self-contained file.
+   Leave out a figure whose labels contradict the lesson, and say so in the review record.
+   **Add the references:** start the `references-finder` subagent with a task message that names the draft's path, the objective's id and wording, and the lesson number NNNN, and **wait for its report**.
+   You may start it at the same time as the visual designer, since each writes its own file; wait for both before you edit the draft.
+   Then, from `drafts/NNNN-sources.md`, using targeted edits:
+   - fix every claim under "Corrections" as the source says, and soften or remove every claim under "Unsupported";
+   - add a numbered citation where each source's "Place after" says, as a link to the lesson's references list, such as `<sup><a href="#ref-1">[1]</a></sup>`;
+   - end the lesson with a "References" section listing every cited source in order, with its title, author or organization, and a link that opens in a new tab, each item with the matching `id`, such as `id="ref-1"`;
+   - add the sources to `RESOURCES.md` in the format in `references/RESOURCES-FORMAT.md`.
    Then run the lesson review loop below, and write the final lesson to `lessons/NNNN-<slug>.html` once, directly with your file-writing tool; do not copy it with a shell command, which a bench run denies.
 5. **Write a short quiz and its key** on the lesson's objective, in the same pass: four or five items, as `references/QUIZZES.md` describes, none of them a repeat of the lesson's practice questions.
 6. **Keep the workspace current:** a cheat sheet in `cheatsheets/` when the lesson holds something worth looking up later, and `NOTES.md` for anything you learned about the learner.
