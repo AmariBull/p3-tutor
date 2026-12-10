@@ -35,7 +35,7 @@ In `c2-review` you put reviewers on teach, quiz and grade.
 Which loop earned its cost and which did not?
 For each of the two, give what it cost in tokens against `c1-skills` and one thing its reviewer caught, or say that it caught nothing.
 
-TODO: your answer to prompt 2.
+The review loop that earned its cost the most was lessons. It was the second highest increase in tokens at 2.5 times, however the improvement could be seen in the product that was produced. The information appears to be much more digestable and it being the reviewer it the second most passes shows its perfromance as well. The loop that did not earn its cost was the quiz, it had smallest increase of 2.2 times the previous, however it still had issues with abiguity in its questions that could lead a student to be confused.
 
 ---
 
