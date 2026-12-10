@@ -1,0 +1,43 @@
+{
+  "quiz": "0001",
+  "submission": "s1",
+  "items": [
+    {
+      "id": "q1",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "You picked d, and that is right: it is the loop of the model picking an action, the program running it, and the result coming back. A longer prompt or a bigger model only changes what a single call can do, not the structure of the system."
+    },
+    {
+      "id": "q2",
+      "verdict": "wrong",
+      "misconception": "M4",
+      "feedback": "You picked a, that the model opens the booking system and reads the calendar itself. The model only outputs text: a request naming check_calendar with the laser cutter and tomorrow's date as arguments (option c), and the program around it runs the tool. It is a common mistake because the assistant seems to look things up, and the program's work is invisible. Next time, ask 'what text does the model write, and who runs the code?'"
+    },
+    {
+      "id": "q3",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "You picked b, the step limit, and that is right: the agent repeats the same failing step, so only a stopping condition ends it. A larger context window would not help, because all 40 steps already fit."
+    },
+    {
+      "id": "q4",
+      "verdict": "wrong",
+      "misconception": "M4",
+      "feedback": "You answered 1, saying the model 'runs the 3 tools itself'; the answer is 4. Each model call ends with one tool request or the final answer, and the program runs the tools between calls, so three requests plus the final answer make 4. This is the same belief as in q2, and it is tempting because the whole exchange feels like one request. Next time, count one call for each input the model receives: the question plus each of the three tool results."
+    },
+    {
+      "id": "q5",
+      "verdict": "partial",
+      "misconception": null,
+      "feedback": "'It sends it back to the model' is the right half: the result goes back into the model's next input. You left out the why. The program calls the model again so the model can use the result to choose its next step or write the final answer. To get full credit, add that purpose after the what."
+    },
+    {
+      "id": "q6",
+      "verdict": "partial",
+      "misconception": "M3",
+      "feedback": "Your first sentence is right: the model gets a list of tools, each with a name and a description, and picks the one that fits the request. Your second sentence is wrong: the model does not remember earlier sessions on its own. It only sees what the program puts in its input each time, so any memory of past tool choices has to be stored and sent by the program. Answer with the descriptions alone, and leave out claims you have not checked."
+    }
+  ],
+  "summary": "Score: 3 of 6 (50%): 2 correct, 2 partial, 2 wrong. q1 and q3 were right, and q6 had tool choice from descriptions right but added a wrong claim. The one thing to work on is who does what: the model only writes a request, and the program runs the tool (q2, q4). You also assumed the model remembers past sessions on its own (q6). Next step: sketch the laser cutter question as a table with one row per model call, a column for what the model writes and a column for what the program does. Then redo q2 and q4."
+}

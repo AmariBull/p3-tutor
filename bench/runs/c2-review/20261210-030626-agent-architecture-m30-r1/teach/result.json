@@ -1,0 +1,140 @@
+{
+  "duration_api_ms": 342589,
+  "stop_reason": "end_turn",
+  "session_id": "880156e4-5908-453c-bf07-0d2a1bb00ac4",
+  "total_cost_usd": 1.1646223449999997,
+  "usage": {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 593,
+    "cache_read_input_tokens": 103173,
+    "output_tokens": 190,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 593,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 4,
+        "output_tokens": 190,
+        "cache_read_input_tokens": 103173,
+        "cache_creation_input_tokens": 593,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 593
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 60,
+      "outputTokens": 49085,
+      "cacheReadInputTokens": 1481760,
+      "cacheCreationInputTokens": 144623,
+      "webSearchRequests": 0,
+      "costUSD": 1.1331415000000002,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 6641,
+      "cacheCreationEphemeral5mInputTokens": 56331,
+      "cacheCreationEphemeral1hInputTokens": 88292,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-haiku-5-5": {
+      "inputTokens": 55112,
+      "outputTokens": 6315,
+      "cacheReadInputTokens": 15302,
+      "cacheCreationInputTokens": 21273,
+      "webSearchRequests": 2,
+      "costUSD": 0.031480845,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 2650,
+      "cacheCreationEphemeral5mInputTokens": 21273,
+      "cacheCreationEphemeral1hInputTokens": 0,
+      "canonicalModel": "claude-haiku-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 3,
+    "requested": {
+      "background": 0,
+      "foreground": 1,
+      "unset": 2
+    },
+    "started_in_background": 1,
+    "max_depth": 1,
+    "spawned_by_subagents": 0,
+    "completed": 3,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {
+      "web-fetch": 1,
+      "lesson-reviewer": 2
+    }
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 1,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "The lesson review loop is finished, so there's nothing to continue.\n\n- **Pass 1:** the reviewer returned \"revise\". I fixed its four findings.\n- **Pass 2:** the reviewer returned \"revise\" again. That was the last allowed pass, so I fixed what I could without another review.\n- **Final lesson:** written to `lessons/0001-context-and-memory-in-an-agent.html`.\n- **Record:** `review-records/0001-lesson.md` lists each finding and what I changed or why I left it.\n\nNo review is still running. I'm not scheduling another check.",
+  "ttft_ms": 2060,
+  "type": "result",
+  "duration_ms": 2065,
+  "uuid": "2405763a-c60d-4442-b257-470fdb24c0fe",
+  "ttft_stream_ms": 828,
+  "time_to_request_ms": 9,
+  "first_content_frame_ms": 828,
+  "queued_turn_count": 0,
+  "result_index": 2,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 4,
+      "outputTokens": 190,
+      "cacheReadInputTokens": 103173,
+      "cacheCreationInputTokens": 593,
+      "webSearchRequests": 0,
+      "costUSD": 0.0145973,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 0,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 593,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-30T17:45:27.882Z",
+  "written_at": "2026-12-10T03:12:02.761Z"
+}

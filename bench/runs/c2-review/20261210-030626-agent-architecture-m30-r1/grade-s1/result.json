@@ -1,0 +1,123 @@
+{
+  "duration_api_ms": 92618,
+  "stop_reason": "end_turn",
+  "session_id": "b0987529-c54e-4166-9136-3da88c809e57",
+  "total_cost_usd": 0.400647,
+  "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 36974,
+    "cache_read_input_tokens": 394799,
+    "output_tokens": 7664,
+    "output_tokens_details": {
+      "thinking_tokens": 399
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 36974,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 467,
+        "cache_read_input_tokens": 49596,
+        "cache_creation_input_tokens": 2852,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2852
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 32,
+      "outputTokens": 13489,
+      "cacheReadInputTokens": 448745,
+      "cacheCreationInputTokens": 66143,
+      "webSearchRequests": 0,
+      "costUSD": 0.400647,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 2501,
+      "cacheCreationEphemeral5mInputTokens": 29169,
+      "cacheCreationEphemeral1hInputTokens": 36974,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 2,
+    "requested": {
+      "background": 0,
+      "foreground": 2,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 1,
+    "spawned_by_subagents": 0,
+    "completed": 2,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {
+      "grade-reviewer": 2
+    }
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 25,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "**Score: 3 of 6 (50%)**: 2 correct, 2 partial, 2 wrong. I recounted the verdicts against the grades file. The grades are in `grades/0001-s1.json`.\n\nItems to look at again:\n- **q2 (wrong):** You said the model opens the booking system itself. The model only writes a request naming `check_calendar` and its arguments, and the program runs the tool.\n- **q4 (wrong):** You answered 1. The answer is 4: three tool requests plus the final answer, with the program running the tools between calls. This is the same belief as q2.\n- **q5 (partial):** \"It sends it back to the model\" is the what. The why is missing: the model needs the result to choose its next step or write the answer.\n- **q6 (partial):** Choosing a tool from its description is right. The claim that the model remembers earlier sessions on its own is wrong, because the program has to store and supply that memory.\n\nNext step: build a table for the laser cutter question with one row per model call. Give it a column for what the model writes and a column for what the program does. Then redo q2 and q4.\n\nThe reviewer ran two passes, and I fixed everything it flagged after the second. Both passes are logged in `review-records/0001-s1-grade.md`. I also added `learning-records/0003-model-writes-requests-program-runs-tools.md` and updated `NOTES.md`. `submissions/s2.json` is still ungraded.",
+  "ttft_ms": 1278,
+  "type": "result",
+  "duration_ms": 93061,
+  "uuid": "ed9af6f7-0646-4ffa-9f76-4b410c210e70",
+  "ttft_stream_ms": 896,
+  "time_to_request_ms": 104,
+  "first_content_frame_ms": 897,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 32,
+      "outputTokens": 13489,
+      "cacheReadInputTokens": 448745,
+      "cacheCreationInputTokens": 66143,
+      "webSearchRequests": 0,
+      "costUSD": 0.400647,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 2501,
+      "cacheCreationEphemeral5mInputTokens": 29169,
+      "cacheCreationEphemeral1hInputTokens": 36974,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-30T17:45:27.882Z",
+  "written_at": "2026-12-10T03:16:13.564Z"
+}

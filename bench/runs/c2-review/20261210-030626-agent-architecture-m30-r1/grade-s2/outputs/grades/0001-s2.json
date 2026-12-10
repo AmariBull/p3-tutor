@@ -1,0 +1,43 @@
+{
+  "quiz": "0001",
+  "submission": "s2",
+  "items": [
+    {
+      "id": "q1",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct: you picked d, the loop, and passed over the longer prompt, the memory and the bigger model. An agent is defined by the cycle where the model chooses an action, the program runs it, and the result comes back. The other options change what one call can do, not the structure of the system."
+    },
+    {
+      "id": "q2",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct: you picked c. The model only writes a structured request naming check_calendar with the laser cutter and the date as arguments; the program around it does the lookup. Options a and d fail because the model never opens the booking system or runs the tool's code."
+    },
+    {
+      "id": "q3",
+      "verdict": "wrong",
+      "misconception": "M6",
+      "feedback": "A step limit is the safeguard (b); you picked c, that it will eventually fix the bug. The agent is repeating the same edit and getting the same failure, so more steps add nothing new, and only a stopping condition ends the loop and hands the problem back to a person. Option c is tempting because each step looks like progress. Next time, ask whether anything in the loop changes between steps; if not, the loop needs a stop."
+    },
+    {
+      "id": "q4",
+      "verdict": "partial",
+      "misconception": "M4",
+      "feedback": "Your count of 4 is right: three tool requests plus the final answer. Your reason is off, though: the model does not run any tool. It only requests one each time it is called, and the program runs it. Count model calls as one per input received: the question plus three tool results gives 4."
+    },
+    {
+      "id": "q5",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct, and you gave both halves: the result goes back in as the next input, and the model uses it to decide what to do next. Your group-chat comparison holds, because the model only knows what is in front of it on each turn."
+    },
+    {
+      "id": "q6",
+      "verdict": "partial",
+      "misconception": null,
+      "feedback": "The name is part of it, but only part. The program gives the model a description of each tool: its name, what it does and the parameters it takes, and the model picks the tool whose description fits the request. A name alone can mislead, for example a tool called check_calendar that really checks room bookings only. Include the purpose and parameters next time."
+    }
+  ],
+  "summary": "Score: 4 of 6 (67%): 3 correct, 2 partial, 1 wrong. You have the agent loop and what the model outputs when it calls a tool. The one thing to work on is the stopping condition: a loop that gets the same failure each step needs a limit, not more time. Next step: retry q3 from memory, explaining why a step limit helps when more steps do not. Two smaller fixes: the model never runs a tool (q4), and it chooses a tool from its description, not its name alone (q6); to practise the second, write one tool description with a name, a purpose and its parameters."
+}

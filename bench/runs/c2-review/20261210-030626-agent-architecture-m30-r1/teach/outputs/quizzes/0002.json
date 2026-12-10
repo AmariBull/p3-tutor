@@ -1,0 +1,50 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in an agent",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Your makerspace assistant is in the middle of one conversation. At step 4 of its loop, what does the model have available to work from?",
+      "options": [
+        {"id": "a", "text": "Only the newest tool result, since earlier steps were already handled"},
+        {"id": "b", "text": "Whatever the program sends on that call, normally the whole conversation so far"},
+        {"id": "c", "text": "Its own private memory of steps 1 to 3, kept inside the model between calls"},
+        {"id": "d", "text": "Everything every student has ever said to the assistant in any session"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "objective": "O3",
+      "stem": "An agent run has a fixed part (system prompt plus tool descriptions) of 1,000 tokens and a student question of 100 tokens. It makes two tool steps and then writes its answer, so the model is called 3 times. Each tool step adds 400 tokens to the conversation. The program resends the whole conversation on every call. How many input tokens are sent across all 3 calls in total?",
+      "unit": "tokens"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "The team wants the assistant to know on Thursday that a student passed laser cutter training on Monday. Which design works?",
+      "options": [
+        {"id": "a", "text": "Use a model with a larger window so Monday's chat is still in it"},
+        {"id": "b", "text": "Tell the model in the prompt to remember everything students say to it"},
+        {"id": "c", "text": "Wait for the model provider to retrain the model on the new chats"},
+        {"id": "d", "text": "Save the training status in a record and load it into each new session"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "objective": "O3",
+      "stem": "A teammate proposes pasting all 40 machine manuals into the system prompt so the assistant never needs retrieval. Give one reason, in one or two sentences, why this is a poor design even if the manuals fit in the context window."
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O3",
+      "stem": "In one or two sentences: how does retrieval over the manuals differ from the assistant's saved notes about a student, in what each one stores and when it is brought into the context?"
+    }
+  ]
+}

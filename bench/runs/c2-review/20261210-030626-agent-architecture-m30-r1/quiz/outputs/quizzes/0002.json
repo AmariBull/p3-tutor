@@ -1,0 +1,63 @@
+{
+  "id": "0002",
+  "objective": "O4",
+  "title": "Workflows, agents and who owns the control flow",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Which description marks a system as a workflow rather than an agent?",
+      "options": [
+        {"id": "a", "text": "The model has no tools and only writes text for each question"},
+        {"id": "b", "text": "The program's code fixes the order of steps, and the model fills each in"},
+        {"id": "c", "text": "The model picks every next step itself, based on the last result it saw"},
+        {"id": "d", "text": "The system runs on a smaller, cheaper model than an agent would need"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "A system that calls a language model at several steps is an agent, even if the program's code fixes the order of those steps.",
+      "options": [
+        {"id": "a", "text": "True"},
+        {"id": "b", "text": "False"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "objective": "O4",
+      "stem": "A program always runs these steps in this order: look up the machine's manual page, then ask the model to answer the question from that page. Is this a workflow or an agent? Answer with one word."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Every booking request needs the same three steps in the same order: check the calendar, confirm the student's training, create the booking. Only the wording of requests varies. The steps must run in this order every time. Which design best keeps cost per request low while guaranteeing that order?",
+      "options": [
+        {"id": "a", "text": "An agent with all three tools, so the model can choose steps freely"},
+        {"id": "b", "text": "An agent that is allowed many tries, so it can redo any failed step"},
+        {"id": "c", "text": "A workflow where code runs the three steps and the model reads the request"},
+        {"id": "d", "text": "An agent whose prompt lists the three steps and tells it to follow them"}
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O4",
+      "stem": "For a task whose steps never change, give one reason, in a sentence, why a fixed workflow costs less per request than an agent."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "When a request might need any mix of manual search, calendar checks and booking, and nobody can predict how many steps it needs, an agent suits it better than a fixed workflow.",
+      "options": [
+        {"id": "a", "text": "True"},
+        {"id": "b", "text": "False"}
+      ]
+    }
+  ]
+}

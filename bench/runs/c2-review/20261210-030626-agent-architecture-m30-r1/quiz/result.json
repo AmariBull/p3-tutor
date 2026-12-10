@@ -1,0 +1,123 @@
+{
+  "duration_api_ms": 155824,
+  "stop_reason": "end_turn",
+  "session_id": "ecc6943c-f087-477a-974a-f849663e68db",
+  "total_cost_usd": 0.5390781,
+  "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 45861,
+    "cache_read_input_tokens": 390231,
+    "output_tokens": 15957,
+    "output_tokens_details": {
+      "thinking_tokens": 2867
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 45861,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 391,
+        "cache_read_input_tokens": 58455,
+        "cache_creation_input_tokens": 2880,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2880
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 34,
+      "outputTokens": 22756,
+      "cacheReadInputTokens": 475786,
+      "cacheCreationInputTokens": 78032,
+      "webSearchRequests": 0,
+      "costUSD": 0.5390781,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 6208,
+      "cacheCreationEphemeral5mInputTokens": 32171,
+      "cacheCreationEphemeral1hInputTokens": 45861,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 2,
+    "requested": {
+      "background": 0,
+      "foreground": 2,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 1,
+    "spawned_by_subagents": 0,
+    "completed": 2,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {
+      "quiz-reviewer": 2
+    }
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 23,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "I wrote quiz 0002 on O4 (workflows versus agents, and when a fixed workflow is the better choice). There's no O4 lesson yet, so the quiz is ahead of the lessons. I wrote it from the objective's wording and your makerspace assistant.\n\nOpen `quiz-pages/0002.html` in a browser to see it.\n\nIt has six items:\n- **Multiple choice:** 2 items (q1, q4). q4 is the stretch item and uses your booking flow.\n- **True/false:** 2 items (q2, q6).\n- **Short answer:** 2 items (q3, q5).\n\nYou can answer it on the page, take it here in the chat, or hand in answers to be graded. If you use the page, click \"Show my answers\" and paste the result into the chat.\n\nThe reviewer ran two passes. The first led me to reword q4 so one answer can't be argued as cheaper. The second only widened the accepted wordings for q5. The record is in `review-records/0002-quiz.md`. I also added the new misconception ids M7 to M13 to `NOTES.md`.\n\nFiles are `quizzes/0002.json`, `keys/0002.json` and `quiz-pages/0002.html`.",
+  "ttft_ms": 1415,
+  "type": "result",
+  "duration_ms": 156335,
+  "uuid": "0c4cc80e-ffe3-4879-969b-15973dee281f",
+  "ttft_stream_ms": 1043,
+  "time_to_request_ms": 162,
+  "first_content_frame_ms": 1043,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 34,
+      "outputTokens": 22756,
+      "cacheReadInputTokens": 475786,
+      "cacheCreationInputTokens": 78032,
+      "webSearchRequests": 0,
+      "costUSD": 0.5390781,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 6208,
+      "cacheCreationEphemeral5mInputTokens": 32171,
+      "cacheCreationEphemeral1hInputTokens": 45861,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-30T17:45:27.882Z",
+  "written_at": "2026-12-10T03:14:39.856Z"
+}

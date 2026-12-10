@@ -1,0 +1,43 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "Every model call is separate; the program rebuilds the context and resends the conversation so far. Options c and d show the idea that memory of earlier conversations is automatic (M3). Option a shows the idea that only the latest result matters.",
+      "distractors": {"c": "M3", "d": "M3"}
+    },
+    {
+      "id": "q2",
+      "answer": 4500,
+      "tolerance": 0,
+      "rationale": "Call 1: 1,000 + 100 = 1,100. Call 2: 1,100 + 400 = 1,500. Call 3: 1,500 + 400 = 1,900. Total 1,100 + 1,500 + 1,900 = 4,500. Answering 1,900 counts only the last call; the whole conversation is billed again on every call."
+    },
+    {
+      "id": "q3",
+      "answer": "d",
+      "rationale": "Nothing survives between sessions unless the program saves it outside the context window and loads it into the next session. A larger window, an instruction, or retraining does not carry a past session forward; each of those assumes memory is automatic (M3).",
+      "distractors": {"a": "M3", "b": "M3", "c": "M3"}
+    },
+    {
+      "id": "q4",
+      "answer": "It would cost tokens on every call and a crowded context can reduce how well the model recalls the relevant part, so retrieve only the needed passages.",
+      "accepted": [
+        "It costs far more because all manuals are resent on every call",
+        "Context rot: too much text lowers the model's ability to find the right information",
+        "The model would be paying for and wading through irrelevant text on every step",
+        "Too many tokens each call makes it expensive and less accurate"
+      ],
+      "rationale": "Two valid reasons: every token on the desk is billed again at each call, and a larger context lowers recall accuracy (context rot). Either reason, correctly explained, is fully correct. Saying only that it will not fit contradicts the stem and does not answer the question."
+    },
+    {
+      "id": "q5",
+      "answer": "Retrieval searches a large, mostly fixed library (manuals) and brings in only the few best passages for the question; notes are short saved facts about one student, loaded at the start of or during a session.",
+      "accepted": [
+        "Notes are small facts about a student kept between sessions, retrieval finds relevant passages from a big document set when a question needs them",
+        "Manuals are searched on demand for matching chunks; student notes are small saved facts reloaded each session"
+      ],
+      "rationale": "Both live outside the window and are brought in as needed. The difference: notes hold small facts saved about a user across sessions; retrieval searches a large, stable body of documents and returns only the best few chunks per question."
+    }
+  ]
+}

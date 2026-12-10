@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workflows, agents and who owns the control flow</title>
+<style>
+  body { margin: 0; background: #f6f3ee; color: #222; font-family: Georgia, serif; line-height: 1.55; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  h1 { margin-bottom: .25rem; }
+  .meta { color: #555; margin-bottom: 1.5rem; }
+  .card { background: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 1rem 1.2rem; margin: 1rem 0; }
+  .label { display: inline-block; font: 600 .75rem sans-serif; text-transform: uppercase; letter-spacing: .05em; background: #e8efe6; color: #345; border-radius: 4px; padding: .1rem .5rem; margin-left: .5rem; }
+  .stem { margin: .6rem 0; }
+  label.opt { display: block; padding: .3rem 0; cursor: pointer; }
+  input[type=text] { width: 100%; box-sizing: border-box; padding: .5rem; font: inherit; border: 1px solid #bbb; border-radius: 6px; }
+  button { font: 600 1rem sans-serif; padding: .6rem 1.2rem; border: 0; border-radius: 6px; background: #345; color: #fff; cursor: pointer; }
+  #out { white-space: pre-wrap; background: #fff; border: 1px dashed #888; border-radius: 8px; padding: 1rem; margin-top: 1rem; display: none; font-family: monospace; }
+  #note { display: none; margin-top: .5rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Workflows, agents and who owns the control flow</h1>
+  <div class="meta">
+    <div><strong>O4:</strong> Tell workflows and agents apart by who owns the control flow, and decide when a fixed workflow is the better choice.</div>
+    <div>6 items: 2 multiple choice, 2 true/false, 2 short answer.</div>
+  </div>
+
+  <div id="items"></div>
+
+  <button type="button" id="show">Show my answers</button>
+  <div id="out"></div>
+  <p id="note">Paste this into the chat to have it graded.</p>
+</main>
+<script>
+var quiz = {
+  items: [
+    {id:"q1", kind:"Multiple choice", stem:"Which description marks a system as a workflow rather than an agent?", options:[
+      ["a","The model has no tools and only writes text for each question"],
+      ["b","The program's code fixes the order of steps, and the model fills each in"],
+      ["c","The model picks every next step itself, based on the last result it saw"],
+      ["d","The system runs on a smaller, cheaper model than an agent would need"]]},
+    {id:"q2", kind:"True/false", stem:"A system that calls a language model at several steps is an agent, even if the program's code fixes the order of those steps.", options:[["a","True"],["b","False"]]},
+    {id:"q3", kind:"Short answer", stem:"A program always runs these steps in this order: look up the machine's manual page, then ask the model to answer the question from that page. Is this a workflow or an agent? Answer with one word."},
+    {id:"q4", kind:"Multiple choice", stem:"Every booking request needs the same three steps in the same order: check the calendar, confirm the student's training, create the booking. Only the wording of requests varies. The steps must run in this order every time. Which design best keeps cost per request low while guaranteeing that order?", options:[
+      ["a","An agent with all three tools, so the model can choose steps freely"],
+      ["b","An agent that is allowed many tries, so it can redo any failed step"],
+      ["c","A workflow where code runs the three steps and the model reads the request"],
+      ["d","An agent whose prompt lists the three steps and tells it to follow them"]]},
+    {id:"q5", kind:"Short answer", stem:"For a task whose steps never change, give one reason, in a sentence, why a fixed workflow costs less per request than an agent."},
+    {id:"q6", kind:"True/false", stem:"When a request might need any mix of manual search, calendar checks and booking, and nobody can predict how many steps it needs, an agent suits it better than a fixed workflow.", options:[["a","True"],["b","False"]]}
+  ]
+};
+var box = document.getElementById("items");
+quiz.items.forEach(function (it, i) {
+  var card = document.createElement("div");
+  card.className = "card";
+  var h = document.createElement("div");
+  var b = document.createElement("strong");
+  b.textContent = (i + 1) + ".";
+  var l = document.createElement("span");
+  l.className = "label";
+  l.textContent = it.kind;
+  h.appendChild(b); h.appendChild(l);
+  var s = document.createElement("div");
+  s.className = "stem";
+  s.textContent = it.stem;
+  card.appendChild(h); card.appendChild(s);
+  if (it.options) {
+    it.options.forEach(function (o) {
+      var lab = document.createElement("label");
+      lab.className = "opt";
+      var r = document.createElement("input");
+      r.type = "radio"; r.name = it.id; r.value = o[0];
+      lab.appendChild(r);
+      lab.appendChild(document.createTextNode(" " + (it.options.length > 2 ? o[0] + ") " : "") + o[1]));
+      card.appendChild(lab);
+    });
+  } else {
+    var t = document.createElement("input");
+    t.type = "text"; t.name = it.id;
+    t.setAttribute("aria-label", "Answer to question " + (i + 1));
+    card.appendChild(t);
+  }
+  box.appendChild(card);
+});
+document.getElementById("show").addEventListener("click", function () {
+  var lines = quiz.items.map(function (it) {
+    var v = "";
+    if (it.options) {
+      var c = document.querySelector('input[name="' + it.id + '"]:checked');
+      v = c ? c.value : "";
+    } else {
+      v = document.querySelector('input[name="' + it.id + '"]').value.trim();
+    }
+    return it.id + ": " + v;
+  });
+  var out = document.getElementById("out");
+  out.textContent = lines.join("\n");
+  out.style.display = "block";
+  document.getElementById("note").style.display = "block";
+});
+</script>
+</body>
+</html>

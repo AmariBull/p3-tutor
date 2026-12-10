@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cheat sheet: context and memory in an agent</title>
+  <link rel="stylesheet" href="../assets/lesson.css">
+</head>
+<body>
+<main>
+  <h1>Context and memory: where does each piece of information go?</h1>
+  <table>
+    <tr><th>Place</th><th>Holds</th><th>Lasts</th><th>Makerspace example</th></tr>
+    <tr><td>On the desk (context)</td><td>System prompt, tool descriptions, conversation, tool results</td><td>One call; rebuilt and resent each step</td><td>The rule "no booking without training"</td></tr>
+    <tr><td>Saved note</td><td>Short facts, written outside the window and loaded when needed</td><td>Between sessions</td><td>A student's preferred time of day</td></tr>
+    <tr><td>Retrieved library</td><td>Long, stable documents, searched; the best few chunks come back</td><td>Stored permanently; on the desk only when returned</td><td>The jammed-filament section of a manual</td></tr>
+    <tr><td>Cleared or summarized</td><td>Stale tool results</td><td>Dropped from the desk</td><td>A calendar listing already used</td></tr>
+  </table>
+  <ul>
+    <li>Every model call starts empty; the program resends the list, so each tool result is billed again at every later call.</li>
+    <li>More tokens do not mean better recall: context rot. Aim for the fewest high-signal tokens.</li>
+    <li>Permissions such as training status come from real records through a tool, never from the model's own note.</li>
+    <li>Retrieval quality (chunking, labels, filters) limits answer quality.</li>
+  </ul>
+  <p><a href="../lessons/0001-context-and-memory-in-an-agent.html">Back to the lesson</a></p>
+</main>
+</body>
+</html>

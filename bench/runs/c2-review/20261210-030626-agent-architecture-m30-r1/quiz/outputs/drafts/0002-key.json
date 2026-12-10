@@ -1,0 +1,51 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "The difference is who owns the control flow: in a workflow the program's code decides the sequence of steps, and the model only does the work inside each step. Having no tools (a) or using a cheaper model (d) does not decide it, and a model choosing each next step (c) describes an agent.",
+      "distractors": {"a": "M8", "c": "M9", "d": "M10"}
+    },
+    {
+      "id": "q2",
+      "answer": "b",
+      "rationale": "False. What makes a system an agent is that the model chooses the next step; calling a model at several steps does not. When code fixes the order, it is a workflow, however many model calls it makes. Answering True shows the idea that any use of a model, or several calls, makes a system an agent (M7).",
+      "distractors": {"a": "M7"}
+    },
+    {
+      "id": "q3",
+      "answer": "workflow",
+      "accepted": ["a workflow", "it is a workflow", "workflow."],
+      "rationale": "The program's code fixes the order (look up, then answer), and the model does not choose steps, so the code owns the control flow. Answering agent shows M7: treating any system that calls a model as an agent."
+    },
+    {
+      "id": "q4",
+      "answer": "c",
+      "rationale": "The steps and their order are known in advance and must be guaranteed, so code should own the control flow: no model call is spent deciding what to do next, and the order is the same every time. An agent (a, b) pays for flexibility the task does not need (M11). An agent told the steps in its prompt (d) still has the model in charge of following them, so it pays for deciding calls and nothing guarantees the order (M12).",
+      "distractors": {"a": "M11", "b": "M11", "d": "M12"}
+    },
+    {
+      "id": "q5",
+      "answer": "Fewer model calls: the code, not the model, decides each next step.",
+      "accepted": [
+        "fewer model calls",
+        "Fewer model calls, since the model does not have to decide each step.",
+        "It makes fewer model calls, because the code runs the steps and the model is not called to decide each next step.",
+        "The model is not called to decide what to do next, so there are fewer calls.",
+        "No extra calls to decide the next step.",
+        "It doesn't have to decide what to do next, so there are fewer calls.",
+        "Fewer tokens, because the model does not re-read the growing context at every step to choose an action.",
+        "It uses fewer tokens.",
+        "An agent spends extra model calls deciding the next step; a workflow does not."
+      ],
+      "rationale": "In an agent, every step is a model call that decides what happens next, and each call re-reads the growing context. In a workflow the code already knows the next step, so those deciding calls disappear. Predictability and reliability are good reasons too, but they are not about cost, so an answer giving only those is partial."
+    },
+    {
+      "id": "q6",
+      "answer": "a",
+      "rationale": "True. When the needed steps depend on what each result shows and cannot be listed in advance, a fixed sequence cannot cover every case, so letting the model choose the next step is worth its extra cost. Answering False shows the idea that a fixed workflow is always the better choice because it is cheaper (M13).",
+      "distractors": {"b": "M13"}
+    }
+  ]
+}
