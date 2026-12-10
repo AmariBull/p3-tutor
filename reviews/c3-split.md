@@ -40,7 +40,7 @@ The addition of the visual designer is a positive improvement, it increases the 
 
 ## Major review
 
-**Run:** bench/runs/c3-split/TODO
+**Run:** bench/runs/c3-split/20261210-054017-agent-architecture-m30-r1. 
 
 **Live tries:**
 
@@ -50,32 +50,32 @@ TODO
 
 #### Technical correctness and facts
 
-Rating: TODO
+Rating: 4
 
 TODO
 
 #### Pedagogy
 
-Rating: TODO
+Rating: 4
 
 TODO
 
 #### Alignment with the learning goal
 
-Rating: TODO
+Rating: 4
 
 TODO
 
 #### Overall quality
 
-Rating: TODO
+Rating: 4
 
 TODO
 
 ### Compared with the previous step
 
-TODO
+Compared to the previous step there were major advancements made in the presentation of the work. Now the figures and diagrams that are being used look much more sychronized with the contect that is being taught. This in conjunction with the references give a certain level of security to the student whike they use the lessons. Based on the previous run, the teach facts remained at 1.00 which means that all the facts remained present and correct. The length ratio increased from 0.75 to 0.83 so the lesson length increased once again but has not gon over the limit.
 
 ### What the next step should fix
 
-TODO
+The next step should include revisions to the cheatsheet, if time allows a final review can allo the cheatsheet to be impoved a bit more to be useful for guiding the student towards answers in the quiz and recapping content taught in the lesson.
