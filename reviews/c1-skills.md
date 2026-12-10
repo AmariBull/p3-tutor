@@ -13,31 +13,35 @@ Keep every heading as it is, because `p3 check` reads them, and add a round by c
 
 ### Round 1
 
-**Run:** TODO
+**Run:** bench/runs/_live/20261208-195618-agent-architecture-m30-r1, a quick run
 
 **My thoughts:**
 
-TODO
+The teach file looks very well put together, there are detailed explanations and quizzes. An improvement for the page is adding in more visual representations such as diagrams and graphs to help me visualize the information.
+The cheatsheet is very poorly done, I am not a fan of the very brief explanations in the table labeled information and where it goes. A better cheatsheet will include a more detailed snippet as to why the information is important.
+The quiz does not show up in the integrated broswer so I am not able to see the way it shows up. But based on the json in addition to the multiple choice questions, I would add true and false as well as some short answers.
+The learning records that are produced are good and the user can take away valuable information from them.
+The grades results are good and would also be nice in order to see on the browser.
 
 **What changed:**
 
-- Kind: TODO
-- Files: TODO
-- Why: TODO
+- Kind: new skill
+- Files: tutor/.claude/skills/quiz/SKILL.md
+- Why: You asked for true/false and short-answer questions alongside multiple choice, so the new quiz skill requires every quiz of four or more items to include at least one true/false item (a two-option mcq, the form FORMATS.md allows), two short-answer items and one multiple-choice item.
 
 ### Round 2
 
-**Run:** TODO
+**Run:** bench/runs/_live/20261209-001757-agent-architecture-m30-r1, the quiz-only run
 
 **My thoughts:**
 
-TODO
+The updated quiz has improved from the last run, I am still not able to see it within the browser. However the addition of the two option multiple choice questions.
 
 **What changed:**
 
-- Kind: TODO
-- Files: TODO
-- Why: TODO
+- Kind: modified skill
+- Files: tutor/.claude/skills/quiz/SKILL.md
+- Why: You still could not see the quiz in the browser, so the quiz skill now also writes quiz-pages/NNNN.html, a self-contained page with every item as a card you can answer and a "Show my answers" button, built from the quiz file only and never showing the key.
 
 ## Major review
 
