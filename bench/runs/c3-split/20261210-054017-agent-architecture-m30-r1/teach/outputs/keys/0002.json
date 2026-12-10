@@ -1,0 +1,39 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "The model keeps nothing between sessions, so the fact was never loaded into the new session's context; save it as a note or record outside the window and load it at session start.",
+      "accepted": [
+        "Each session starts with an empty context window; add saved notes (memory) that the program writes and loads back in",
+        "The model does not remember across sessions; store the allergy in a database or notes file and put it in the context at the start of the next session"
+      ],
+      "rationale": "Full credit needs both parts: the context is cleared (the model itself does not remember), and the fix is a saved note or record that the program loads back in. Saying the model should learn or be retrained, or that a longer window would keep the Monday chat open, shows the idea that the model itself remembers."
+    },
+    {
+      "id": "q2",
+      "answer": 8300,
+      "tolerance": 50,
+      "rationale": "Call 1 input is 2,000 + 100 = 2,100. Call 2 adds the 500-token result: 2,600. Call 3 adds the 1,000-token result: 3,600. The total is 2,100 + 2,600 + 3,600 = 8,300. An answer of 3,600 counts only the final context and forgets that each call re-sends everything; 5,100 (3,600 plus the 1,500 of tool results) counts the tool results once but not the re-sent prompt."
+    },
+    {
+      "id": "q3",
+      "answer": "c",
+      "rationale": "A stable preference written by the assistant is small, helpful across visits and cheap to load. Training validity is owned by another system and can change, so it should be looked up; the nozzle procedure belongs in the manuals and is retrieved; the booking rule belongs in the system prompt."
+    },
+    {
+      "id": "q4",
+      "answer": "The chunk does not say which machine or material, so a search for the laser cutter and acrylic cannot match it; fix it by prepending the manual title and section heading (or a generated context line) to each chunk.",
+      "accepted": [
+        "It lost its context: no mention of laser cutter or acrylic, so add the machine and section name to each chunk before indexing",
+        "The chunk lacks the machine and material words, so add context such as the manual and section heading to the chunk"
+      ],
+      "rationale": "Full credit needs the cause (the chunk by itself does not name the machine or material) and a fix that restores that context to the chunk. A fix such as a bigger context window or a longer system prompt does not change what the search finds."
+    },
+    {
+      "id": "q5",
+      "answer": "b",
+      "rationale": "Even if everything fits, the tokens are re-sent and billed on every call of the loop, and recall can get worse as the window fills (context rot). Option a ignores both. Option c is false, since models can use long contexts. Option d confuses the window with memory across sessions, which does not exist unless the program saves and loads something."
+    }
+  ]
+}

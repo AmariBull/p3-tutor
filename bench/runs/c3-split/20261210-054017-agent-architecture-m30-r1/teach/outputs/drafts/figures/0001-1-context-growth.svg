@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" font-family="system-ui, 'Segoe UI', Arial, sans-serif">
+  <title>The desk grows with every model call</title>
+  <desc>Four horizontal bars show input tokens for model calls 1 to 4: 1,550, 1,900, 3,950 and 4,150. In each bar after the first, a plain section is material re-sent from the previous call and a hatched section is new on that call. New material is 1,550 on call 1, 350 on call 2, 2,050 on call 3 and 200 on call 4. Together the four calls processed 11,550 input tokens.</desc>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#f7ede4"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#9a4517" stroke-width="3"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="300" fill="#fffdf8"/>
+  <text x="20" y="28" font-size="16" font-weight="700" fill="#1f1d1a">Input tokens on each model call</text>
+
+  <g font-size="15" fill="#1f1d1a">
+    <text x="20" y="74">Call 1</text>
+    <text x="20" y="124">Call 2</text>
+    <text x="20" y="174">Call 3</text>
+    <text x="20" y="224">Call 4</text>
+  </g>
+
+  <!-- Call 1: 1550 -> 170.5 -->
+  <rect x="80" y="52" width="170.5" height="30" fill="url(#hatch)" stroke="#9a4517" stroke-width="2"/>
+  <!-- Call 2: 1550 resent, 350 new -->
+  <rect x="80" y="102" width="170.5" height="30" fill="#e4dfd4" stroke="#1f1d1a" stroke-width="2"/>
+  <rect x="250.5" y="102" width="38.5" height="30" fill="url(#hatch)" stroke="#9a4517" stroke-width="2"/>
+  <!-- Call 3: 1900 resent, 2050 new -->
+  <rect x="80" y="152" width="209" height="30" fill="#e4dfd4" stroke="#1f1d1a" stroke-width="2"/>
+  <rect x="289" y="152" width="225.5" height="30" fill="url(#hatch)" stroke="#9a4517" stroke-width="2"/>
+  <!-- Call 4: 3950 resent, 200 new -->
+  <rect x="80" y="202" width="434.5" height="30" fill="#e4dfd4" stroke="#1f1d1a" stroke-width="2"/>
+  <rect x="514.5" y="202" width="22" height="30" fill="url(#hatch)" stroke="#9a4517" stroke-width="2"/>
+
+  <g font-size="15" font-weight="700" fill="#1f1d1a">
+    <text x="262" y="74">1,550</text>
+    <text x="301" y="124">1,900</text>
+    <text x="526" y="174">3,950</text>
+    <text x="548" y="224">4,150</text>
+  </g>
+
+  <!-- legend -->
+  <rect x="80" y="254" width="22" height="16" fill="#e4dfd4" stroke="#1f1d1a" stroke-width="2"/>
+  <text x="108" y="267" font-size="14" fill="#1f1d1a">re-sent from before</text>
+  <rect x="270" y="254" width="22" height="16" fill="url(#hatch)" stroke="#9a4517" stroke-width="2"/>
+  <text x="298" y="267" font-size="14" fill="#1f1d1a">new this call</text>
+  <text x="620" y="267" font-size="14" font-weight="700" text-anchor="end" fill="#9a4517">Total paid: 11,550</text>
+</svg>

@@ -37,19 +37,6 @@ The addition of the visual designer is a positive improvement, it increases the 
 - Files: tutor/.claude/agents/references-finder.md, tutor/.claude/skills/teach/SKILL.md
 - Why: You wanted a subagent that finds references and cites them in the lesson, so a new references-finder subagent picks the draft's key claims, finds a high-trust source for each, reads it before citing, and writes drafts/NNNN-sources.md with links, supporting passages, corrections and unsupported claims, and the teach skill now adds numbered citations, a References section and the corrections to the draft before the lesson review loop.
 
-### Round 3
-
-**Run:** 
-
-**My thoughts:**
-
-The reference subagent is very helpful in supporting the information that is being taught within the lessons by adding active sources. Seeing this is important to the student ensuring that what is being introduced is not made up or hallucienated. For the final subagent I would like to implement a 
-
-**What changed:**
-
-- Kind: TODO
-- Files: TODO
-- Why: TODO
 
 ## Major review
 

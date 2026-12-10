@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workflows, agents and who owns the control flow</title>
+<style>
+  body { margin: 0; background: #f6f4ef; color: #222; font-family: Georgia, serif; line-height: 1.55; }
+  main { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+  h1 { margin: 0 0 .25rem; font-size: 1.6rem; }
+  .obj { margin: .25rem 0; }
+  .counts { color: #555; font-size: .95rem; margin-bottom: 1.5rem; }
+  .card { background: #fff; border: 1px solid #d8d3c8; border-radius: 10px; padding: 1rem 1.1rem; margin-bottom: 1rem; }
+  .label { display: inline-block; font: .75rem/1 system-ui, sans-serif; text-transform: uppercase; letter-spacing: .05em; background: #e8e2d4; color: #5a4d2e; padding: .3rem .5rem; border-radius: 4px; margin-left: .5rem; }
+  .num { font-weight: bold; }
+  .stem { margin: .6rem 0; }
+  label.opt { display: block; padding: .35rem .5rem; border-radius: 6px; cursor: pointer; }
+  label.opt:hover { background: #f1ede2; }
+  input[type=text] { width: 100%; box-sizing: border-box; padding: .5rem; font: inherit; border: 1px solid #b9b2a2; border-radius: 6px; }
+  button { font: 1rem system-ui, sans-serif; padding: .6rem 1.1rem; border: 0; border-radius: 6px; background: #3b5b4a; color: #fff; cursor: pointer; }
+  #out { white-space: pre-wrap; background: #fff; border: 1px dashed #8a8472; border-radius: 8px; padding: .8rem 1rem; margin-top: 1rem; display: none; font-family: ui-monospace, Consolas, monospace; font-size: .9rem; }
+  #note { display: none; margin-top: .6rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Workflows, agents and who owns the control flow</h1>
+  <p class="obj"><strong>O4:</strong> Tell workflows and agents apart by who owns the control flow, and decide when a fixed workflow is the better choice.</p>
+  <p class="counts">6 items: 3 multiple choice, 1 true/false, 2 short answer.</p>
+  <div id="items"></div>
+  <button type="button" id="show">Show my answers</button>
+  <div id="out"></div>
+  <p id="note">Paste this list into the chat to have it graded.</p>
+</main>
+<script>
+var quiz = {
+  items: [
+    {id: "q1", kind: "Multiple choice", stem: "Which statement tells a workflow and an agent apart?", options: [
+      ["a", "An agent is a newer and more capable version of a workflow that suits any task"],
+      ["b", "In an agent the model chooses the next step, while in a workflow the code fixes it"],
+      ["c", "An agent can call tools to get information, while a workflow cannot call any tools"],
+      ["d", "A workflow has no model inside it, while an agent is built around a language model"]]},
+    {id: "q2", kind: "True/false", stem: "Any program that calls a language model at several points is an agent.", options: [["a", "True"], ["b", "False"]]},
+    {id: "q3", kind: "Short answer", stem: "Your assistant's booking path always does the same three things in the same order: check the calendar, book the slot, confirm to the student. Should that path be built as a workflow or as an agent?"},
+    {id: "q4", kind: "Multiple choice", stem: "Which makerspace job is the best candidate for a fixed workflow, because its steps are known in advance?", options: [
+      ["a", "Answering a student's open question, which may need several different manual searches"],
+      ["b", "Finding why a student's print keeps failing, trying checks until one explains it"],
+      ["c", "Sending a reminder the evening before a booking: read it, write it, send it"],
+      ["d", "Planning a multi-machine project with a student, choosing each question from their replies"]]},
+    {id: "q5", kind: "Short answer", stem: "Choosing a fixed workflow over an agent gains predictability and a lower, steadier cost per request. In one word, what does it give up when a request needs a different path from the one written in advance?"},
+    {id: "q6", kind: "Multiple choice", stem: "A student asks, \"What can I use to cut acrylic?\" If no machine can, the right next lookup is a different material or a different search, and it differs each time. Which design can actually answer requests like this?", options: [
+      ["a", "An agent, because the model can choose a new lookup after each result"],
+      ["b", "A fixed workflow, because it costs less and the sponsor's budget is small"],
+      ["c", "A fixed workflow, because its set lookups can be written to cover every case"]]}
+  ]
+};
+var box = document.getElementById("items");
+quiz.items.forEach(function (it, i) {
+  var card = document.createElement("div");
+  card.className = "card";
+  var head = document.createElement("div");
+  head.innerHTML = '<span class="num">' + (i + 1) + '.</span><span class="label">' + it.kind + '</span>';
+  card.appendChild(head);
+  var stem = document.createElement("p");
+  stem.className = "stem";
+  stem.textContent = it.stem;
+  card.appendChild(stem);
+  if (it.options) {
+    it.options.forEach(function (o) {
+      var l = document.createElement("label");
+      l.className = "opt";
+      var r = document.createElement("input");
+      r.type = "radio"; r.name = it.id; r.value = o[0];
+      l.appendChild(r);
+      l.appendChild(document.createTextNode(" " + (it.kind === "True/false" ? "" : o[0] + ") ") + o[1]));
+      card.appendChild(l);
+    });
+  } else {
+    var t = document.createElement("input");
+    t.type = "text"; t.name = it.id; t.setAttribute("aria-label", "Answer to question " + (i + 1));
+    card.appendChild(t);
+  }
+  box.appendChild(card);
+});
+document.getElementById("show").onclick = function () {
+  var lines = quiz.items.map(function (it) {
+    var v = "";
+    if (it.options) {
+      var c = document.querySelector('input[name="' + it.id + '"]:checked');
+      v = c ? c.value : "";
+    } else {
+      v = document.querySelector('input[name="' + it.id + '"]').value.trim();
+    }
+    return it.id + ": " + v;
+  });
+  var out = document.getElementById("out");
+  out.textContent = lines.join("\n");
+  out.style.display = "block";
+  document.getElementById("note").style.display = "block";
+};
+</script>
+</body>
+</html>

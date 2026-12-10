@@ -1,0 +1,43 @@
+{
+  "quiz": "0001",
+  "submission": "s2",
+  "items": [
+    {
+      "id": "q1",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct. The loop of choose an action, run it, feed the result back is the structure that makes it an agent. A longer prompt or a bigger model only changes what a single call can do."
+    },
+    {
+      "id": "q2",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct. The model only outputs a structured request naming the tool and its arguments. The program around it runs check_calendar and returns the result."
+    },
+    {
+      "id": "q3",
+      "verdict": "wrong",
+      "misconception": "M6",
+      "feedback": "A step limit is the safeguard. The agent is repeating the same edit and getting the same failure, so more steps add nothing; a stopping condition ends the loop and hands the problem back to a person. 'It will eventually fix it' is tempting because each step feels like progress, but it is a common mistake: an agent only changes course if something new comes back. Next time, ask whether the loop could ever end by itself, and if not, it needs a stopping condition."
+    },
+    {
+      "id": "q4",
+      "verdict": "partial",
+      "misconception": "M4",
+      "feedback": "4 is right: three tool requests plus the final answer. Your reason is off: you wrote that the model 'runs' check_calendar, then search_manuals, then check_training_record. The model runs none of them; in each call it only requests one, and the program runs it and calls the model again. Count model calls as one per input it receives: the question plus three results."
+    },
+    {
+      "id": "q5",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct. You gave both parts: the result goes back in as the next input, and the model uses it to decide its next step. The model has no other way to learn what the tool returned, so the loop depends on this step."
+    },
+    {
+      "id": "q6",
+      "verdict": "partial",
+      "misconception": null,
+      "feedback": "The name is part of it, but not the whole. The model chooses from the full description the program gives it: name, what the tool does, and its parameters. A name alone can mislead, for example check_calendar could mean bookings or opening hours. Fix: say it reads the descriptions and picks the one that fits."
+    }
+  ],
+  "summary": "Score: 4 of 6 (67%): 3 correct, 2 partial, 1 wrong. You have the loop structure (q1) and what the model outputs when it picks a tool (q2, q5). Q4 shows that the idea that the model runs the tools itself (M4) is still open, even though q2 was right. That is the one thing to work on. Next step: on paper, trace the three-tool request from q4 and mark each step as done by the model or by the program."
+}

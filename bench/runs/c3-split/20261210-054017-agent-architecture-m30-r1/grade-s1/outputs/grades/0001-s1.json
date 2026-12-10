@@ -1,0 +1,43 @@
+{
+  "quiz": "0001",
+  "submission": "s1",
+  "items": [
+    {
+      "id": "q1",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "You picked d, the loop, which is the defining structure: the model chooses an action, the program runs it, and the result comes back. A longer prompt or a bigger model only changes what a single call can do, not the structure."
+    },
+    {
+      "id": "q2",
+      "verdict": "wrong",
+      "misconception": "M4",
+      "feedback": "The model only outputs a request: the tool's name plus arguments (check_calendar, laser cutter, tomorrow's date). The program around it runs the tool and sends the result back, because the model is just text in, text out and cannot open a booking system. Option a is tempting because the whole system looks like one assistant that 'checks' things; it is a common confusion. Next time ask: what text does the model actually write, and who does the doing?"
+    },
+    {
+      "id": "q3",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "You picked b, the step limit. With the same failure repeating, only a stopping condition ends the loop and hands the problem to a person. The 40 steps already fit in context, so a bigger window adds nothing."
+    },
+    {
+      "id": "q4",
+      "verdict": "wrong",
+      "misconception": "M4",
+      "feedback": "The answer is 4: each call ends in one tool request or the final answer, so three requests plus the final answer is 3 + 1. You wrote that the model runs the three tools itself in one call, but the program runs the tools between calls and feeds each result back in. 'One call' looks right because the whole system feels like one assistant doing everything. To check, count the model's outputs (three requests and one answer), not the tools."
+    },
+    {
+      "id": "q5",
+      "verdict": "partial",
+      "misconception": null,
+      "feedback": "'Sends it back to the model' is the right what: the result goes into the model's next input and the model is called again. You left out the why: the model needs it to choose its next step or write the final answer. Say both parts next time: what happens, then what it is for."
+    },
+    {
+      "id": "q6",
+      "verdict": "partial",
+      "misconception": "M3",
+      "feedback": "The first half is right: the model is given each tool's name and description and picks the one that fits. The second half is wrong: the model does not remember earlier sessions on its own. Each call starts fresh, and anything it 'remembers' has to be put in its input by the program. Keep the answer to the descriptions it is given."
+    }
+  ],
+  "summary": "Score: 3 of 6 (50%): 2 correct, 2 partial, 2 wrong. The one thing to fix is who does what: the model only writes a request, and the program runs the tool and feeds the result back. That slip cost q2 and q4, and the belief that the model remembers by itself cost part of q6. Next step: reread the part of the agent-loop lesson that traces one tool call step by step, then redo q2 and q4 by writing out, for each step, 'model writes' or 'program does'."
+}

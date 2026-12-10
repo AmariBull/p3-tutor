@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" font-family="system-ui, 'Segoe UI', Arial, sans-serif">
+  <title>Retrieval in four steps</title>
+  <desc>Four steps left to right. Step 1, chunk: a manual is split into small pieces. Step 2, index: the chunks are prepared for search by meaning or by keywords. Step 3, search: a student's question finds the best-matching chunks, two of which are highlighted. Step 4, add to the desk: only those top few chunks go onto the desk with the question.</desc>
+  <defs>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f1d1a"/>
+    </marker>
+  </defs>
+  <rect width="640" height="260" fill="#fffdf8"/>
+
+  <!-- step titles -->
+  <g font-size="16" font-weight="700" fill="#1f1d1a" text-anchor="middle">
+    <text x="70" y="30">1 Chunk</text>
+    <text x="225" y="30">2 Index</text>
+    <text x="385" y="30">3 Search</text>
+    <text x="555" y="30">4 Desk</text>
+  </g>
+
+  <!-- 1: manual split into chunks -->
+  <rect x="35" y="50" width="70" height="130" rx="4" fill="#fffdf8" stroke="#1f1d1a" stroke-width="2"/>
+  <g stroke="#1f1d1a" stroke-width="2">
+    <line x1="35" y1="76" x2="105" y2="76"/>
+    <line x1="35" y1="102" x2="105" y2="102"/>
+    <line x1="35" y1="128" x2="105" y2="128"/>
+    <line x1="35" y1="154" x2="105" y2="154"/>
+  </g>
+  <text x="70" y="204" font-size="14" text-anchor="middle" fill="#1f1d1a">Manual</text>
+
+  <!-- 2: index -->
+  <g fill="#fffdf8" stroke="#1f1d1a" stroke-width="2">
+    <rect x="190" y="56" width="70" height="20" rx="3"/>
+    <rect x="190" y="82" width="70" height="20" rx="3"/>
+    <rect x="190" y="108" width="70" height="20" rx="3"/>
+    <rect x="190" y="134" width="70" height="20" rx="3"/>
+    <rect x="190" y="160" width="70" height="20" rx="3"/>
+  </g>
+  <text x="225" y="204" font-size="14" text-anchor="middle" fill="#1f1d1a">meaning or</text>
+  <text x="225" y="222" font-size="14" text-anchor="middle" fill="#1f1d1a">keywords</text>
+
+  <!-- 3: search, two highlighted -->
+  <g stroke="#1f1d1a" stroke-width="2" fill="#fffdf8">
+    <rect x="350" y="56" width="70" height="20" rx="3"/>
+    <rect x="350" y="108" width="70" height="20" rx="3"/>
+    <rect x="350" y="160" width="70" height="20" rx="3"/>
+  </g>
+  <g stroke="#2f6b3a" stroke-width="4" fill="#e7f2e9">
+    <rect x="350" y="82" width="70" height="20" rx="3"/>
+    <rect x="350" y="134" width="70" height="20" rx="3"/>
+  </g>
+  <text x="385" y="204" font-size="14" text-anchor="middle" fill="#1f1d1a">best matches</text>
+  <text x="385" y="222" font-size="14" text-anchor="middle" fill="#2f6b3a">(thick border)</text>
+
+  <!-- 4: desk -->
+  <rect x="500" y="50" width="110" height="130" rx="8" fill="#f7ede4" stroke="#9a4517" stroke-width="3"/>
+  <g stroke="#2f6b3a" stroke-width="4" fill="#e7f2e9">
+    <rect x="515" y="70" width="80" height="20" rx="3"/>
+    <rect x="515" y="100" width="80" height="20" rx="3"/>
+  </g>
+  <rect x="515" y="136" width="80" height="26" rx="3" fill="#fffdf8" stroke="#1f1d1a" stroke-width="2"/>
+  <text x="555" y="154" font-size="14" text-anchor="middle" fill="#1f1d1a">question</text>
+  <text x="555" y="204" font-size="14" text-anchor="middle" fill="#1f1d1a">top few chunks</text>
+
+  <!-- arrows -->
+  <g stroke="#1f1d1a" stroke-width="2.5" fill="none" marker-end="url(#ar)">
+    <path d="M112,115 L184,115"/>
+    <path d="M266,115 L344,115"/>
+    <path d="M426,115 L494,115"/>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "The difference is who owns the control flow: in a workflow the developer's code fixes the steps and their order, in an agent the model decides the next step at run time. An agent is not simply a better version of a workflow (a, M10), tools can be called from either (c, M8), and a workflow can have a model inside it, as a step (d, M11).",
+      "distractors": {"a": "M10", "c": "M8", "d": "M11"}
+    },
+    {
+      "id": "q2",
+      "answer": "b",
+      "rationale": "False. Calling a model does not make a program an agent; what matters is who decides what happens next. If the code fixes the order of the model calls, it is a workflow. Answering True shows M7, that any use of a model makes the system an agent.",
+      "distractors": {"a": "M7"}
+    },
+    {
+      "id": "q3",
+      "answer": "a workflow",
+      "accepted": ["workflow", "a fixed workflow", "fixed workflow", "as a workflow", "it should be a workflow"],
+      "rationale": "The steps and their order are known in advance and never change, so the code can own the control flow; a fixed workflow is cheaper and more predictable, and an agent would add model decisions the path does not need. Answering agent shows M10, that an agent is always the better choice."
+    },
+    {
+      "id": "q4",
+      "answer": "c",
+      "rationale": "The reminder has known steps in a known order (read the booking, write the message, send it), so a fixed workflow is cheaper, more predictable and easier to test. The other three need the next step to depend on what was found or said, which is where an agent's flexibility pays off. Choosing b suggests M10, that an agent is always the better choice; a suggests M16, that any job that searches documents needs an agent; d suggests M13, that any job involving a conversation needs an agent.",
+      "distractors": {"a": "M16", "b": "M10", "d": "M13"}
+    },
+    {
+      "id": "q5",
+      "answer": "flexibility",
+      "accepted": ["flexible", "adaptability", "adaptable", "adaptiveness", "versatility", "being flexible", "the flexibility", "less flexible"],
+      "rationale": "A workflow's steps are fixed in advance, so it cannot adapt to a request that needs a different path; an agent can. That lost adaptability is the price of predictability and lower cost."
+    },
+    {
+      "id": "q6",
+      "answer": "a",
+      "rationale": "The right next lookup differs each time and depends on earlier results, so the steps cannot be written in advance and the model must choose them: that is an agent. Cost matters but does not decide alone (b, M12): a workflow that cannot answer the request is not a saving. Option c assumes a carefully written workflow can cover every case (M14), but the stem says the next lookup differs each time.",
+      "distractors": {"b": "M12", "c": "M14"}
+    }
+  ]
+}

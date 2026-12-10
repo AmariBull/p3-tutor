@@ -95,6 +95,15 @@ An example of a finished entry:
 - Kind: subagent
 - Step added: c3-split
 - Purpose: TODO
-- With and without: reviews/c3-split.md, Round 2 (without) and Round 3 (with)
+- With and without: reviews/c3-split.md, Round 2 (without) and the c3-split full run (with)
+- Review: TODO
+- Kept in final: TODO
+
+### grader
+
+- Kind: subagent
+- Step added: final
+- Purpose: TODO
+- With and without: TODO
 - Review: TODO
 - Kept in final: TODO

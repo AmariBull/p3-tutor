@@ -1,0 +1,64 @@
+{
+  "id": "0002",
+  "objective": "O4",
+  "title": "Workflows, agents and who owns the control flow",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Which statement tells a workflow and an agent apart?",
+      "options": [
+        {"id": "a", "text": "An agent is a newer and more capable version of a workflow that suits any task"},
+        {"id": "b", "text": "In an agent the model chooses the next step, while in a workflow the code fixes it"},
+        {"id": "c", "text": "An agent can call tools to get information, while a workflow cannot call any tools"},
+        {"id": "d", "text": "A workflow repeats its steps in a loop, while an agent runs each of its steps once"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Any program that calls a language model at several points is an agent.",
+      "options": [
+        {"id": "a", "text": "True"},
+        {"id": "b", "text": "False"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "objective": "O4",
+      "stem": "Your assistant's booking path always does the same three things in the same order: check the calendar, book the slot, confirm to the student. Should that path be built as a workflow or as an agent?"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Which makerspace job is the best candidate for a fixed workflow, because its steps are known in advance?",
+      "options": [
+        {"id": "a", "text": "Answering open questions that may need several different manual searches"},
+        {"id": "b", "text": "Finding out why a student's 3D print keeps failing, whatever the cause"},
+        {"id": "c", "text": "Sending a reminder the evening before a booking: read it, write it, send it"},
+        {"id": "d", "text": "Chatting with a student to plan a project that uses several machines"}
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O4",
+      "stem": "Choosing a fixed workflow over an agent gains predictability and a lower, steadier cost per request. In one word, what does it give up?"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "A student asks, \"Which of our machines can cut 6 mm acrylic, and is any of them free on Friday afternoon?\" Which lookups are needed, and how many, depends on what each earlier result says, so the model has to decide the next lookup as it goes. Which design fits this request best?",
+      "options": [
+        {"id": "a", "text": "An agent, because the model must pick each next lookup from earlier results"},
+        {"id": "b", "text": "A fixed workflow, because it costs less and the sponsor's budget is small"},
+        {"id": "c", "text": "A fixed workflow that searches the manuals, then checks the calendar for each machine found"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in an agent",
+  "items": [
+    {
+      "id": "q1",
+      "type": "short",
+      "objective": "O3",
+      "stem": "A student chats with your makerspace assistant on Monday and says they are allergic to a resin. On Wednesday they start a brand-new session and the assistant knows nothing about it. In one or two sentences, why, and what would you add so it could know?"
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "objective": "O3",
+      "stem": "In your assistant, the system prompt and tool descriptions take 2,000 tokens and the student's question takes 100 tokens. The model is called three times: it requests a tool after call 1, requests another after call 2, and writes the final answer in call 3. The first tool result is 500 tokens and the second is 1,000 tokens. Treat the model's own requests as 0 tokens. How many input tokens are processed across all three calls in total?",
+      "unit": "tokens"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Which fact is best kept as a saved note that the assistant loads at the start of a student's session?",
+      "options": [
+        {"id": "a", "text": "Whether a student's laser cutter training is currently valid"},
+        {"id": "b", "text": "The step-by-step nozzle-change procedure for the 3D printer"},
+        {"id": "c", "text": "That a student prefers short answers with no extra detail"},
+        {"id": "d", "text": "The rule that no machine is booked without a training check"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "objective": "O3",
+      "stem": "Your manual search index holds a chunk that says only: \"Set power to 70 and speed to 40.\" A student asks how to cut acrylic on the laser cutter, and this chunk is never returned. In one or two sentences, why might that happen, and what is one fix?"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A teammate says: \"Our manuals total about 800 pages, so let's pick a model with a window big enough to hold them all and skip retrieval.\" Which reply is the strongest?",
+      "options": [
+        {"id": "a", "text": "Agreed, a window that fits everything removes all quality and cost concerns"},
+        {"id": "b", "text": "Fitting is not enough: the pages are re-sent on every call, costing more"},
+        {"id": "c", "text": "Disagree, since a model can never use more than a few pages at once"},
+        {"id": "d", "text": "Agreed, because the model will remember the pages for later sessions too"}
+      ]
+    }
+  ]
+}
