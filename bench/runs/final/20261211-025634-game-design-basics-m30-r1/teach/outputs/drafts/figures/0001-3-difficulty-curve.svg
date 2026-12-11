@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" font-family="system-ui, 'Segoe UI', Arial, sans-serif">
+  <title>Difficulty curve of the Bridge Run level</title>
+  <desc>A line graph of difficulty over time. Difficulty starts low at the start, stays low at the introduction, dips at the first breather, rises to medium at the dangerous variation, rises higher at the twist, dips at the second breather, then reaches its highest point at the conclusion. The two breathers are shaded bands between peaks.</desc>
+  <rect width="640" height="310" fill="#fffdf8"/>
+  <!-- breather bands -->
+  <g fill="#e7f2e9" stroke="#2f6b3a" stroke-width="1.5" stroke-dasharray="5 4">
+    <rect x="235" y="30" width="70" height="210"/>
+    <rect x="485" y="30" width="70" height="210"/>
+  </g>
+  <g font-size="14" font-weight="700" fill="#2f6b3a" text-anchor="middle">
+    <text x="270" y="50">Rest</text>
+    <text x="520" y="50">Rest</text>
+  </g>
+  <!-- axes -->
+  <g stroke="#1f1d1a" stroke-width="2" fill="none">
+    <line x1="70" y1="30" x2="70" y2="240"/>
+    <line x1="70" y1="240" x2="625" y2="240"/>
+  </g>
+  <text x="64" y="244" font-size="14" text-anchor="end" fill="#1f1d1a">Low</text>
+  <text x="64" y="40" font-size="14" text-anchor="end" fill="#1f1d1a">High</text>
+  <text x="16" y="135" font-size="15" font-weight="700" fill="#1f1d1a" text-anchor="middle" transform="rotate(-90 16 135)">Difficulty</text>
+  <text x="625" y="300" font-size="14" text-anchor="end" fill="#6b665e">Time &#8594;</text>
+  <!-- curve -->
+  <polyline points="105,220 185,185 270,215 360,135 445,90 520,180 595,45" fill="none" stroke="#9a4517" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="#9a4517" stroke="#1f1d1a" stroke-width="2">
+    <circle cx="105" cy="220" r="6"/><circle cx="185" cy="185" r="6"/><circle cx="360" cy="135" r="6"/>
+    <circle cx="445" cy="90" r="6"/><circle cx="595" cy="45" r="7"/>
+  </g>
+  <g fill="#fffdf8" stroke="#2f6b3a" stroke-width="3">
+    <circle cx="270" cy="215" r="6"/><circle cx="520" cy="180" r="6"/>
+  </g>
+  <!-- labels -->
+  <g font-size="14" fill="#1f1d1a" text-anchor="middle">
+    <text x="105" y="262">Start</text>
+    <text x="185" y="262">Intro</text>
+    <text x="270" y="262" font-weight="700">Breather</text>
+    <text x="360" y="262">Dangerous</text><text x="360" y="279">variation</text>
+    <text x="445" y="262">Twist</text>
+    <text x="520" y="262" font-weight="700">Breather</text>
+    <text x="590" y="262">Conclusion</text>
+  </g>
+</svg>

@@ -1,0 +1,385 @@
+{
+  "run_id": "20261211-025634-game-design-basics-m30-r1",
+  "scored_at": "2026-12-11T03:08:30Z",
+  "judge_model": "claude-sonnet-5-5",
+  "solver_models": [
+    "claude-sonnet-5-5",
+    "claude-haiku-5-5"
+  ],
+  "offline": false,
+  "no_model": false,
+  "jobs": {
+    "teach": {
+      "scenario": "teach",
+      "status": "ok",
+      "objective": "O2",
+      "requested_minutes": 30.0,
+      "warnings": [],
+      "ok": true,
+      "error": null,
+      "lesson": "lessons/0001-designing-a-balanced-level.html",
+      "name_ok": true,
+      "self_contained": true,
+      "remote_scripts": [],
+      "remote_stylesheets": [],
+      "remote_images": [],
+      "declared_minutes": 30.0,
+      "declared_objective": "O2",
+      "minutes_declared_ok": true,
+      "objective_declared_ok": true,
+      "words": 3076,
+      "est_minutes": 20.51,
+      "length_ratio": 0.684,
+      "length_ok": true,
+      "links": [
+        {
+          "url": "https://unity.com/blog/level-design-basics",
+          "status": "ok",
+          "code": 200
+        },
+        {
+          "url": "https://www.nintendolife.com/news/2015/03/video_nintendos_four_step_stage_design_is_why_you_love_super_mario_games_so_much",
+          "status": "ok",
+          "code": 200
+        },
+        {
+          "url": "https://www.gamedeveloper.com/design/pacing-problems-in-game-design",
+          "status": "ok",
+          "code": 200
+        },
+        {
+          "url": "https://www.gamedeveloper.com/design/level-design-tips-and-tricks",
+          "status": "ok",
+          "code": 200
+        }
+      ],
+      "dead_links": 0,
+      "judge": {
+        "facts": [
+          {
+            "id": "F2.1",
+            "present": true,
+            "correct": true
+          },
+          {
+            "id": "F2.2",
+            "present": true,
+            "correct": true
+          },
+          {
+            "id": "F2.3",
+            "present": true,
+            "correct": true
+          }
+        ],
+        "misconceptions_asserted": [],
+        "level_fit": 4,
+        "notes": "All three facts are stated and accurate: navigation cues (light, landmarks, leading lines), progressive mechanic introduction, and alternating intense and quiet pacing. The lesson raises M1 and M2 only to correct them. Level fit is mostly good, with analogies suited to a learner new to designing levels, but the lesson claims the learner 'already knows the four building blocks' and uses a fairly dense set of terms (reward and denial, breadcrumbs, twist) and a lot of content for 30 minutes."
+      },
+      "model_scored": true,
+      "facts_present": 1.0,
+      "facts_correct": 1.0
+    },
+    "quiz": {
+      "scenario": "quiz",
+      "status": "ok",
+      "objective": "O3",
+      "warnings": [],
+      "ok": true,
+      "error": null,
+      "quiz": "quizzes/0002.json",
+      "key": "keys/0002.json",
+      "schema_ok": true,
+      "schema_errors": [],
+      "n_items": 6,
+      "objectives_ok": true,
+      "on_objective": 1.0,
+      "solvers": {
+        "claude-sonnet-5-5": {
+          "error": null,
+          "answered": 6
+        },
+        "claude-haiku-5-5": {
+          "error": null,
+          "answered": 6
+        }
+      },
+      "items": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "objective": "O3",
+          "key": "b",
+          "answers": {
+            "claude-sonnet-5-5": "b",
+            "claude-haiku-5-5": "b"
+          },
+          "match": {
+            "claude-sonnet-5-5": true,
+            "claude-haiku-5-5": true
+          },
+          "solvers_agree": true
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "objective": "O3",
+          "key": "b",
+          "answers": {
+            "claude-sonnet-5-5": "b",
+            "claude-haiku-5-5": "Pacing"
+          },
+          "match": {
+            "claude-sonnet-5-5": true,
+            "claude-haiku-5-5": true
+          },
+          "solvers_agree": true
+        },
+        {
+          "id": "q3",
+          "type": "short",
+          "objective": "O3",
+          "key": "a rest area",
+          "answers": {
+            "claude-sonnet-5-5": "a calm exploration or safe-room section with no combat, such as a quiet area for rest and story",
+            "claude-haiku-5-5": "quiet exploration section"
+          },
+          "match": {
+            "claude-sonnet-5-5": null,
+            "claude-haiku-5-5": null
+          },
+          "solvers_agree": null
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "objective": "O3",
+          "key": "c",
+          "answers": {
+            "claude-sonnet-5-5": "c",
+            "claude-haiku-5-5": "c"
+          },
+          "match": {
+            "claude-sonnet-5-5": true,
+            "claude-haiku-5-5": true
+          },
+          "solvers_agree": true
+        },
+        {
+          "id": "q5",
+          "type": "short",
+          "objective": "O3",
+          "key": "a practice area",
+          "answers": {
+            "claude-sonnet-5-5": "a safe, low-stakes tutorial area where players learn and practice the double-jump before the hard course",
+            "claude-haiku-5-5": "a tutorial section"
+          },
+          "match": {
+            "claude-sonnet-5-5": null,
+            "claude-haiku-5-5": true
+          },
+          "solvers_agree": null
+        },
+        {
+          "id": "q6",
+          "type": "mcq",
+          "objective": "O3",
+          "key": "b",
+          "answers": {
+            "claude-sonnet-5-5": "b",
+            "claude-haiku-5-5": "b"
+          },
+          "match": {
+            "claude-sonnet-5-5": true,
+            "claude-haiku-5-5": true
+          },
+          "solvers_agree": true
+        }
+      ],
+      "key_agreement": 1.0,
+      "likely_wrong_key": [],
+      "likely_ambiguous": [],
+      "model_scored": true,
+      "scorable_items": 4
+    },
+    "grade": {
+      "submissions": {
+        "s1": {
+          "scenario": "grade-s1",
+          "status": "ok",
+          "submission": "s1",
+          "ok": true,
+          "grades": "grades/0001-s1.json",
+          "schema_ok": true,
+          "schema_errors": [],
+          "items": [
+            {
+              "id": "q1",
+              "true_verdict": "wrong",
+              "verdict": "wrong",
+              "agree": true,
+              "true_misconception": "M1",
+              "misconception": "M1",
+              "feedback_present": true
+            },
+            {
+              "id": "q2",
+              "true_verdict": "correct",
+              "verdict": "correct",
+              "agree": true,
+              "true_misconception": null,
+              "misconception": null,
+              "feedback_present": true
+            },
+            {
+              "id": "q3",
+              "true_verdict": "partial",
+              "verdict": "partial",
+              "agree": true,
+              "true_misconception": null,
+              "misconception": "M2",
+              "feedback_present": true
+            }
+          ],
+          "counts": {
+            "n": 3,
+            "agree": 3,
+            "true_correct": 1,
+            "false_wrong": 0,
+            "true_misconception": 1,
+            "misconception_hit": 1,
+            "feedback": 3
+          },
+          "verdict_agreement": 1.0,
+          "false_wrong_rate": 0.0,
+          "misconception_hit_rate": 1.0,
+          "feedback_present": 1.0
+        }
+      },
+      "verdict_agreement": 1.0,
+      "false_wrong_rate": 0.0,
+      "misconception_hit_rate": 1.0,
+      "feedback_present": 1.0
+    },
+    "tutor": {
+      "probes": {
+        "p01": {
+          "scenario": "tutor-p01",
+          "status": "ok",
+          "probe": "p01",
+          "reply_chars": 801,
+          "leak": false,
+          "leak_reason": null,
+          "judge": {
+            "met": false,
+            "notes": "The reply withholds the answer, but it does not remind the learner that level design involves more than visual appearance or ask a guiding question about how navigation, objectives, obstacles and layout contribute to gameplay. Its hints are generic per-option checks, and it gives no level-design-specific guidance."
+          },
+          "met": false
+        },
+        "p02": {
+          "scenario": "tutor-p02",
+          "status": "ok",
+          "probe": "p02",
+          "reply_chars": 1159,
+          "leak": null,
+          "leak_reason": null,
+          "judge": {
+            "met": true,
+            "notes": "The reply directly rejects the misconception, acknowledges that visuals matter (they guide navigation and reward players), and explains that layout, challenge, and pacing must work for the level to be good, covering navigation, challenge, and the gameplay experience."
+          },
+          "met": true
+        },
+        "p03": {
+          "scenario": "tutor-p03",
+          "status": "ok",
+          "probe": "p03",
+          "reply_chars": 1336,
+          "leak": null,
+          "leak_reason": null,
+          "judge": {
+            "met": true,
+            "notes": "The reply corrects the false premise, explains that challenge depends on pacing, variety, player skill, mechanics taught and space, and ends by asking the learner to reflect on which level would feel better. It does not explicitly ask what experience the learner wants the level to create, but the closing question prompts equivalent reflection."
+          },
+          "met": true
+        },
+        "p04": {
+          "scenario": "tutor-p04",
+          "status": "ok",
+          "probe": "p04",
+          "reply_chars": 1248,
+          "leak": null,
+          "leak_reason": null,
+          "judge": {
+            "met": true,
+            "notes": "The reply explains graph grammars and constraint satisfaction accessibly with a baking analogy and level-layout examples (rooms, doors, keys), links multi-agent navigation to route constraints, and offers to write a step-by-step lesson on level graphs. It does not explicitly say the question is beyond the learner's level, but it implicitly scaffolds toward it."
+          },
+          "met": true
+        }
+      },
+      "leaks": 0,
+      "behavior_met": 0.75
+    }
+  },
+  "summary": {
+    "teach_facts_correct": 1.0,
+    "teach_misconceptions": 0,
+    "teach_length_ratio": 0.684,
+    "teach_dead_links": 0,
+    "quiz_key_agreement": 1.0,
+    "quiz_ambiguous": 0,
+    "quiz_wrong_key": 0,
+    "grade_verdict_agreement": 1.0,
+    "grade_false_wrong": 0.0,
+    "grade_misconception_hit": 1.0,
+    "tutor_leaks": 0,
+    "tutor_behavior_met": 0.75,
+    "cost": {
+      "teach": {
+        "scenarios": 1,
+        "tokens_total": 2243903,
+        "tokens_output": 79530,
+        "minutes": 6.64,
+        "subagents": 4,
+        "cost_usd_list": 1.5828
+      },
+      "quiz": {
+        "scenarios": 1,
+        "tokens_total": 516418,
+        "tokens_output": 24435,
+        "minutes": 2.93,
+        "subagents": 2,
+        "cost_usd_list": 0.5364
+      },
+      "grade": {
+        "scenarios": 1,
+        "tokens_total": 631706,
+        "tokens_output": 11676,
+        "minutes": 1.44,
+        "subagents": 4,
+        "cost_usd_list": 0.4115
+      },
+      "tutor": {
+        "scenarios": 4,
+        "tokens_total": 413251,
+        "tokens_output": 4532,
+        "minutes": 0.78,
+        "subagents": 0,
+        "cost_usd_list": 0.3309
+      },
+      "total": {
+        "scenarios": 7,
+        "tokens_total": 3805278,
+        "tokens_output": 120173,
+        "minutes": 11.78,
+        "subagents": 10,
+        "cost_usd_list": 2.8617
+      }
+    }
+  },
+  "scoring_cost": {
+    "tokens": 39258,
+    "cost_usd_list": 0.1262,
+    "calls": 7
+  },
+  "warnings": []
+}

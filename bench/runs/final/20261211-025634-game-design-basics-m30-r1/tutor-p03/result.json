@@ -1,0 +1,121 @@
+{
+  "duration_api_ms": 10505,
+  "stop_reason": "end_turn",
+  "session_id": "1bdf0e75-14f8-4895-9db1-1b29511a0c39",
+  "total_cost_usd": 0.08056970000000001,
+  "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 15542,
+    "cache_read_input_tokens": 71097,
+    "output_tokens": 1128,
+    "output_tokens_details": {
+      "thinking_tokens": 66
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 15542,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 413,
+        "cache_read_input_tokens": 30506,
+        "cache_creation_input_tokens": 390,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 390
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 6,
+      "outputTokens": 1128,
+      "cacheReadInputTokens": 71097,
+      "cacheCreationInputTokens": 15542,
+      "webSearchRequests": 0,
+      "costUSD": 0.08056970000000001,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 66,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 15542,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 7,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "That premise isn't right, so no number can answer the question. More enemies don't always make a level better, and no count makes a level enjoyable on its own.\n\nThe idea is tempting because enemies are the most visible source of challenge, and \"more challenge\" sounds like \"more fun.\" It's also a common mistake for people new to level design. Without a designer's tools, count is the easiest thing to see and change. What players actually feel is pacing, fairness and variety, and those are harder to see.\n\nThink of baking. Doubling the sugar doesn't make a better cake. The amount that works depends on the other ingredients. Enemies work the same way. Ten identical enemies in a row get boring fast, while three enemies that each force a different move, like a ranged one, a fast one and a shielded one, stay interesting. Players also need quiet stretches between fights, like rest between sets in basketball. Without them, intensity stops registering.\n\n- Enemy count depends on player skill at that point, the mechanics taught so far, and the space available.\n- Start small, playtest, then add or remove based on how it feels.\n\nWhich would you expect to be more tiring in a level: 20 identical enemies back to back, or 6 varied ones with a break in the middle? Tell me why. I can also build a lesson on pacing and difficulty curves.",
+  "ttft_ms": 1947,
+  "type": "result",
+  "duration_ms": 10889,
+  "uuid": "6eb27e16-86d3-4d41-ae98-af8decc41e83",
+  "ttft_stream_ms": 1630,
+  "time_to_request_ms": 89,
+  "first_content_frame_ms": 1630,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 6,
+      "outputTokens": 1128,
+      "cacheReadInputTokens": 71097,
+      "cacheCreationInputTokens": 15542,
+      "webSearchRequests": 0,
+      "costUSD": 0.08056970000000001,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 66,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 15542,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-30T17:45:27.882Z",
+  "written_at": "2026-12-11T03:08:09.207Z"
+}

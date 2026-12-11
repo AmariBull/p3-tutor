@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" font-family="system-ui, 'Segoe UI', Arial, sans-serif">
+  <title>Guidance cues in a side-view platformer level</title>
+  <desc>A side view of a level with four platforms running left to right. The player stands at the start on the left. The first platform has chevrons on its floor pointing right (a leading line). Arcs of coins trace the jumps between platforms (breadcrumbs). At the far right a tall dark tower glows with bright light, acting as a landmark that draws the eye.</desc>
+  <rect width="640" height="280" fill="#fffdf8"/>
+  <!-- platforms -->
+  <g fill="#e4dfd4" stroke="#6b665e" stroke-width="2">
+    <rect x="20" y="200" width="130" height="22"/>
+    <rect x="200" y="180" width="80" height="22"/>
+    <rect x="330" y="160" width="80" height="22"/>
+    <rect x="470" y="200" width="150" height="22"/>
+  </g>
+  <!-- leading line: chevrons -->
+  <g fill="none" stroke="#9a4517" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M45 204 l7 7 l-7 7"/>
+    <path d="M70 204 l7 7 l-7 7"/>
+    <path d="M95 204 l7 7 l-7 7"/>
+    <path d="M120 204 l7 7 l-7 7"/>
+  </g>
+  <!-- player -->
+  <circle cx="50" cy="170" r="8" fill="#1f1d1a"/>
+  <rect x="44" y="178" width="12" height="20" fill="#1f1d1a"/>
+  <text x="50" y="150" font-size="15" font-weight="700" text-anchor="middle" fill="#1f1d1a">Start</text>
+  <!-- coins -->
+  <g fill="#f0b429" stroke="#7a5a00" stroke-width="2">
+    <circle cx="162" cy="168" r="7"/><circle cx="175" cy="152" r="7"/><circle cx="188" cy="168" r="7"/>
+    <circle cx="292" cy="148" r="7"/><circle cx="305" cy="132" r="7"/><circle cx="318" cy="148" r="7"/>
+    <circle cx="422" cy="150" r="7"/><circle cx="440" cy="132" r="7"/><circle cx="458" cy="150" r="7"/>
+  </g>
+  <!-- breadcrumbs label -->
+  <text x="130" y="100" font-size="15" font-weight="700" fill="#1f1d1a">Breadcrumbs: coins trace the jumps</text>
+  <path d="M200 106 L180 142" stroke="#1f1d1a" stroke-width="1.5" fill="none"/>
+  <!-- tower with glow -->
+  <circle cx="578" cy="110" r="46" fill="#ffe9a0" opacity="0.45"/>
+  <circle cx="578" cy="110" r="28" fill="#ffe9a0" opacity="0.8"/>
+  <rect x="560" y="95" width="36" height="105" fill="#3a2f26" stroke="#1f1d1a" stroke-width="2"/>
+  <polygon points="556,95 578,70 600,95" fill="#3a2f26" stroke="#1f1d1a" stroke-width="2"/>
+  <rect x="570" y="115" width="16" height="22" fill="#ffd54a" stroke="#7a5a00" stroke-width="1.5"/>
+  <text x="620" y="40" font-size="15" font-weight="700" text-anchor="end" fill="#1f1d1a">Landmark: lit tower</text>
+  <text x="620" y="252" font-size="15" text-anchor="end" fill="#1f1d1a">Light draws the eye to it</text>
+  <text x="20" y="252" font-size="15" fill="#1f1d1a">Leading line: floor chevrons</text>
+</svg>

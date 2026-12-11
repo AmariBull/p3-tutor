@@ -1,0 +1,39 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "A landmark lets players orient themselves while they still explore. Finer textures do not help navigation, more enemies adds challenge without direction, and a permanent arrow guides so heavily that the exploration the designer wants disappears.",
+      "distractors": {"a": "M1"}
+    },
+    {
+      "id": "q2",
+      "answer": "b",
+      "rationale": "Rooms that feel alike with nothing building up or standing out is a pacing problem: intensity never rises or falls. Nobody got lost (not navigation), almost nobody died (not difficulty), and the comments say nothing about story."
+    },
+    {
+      "id": "q3",
+      "answer": "a rest area",
+      "accepted": ["rest area", "a rest section", "a quiet section", "quiet section", "a quiet area", "a calm section", "a calm area", "a low-intensity section", "a lower-intensity section", "a slower section", "a break", "a breather", "downtime", "a rest", "an exploration section", "an exploration area", "a puzzle section", "a puzzle area", "a safe area", "a safe room", "a quiet moment", "a quiet exploration section", "a calm exploration section", "a break between fights"],
+      "rationale": "Pacing alternates intense encounters with quieter moments such as rest, exploration or a puzzle, so players recover and the next fight feels fresh. Answers such as more enemies or a harder fight show a belief that challenge alone makes a level engaging."
+    },
+    {
+      "id": "q4",
+      "answer": "c",
+      "rationale": "Environmental storytelling arranges objects and layout so players infer what happened: overturned chairs, spilled food and an open back door suggest a hasty exit. Neatly racked weapons and made beds suggest an orderly leaving, and a decorative statue adds appearance but says nothing about the soldiers.",
+      "distractors": {"a": "M1"}
+    },
+    {
+      "id": "q5",
+      "answer": "a practice area",
+      "accepted": ["practice area", "a practice section", "a tutorial", "a tutorial section", "a safe practice area", "a safe area to practice the double jump", "a safe low-risk area to practice", "an easy area to practice the double jump", "a low-risk area to learn the double jump", "an introduction to the double jump", "an introduction to the mechanic", "a safe introduction to the double jump", "a safe space to learn the double jump", "an easy introduction to the new mechanic", "a section that teaches the double jump", "easy double-jump challenges first", "easy jumps to practice the new ability"],
+      "rationale": "Difficulty should ramp as players learn: a new mechanic is introduced in a low-risk setting, then tested in harder combinations. Making the course shorter or only slightly easier misses that players were never taught the skill."
+    },
+    {
+      "id": "q6",
+      "answer": "b",
+      "rationale": "False: boredom can come from poor pacing, no variety or unclear goals, and piling on enemies and obstacles raises quantity without fixing the cause. Challenge is not the same as more obstacles."
+    }
+  ]
+}

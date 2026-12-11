@@ -1,0 +1,35 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "Difficulty and interest come from new demands on skill, not from a pile of the same obstacle. Option a shows M2 (more obstacles means better or harder); option c shows M1 (visuals fix gameplay).",
+      "distractors": {"a": "M2", "c": "M1"}
+    },
+    {
+      "id": "q2",
+      "answer": "c",
+      "rationale": "Reward and denial shows the goal, hides it along the route, then shows it again closer. Option a is telling, not guiding; option d has no choice to guide.",
+      "distractors": {"a": "M3", "d": "M3"}
+    },
+    {
+      "id": "q3",
+      "answer": "The introduction uses the mechanic safely with no real penalty; the dangerous variation uses the same mechanic with a threat or real cost.",
+      "accepted": ["introduction is safe, variation adds danger", "same mechanic but with risk or stakes", "safe first use versus the same mechanic under danger"],
+      "rationale": "Both use the same mechanic. The introduction lets the player experiment safely; the dangerous variation raises stakes to check they learned it. Saying the variation adds a new mechanic confuses it with the twist."
+    },
+    {
+      "id": "q4",
+      "answer": "a",
+      "rationale": "A new mechanic should first appear in a safe place. Option c shows M2 (more obstacles as the fix); option b over-relies on telling instead of teaching through the level.",
+      "distractors": {"b": "M3", "c": "M2"}
+    },
+    {
+      "id": "q5",
+      "answer": "A breather lets the player recover and absorb what they learned, so the next peak can rise without exhausting them.",
+      "accepted": ["so the player can rest", "to avoid fatigue or burnout", "pacing: gives rhythm between intense moments", "lets players explore and recover"],
+      "rationale": "Pacing alternates tension and rest. Any answer about recovery, rhythm, exploring or avoiding fatigue is correct. Saying it makes the level easier overall misses that the next peak is still higher."
+    }
+  ]
+}

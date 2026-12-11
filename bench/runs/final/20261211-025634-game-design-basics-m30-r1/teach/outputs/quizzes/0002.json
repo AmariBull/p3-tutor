@@ -1,0 +1,55 @@
+{
+  "id": "0002",
+  "objective": "O2",
+  "title": "Guiding, teaching and pacing a level",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O2",
+      "stem": "A playtester finishes a level where 40 identical enemies appear in a row. They say it felt long but never got more interesting. What is the best diagnosis?",
+      "options": [
+        {"id": "a", "text": "The level is too easy, so add more enemies of that type"},
+        {"id": "b", "text": "The level repeats one demand, so add new skills or combinations"},
+        {"id": "c", "text": "The level looks plain, so improve the art and lighting only"},
+        {"id": "d", "text": "The level is too hard, so remove every enemy from the level"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O2",
+      "stem": "Which design is the best example of reward and denial for guiding players toward a goal?",
+      "options": [
+        {"id": "a", "text": "A text pop-up repeatedly tells players where the goal is"},
+        {"id": "b", "text": "The goal stays hidden until the player stands right beside it"},
+        {"id": "c", "text": "A tall tower is seen, then hidden by cliffs, then seen again closer"},
+        {"id": "d", "text": "A long hallway has one door and no other possible direction"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "objective": "O2",
+      "stem": "In the four-step arc (introduction, dangerous variation, twist, conclusion), what is the difference between the introduction and the dangerous variation of the same mechanic?"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O2",
+      "stem": "A level opens with a brand-new wall-jump mechanic used immediately over a spike pit. Most new players quit within a minute. What is the best change?",
+      "options": [
+        {"id": "a", "text": "Let players practice the wall-jump first where failing costs nothing"},
+        {"id": "b", "text": "Add a text tutorial that fills the screen for the full minute"},
+        {"id": "c", "text": "Add more spike pits so players learn through repeated failure"},
+        {"id": "d", "text": "Remove the wall-jump and give players only the basic jump"}
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O2",
+      "stem": "Give one reason a designer places a calm, low-pressure stretch right after an intense challenge."
+    }
+  ]
+}

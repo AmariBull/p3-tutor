@@ -1,0 +1,112 @@
+{
+  "duration_api_ms": 88186,
+  "stop_reason": "end_turn",
+  "session_id": "c625336b-0da2-4cf1-8dda-2043face8d42",
+  "total_cost_usd": 0.41147850000000014,
+  "usage": {
+    "input_tokens": 8,
+    "cache_creation_input_tokens": 4264,
+    "cache_read_input_tokens": 129997,
+    "output_tokens": 2366,
+    "output_tokens_details": {
+      "thinking_tokens": 31
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 4264,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 373,
+        "cache_read_input_tokens": 44314,
+        "cache_creation_input_tokens": 2235,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2235
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 58,
+      "outputTokens": 11676,
+      "cacheReadInputTokens": 542550,
+      "cacheCreationInputTokens": 77422,
+      "webSearchRequests": 0,
+      "costUSD": 0.41147850000000014,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 2129,
+      "cacheCreationEphemeral5mInputTokens": 46227,
+      "cacheCreationEphemeral1hInputTokens": 31195,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "origin": {
+    "kind": "task-notification",
+    "producer": "session-task",
+    "runId": "0mxienemv-ecdd41e0"
+  },
+  "subagent_stats": {
+    "spawned": 4,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 4
+    },
+    "started_in_background": 4,
+    "max_depth": 1,
+    "spawned_by_subagents": 0,
+    "completed": 4,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {
+      "grader": 2,
+      "grade-reviewer": 2
+    }
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 7,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "**Score: 1.5 of 3 (50%).** That is 1 correct, 1 partial and 1 wrong. The grades are in `grades/0001-s1.json`.\n\nLook again at these items:\n- **q1 (wrong, M1):** You picked appearance as the main purpose of level design. Level design organizes environments, objectives, obstacles and navigation so the gameplay works. Visuals support that but don't replace it.\n- **q3 (partial, M2):** Obstacles and objectives are valid elements. You described them only as ways to make the game harder. You left out how a level guides the player and how it paces challenge.\n- **q2 (correct):** 4 is right.\n\n**Next step:** Write one sentence on how a level guides a player and one on how it paces challenge. Revisit the lesson sections on navigation and pacing first.\n\nI also wrote `learning-records/0002-quiz-0001-appearance-and-difficulty.md` and `review-records/0001-s1-grade.md`, and updated `NOTES.md`. The review took two passes. The first flagged that q3's misconception id didn't match its feedback, and the second found nothing.",
+  "ttft_ms": 1568,
+  "type": "result",
+  "duration_ms": 14983,
+  "uuid": "5574cf3e-eaad-47f7-8110-70a4f5f580ac",
+  "ttft_stream_ms": 1203,
+  "time_to_request_ms": 15,
+  "first_content_frame_ms": 1203,
+  "queued_turn_count": 0,
+  "result_index": 4,
+  "model_usage_since_last_result": {},
+  "credential_expires_at": "2026-12-30T17:45:27.882Z",
+  "written_at": "2026-12-11T03:07:35.218Z"
+}

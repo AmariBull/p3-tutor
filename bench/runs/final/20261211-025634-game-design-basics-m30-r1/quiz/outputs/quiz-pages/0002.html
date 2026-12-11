@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagnosing and Fixing Level Design Problems</title>
+<style>
+  body { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; font-family: Georgia, serif; line-height: 1.6; color: #222; background: #fafaf7; }
+  h1 { margin-bottom: .25rem; }
+  .meta { color: #555; font-size: .95rem; }
+  .card { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 1rem 1.2rem; margin: 1.2rem 0; }
+  .label { display: inline-block; font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; background: #e8eef7; color: #2b4a7a; padding: .1rem .5rem; border-radius: 4px; margin-left: .5rem; }
+  .opt { display: block; margin: .4rem 0; cursor: pointer; }
+  input[type=text] { width: 100%; box-sizing: border-box; padding: .5rem; font-size: 1rem; border: 1px solid #aaa; border-radius: 4px; }
+  button { font-size: 1rem; padding: .6rem 1.2rem; border: 0; border-radius: 6px; background: #2b4a7a; color: #fff; cursor: pointer; }
+  #out { white-space: pre-wrap; background: #fff; border: 1px dashed #888; border-radius: 8px; padding: 1rem; margin-top: 1rem; display: none; }
+</style>
+</head>
+<body>
+<h1>Diagnosing and Fixing Level Design Problems</h1>
+<p class="meta"><strong>O3:</strong> Evaluate level design decisions by identifying problems with player navigation, pacing, difficulty, and environmental storytelling and selecting appropriate improvements.</p>
+<p class="meta">6 items: 3 multiple choice, 1 true/false, 2 short answer.</p>
+
+<div class="card" data-id="q1" data-type="mcq">
+  <p><strong>1.</strong><span class="label">Multiple choice</span></p>
+  <p>In playtests of a cave level, players wander between identical-looking tunnels and often lose track of where the goal is. The designer wants players to keep exploring but find their way more easily. Which change fits best?</p>
+  <label class="opt"><input type="radio" name="q1" value="a"> Add finer rock textures and lighting effects to every tunnel</label>
+  <label class="opt"><input type="radio" name="q1" value="b"> Add a distinct lit landmark visible from each tunnel junction</label>
+  <label class="opt"><input type="radio" name="q1" value="c"> Add more enemies in the tunnels so players keep moving</label>
+  <label class="opt"><input type="radio" name="q1" value="d"> Add a permanent on-screen arrow that always points at the goal</label>
+</div>
+
+<div class="card" data-id="q2" data-type="mcq">
+  <p><strong>2.</strong><span class="label">Multiple choice</span></p>
+  <p>Playtesters say a level felt like one long stretch at the same intensity, with no quiet moments and no big moments. They were never lost, and the challenge felt fair. Which design problem do these comments point to?</p>
+  <label class="opt"><input type="radio" name="q2" value="a"> Player navigation</label>
+  <label class="opt"><input type="radio" name="q2" value="b"> Pacing</label>
+  <label class="opt"><input type="radio" name="q2" value="c"> Difficulty</label>
+  <label class="opt"><input type="radio" name="q2" value="d"> Environmental storytelling</label>
+</div>
+
+<div class="card" data-id="q3" data-type="short">
+  <p><strong>3.</strong><span class="label">Short answer</span></p>
+  <p>A level places five intense combat arenas back to back. Playtesters say they feel worn out by the fourth one and stop caring. What kind of lower-intensity section should the designer add between the arenas so players get a break?</p>
+  <input type="text" name="q3" aria-label="Answer to question 3">
+</div>
+
+<div class="card" data-id="q4" data-type="mcq">
+  <p><strong>4.</strong><span class="label">Multiple choice</span></p>
+  <p>A designer wants players to sense that the soldiers who held a guard room fled in a hurry, without any text or cutscene. Which change tells that story best?</p>
+  <label class="opt"><input type="radio" name="q4" value="a"> Add a large, highly detailed statue in the middle of the room</label>
+  <label class="opt"><input type="radio" name="q4" value="b"> Leave weapons racked and beds made, with the front door shut</label>
+  <label class="opt"><input type="radio" name="q4" value="c"> Leave chairs overturned and food spilled, with the back door open</label>
+</div>
+
+<div class="card" data-id="q5" data-type="short">
+  <p><strong>5.</strong><span class="label">Short answer</span></p>
+  <p>A level's first room is easy. Then, with no warning, players must use a brand-new double-jump ability to cross a long gap-filled course, and most of them quit there. What should the designer add before that course so the jump in difficulty is not sudden?</p>
+  <input type="text" name="q5" aria-label="Answer to question 5">
+</div>
+
+<div class="card" data-id="q6" data-type="mcq">
+  <p><strong>6.</strong><span class="label">True/false</span></p>
+  <p>Adding more enemies and obstacles throughout a level is a reliable way to fix a level that playtesters call boring.</p>
+  <label class="opt"><input type="radio" name="q6" value="a"> True</label>
+  <label class="opt"><input type="radio" name="q6" value="b"> False</label>
+</div>
+
+<button type="button" id="show">Show my answers</button>
+<div id="out" aria-live="polite"></div>
+
+<script>
+  document.getElementById('show').addEventListener('click', function () {
+    var lines = [];
+    document.querySelectorAll('.card').forEach(function (card) {
+      var id = card.getAttribute('data-id');
+      var val = '';
+      if (card.getAttribute('data-type') === 'short') {
+        val = card.querySelector('input[type=text]').value.trim();
+      } else {
+        var c = card.querySelector('input[type=radio]:checked');
+        val = c ? c.value : '';
+      }
+      lines.push(id + ': ' + val);
+    });
+    var out = document.getElementById('out');
+    out.style.display = 'block';
+    out.textContent = lines.join('\n') + '\n\nPaste these lines into the chat to have your answers graded.';
+  });
+</script>
+</body>
+</html>

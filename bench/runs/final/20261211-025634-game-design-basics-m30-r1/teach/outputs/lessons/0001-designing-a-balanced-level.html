@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="p3-minutes" content="30">
+  <meta name="p3-objective" content="O2">
+  <title>Designing a balanced level: guide, challenge, and pace</title>
+  <style>
+    :root {
+      --bg: #fffdf8; --text: #1f1d1a; --muted: #6b665e; --rule: #e4dfd4;
+      --accent: #9a4517; --accent-soft: #f7ede4; --warn: #8c2f39; --warn-soft: #f9eaec;
+      --ok: #2f6b3a; --ok-soft: #e7f2e9; --code-bg: #f3efe6;
+      --serif: Charter, "Bitstream Charter", "Iowan Old Style", "Sitka Text", Cambria, Georgia, serif;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --mono: ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171614; --text: #e9e5dc; --muted: #a49e93; --rule: #36332e;
+        --accent: #eaa77a; --accent-soft: #2c231d; --warn: #f0a3ac; --warn-soft: #2f1f22;
+        --ok: #9fd3a8; --ok-soft: #1c2a1f; --code-bg: #23211e;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { font-size: 19px; -webkit-text-size-adjust: 100%; }
+    body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--serif); line-height: 1.6; }
+    main { max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+    p, li { hyphens: auto; }
+    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+    h1, h2, h3 { line-height: 1.25; font-weight: 600; }
+    h1 { font-size: 2.1rem; margin: 0.25rem 0 1rem; }
+    h2 { font-size: 1.45rem; margin: 3rem 0 0.75rem; }
+    h3 { font-size: 1.1rem; margin: 2rem 0 0.5rem; }
+    .kicker, .label, .meta, .section-time, figcaption, summary, th, nav.toc, footer.closing { font-family: var(--sans); }
+    .kicker { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+    .lead { font-size: 1.15rem; }
+    .meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; font-size: 0.85rem; color: var(--muted); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 0.5rem 0; margin: 1.5rem 0; }
+    nav.toc { font-size: 0.9rem; margin: 1.5rem 0 2rem; }
+    nav.toc ol { padding-left: 1.2rem; margin: 0.4rem 0 0; }
+    .section-time { font-size: 0.8rem; font-weight: 400; color: var(--muted); margin-left: 0.4rem; white-space: nowrap; }
+    dfn { font-style: normal; font-weight: 600; }
+    aside.note { font-size: 0.9rem; color: var(--muted); border-left: 2px solid var(--rule); padding-left: 1rem; margin: 1.25rem 0; }
+    .box { border-radius: 6px; padding: 1rem 1.25rem; margin: 1.75rem 0; }
+    .box > :first-child { margin-top: 0; }
+    .box > :last-child { margin-bottom: 0; }
+    .label { display: block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.4rem; }
+    .mission { background: var(--accent-soft); }
+    .mission .label { color: var(--accent); }
+    .misconception { background: var(--warn-soft); border-left: 4px solid var(--warn); }
+    .misconception .label { color: var(--warn); }
+    .worked { border: 1px solid var(--rule); }
+    .worked ol { padding-left: 1.3rem; }
+    .summary { border: 1px solid var(--rule); }
+    figure { margin: 2rem 0; }
+    figure svg { display: block; width: 100%; height: auto; }
+    figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 0.5rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; margin: 1.5rem 0; }
+    th, td { text-align: left; vertical-align: top; padding: 0.45rem 0.6rem; border-bottom: 1px solid var(--rule); }
+    th { font-size: 0.78rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
+    .check { border: 1px solid var(--rule); border-radius: 6px; padding: 1rem 1.25rem; margin: 1.75rem 0; }
+    .check .label { color: var(--accent); }
+    .check p { margin: 0.25rem 0; }
+    .choices { list-style: none; padding: 0; margin: 0.75rem 0 0; display: grid; gap: 0.5rem; }
+    .choices button { width: 100%; text-align: left; font: inherit; font-size: 0.95rem; color: inherit; background: transparent; border: 1px solid var(--rule); border-radius: 6px; padding: 0.55rem 0.8rem; cursor: pointer; }
+    .choices button:hover { border-color: var(--accent); }
+    .choices button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .choices button.right { border-color: var(--ok); background: var(--ok-soft); }
+    .choices button.wrong { border-color: var(--warn); background: var(--warn-soft); }
+    .feedback { font-size: 0.95rem; margin: 0.6rem 0 0; }
+    .feedback:empty { margin: 0; }
+    details { margin-top: 0.75rem; }
+    summary { font-size: 0.85rem; color: var(--accent); cursor: pointer; }
+    details > :not(summary) { margin: 0.5rem 0 0; }
+    .go-further li, .refs li { margin-bottom: 0.6rem; }
+    footer.closing { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: 0.9rem; color: var(--muted); }
+    sup a { text-decoration: none; }
+    @media (max-width: 32rem) { html { font-size: 17px; } h1 { font-size: 1.75rem; } main { padding-top: 2rem; } }
+    @media print {
+      :root { --bg: #fff; --text: #000; --muted: #444; --rule: #ccc; --accent: #000; --accent-soft: #f2f2f2; --warn: #000; --warn-soft: #f2f2f2; --ok: #000; --ok-soft: #fff; --code-bg: #f2f2f2; }
+      html { font-size: 11.5pt; }
+      main { max-width: none; padding: 0; }
+      nav.toc { display: none; }
+      a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.8em; word-break: break-all; }
+      .box, .check, figure, table { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+<main>
+
+  <header>
+    <div class="kicker">Lesson 1 &middot; 30 minutes</div>
+    <h1>Designing a balanced level: guide, challenge, and pace</h1>
+    <p class="lead">By the end of this lesson you can plan a short platformer level on paper: where the player is guided, where each challenge appears, and how difficulty rises and eases.</p>
+    <div class="meta">
+      <span>Objective O2: apply level design principles to build a balanced, engaging level</span>
+      <span>About 30 minutes</span>
+    </div>
+    <div class="box mission">
+      <span class="label">Why this matters for you</span>
+      <p>You want to design a basic playable level and make decisions that feel balanced and rewarding. You already know the four building blocks: layout, navigation, obstacles and objectives. This lesson is about the order you put them in, which is where most of the craft lives.</p>
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="In this lesson">
+    <strong>In this lesson</strong>
+    <ol>
+      <li><a href="#warm-up">Warm-up</a></li>
+      <li><a href="#guide">Guiding without telling</a></li>
+      <li><a href="#teach">Teaching a mechanic safely</a></li>
+      <li><a href="#curve">The difficulty curve and pacing</a></li>
+      <li><a href="#playtest">Checking your plan</a></li>
+      <li><a href="#practice">Worked example and your turn</a></li>
+      <li><a href="#summary">Summary</a></li>
+      <li><a href="#further">Go further</a></li>
+      <li><a href="#references">References</a></li>
+    </ol>
+  </nav>
+
+  <section id="warm-up">
+    <h2>Warm-up <span class="section-time">2 min</span></h2>
+    <div class="check">
+      <span class="label">Recall</span>
+      <p>Without scrolling up: name the four core elements of level design, and say in one sentence which of them you think does the most to stop a player from feeling lost.</p>
+      <details>
+        <summary>Check your answer</summary>
+        <p>Layout, navigation, obstacles and objectives. Navigation is the one aimed at feeling lost, and the next section is about it. Notice the question was never "which one looks best". A level is judged by how it plays, not by how it looks, and that idea carries through this whole lesson.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="guide">
+    <h2>Guiding without telling <span class="section-time">7 min</span></h2>
+    <p>Think of a new student on the first day of class, walking across a campus. Nobody hands them a map at every corner. They head toward the tall clock tower, follow the crowd, and spot the bright banner over the building entrance. They are being guided, and they do not feel pushed. That is the goal for a level: the player feels like they chose the route, but the design made the right route the easy one to notice.</p>
+    <p>Unity's level design guide calls this guiding players without telling them, and lists a small toolkit.<sup><a href="#ref-1">[1]</a></sup> Each tool is a way to direct attention using the environment instead of an arrow on the screen.</p>
+    <ul>
+      <li><dfn>Light and contrast</dfn>: the eye goes to the brightest or most different thing. A bright door in a dark landscape reads as an exit.<sup><a href="#ref-1">[1]</a></sup></li>
+      <li><dfn>Leading lines</dfn>: pipes, hedge rows, or a change in floor texture that point the way. The guide warns that a line only guides when the player has a choice; in a corridor with one way forward, nothing needs guiding.<sup><a href="#ref-1">[1]</a></sup></li>
+      <li><dfn>Landmarks</dfn>: a tower or mountain on the horizon gives a long-term goal and shows how far the player has come.<sup><a href="#ref-1">[1]</a></sup></li>
+      <li><dfn>Breadcrumbs</dfn>: a line of coins that traces the arc of the jumps ahead. Guidance can be subtle, like a faint crack in a wall, or obvious, like a trail of collectibles.<sup><a href="#ref-1">[1]</a></sup></li>
+    </ul>
+    <p>One more trick pairs well with landmarks: <dfn>reward and denial</dfn>. Show the player their goal, send them on a route where the goal drops out of sight, then let them see it again from closer up.<sup><a href="#ref-1">[1]</a></sup> On a campus it is the clock tower you spot from the gate, lose behind a building, and see again as you round the corner, which tells you that you are almost there.</p>
+
+    <figure>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" font-family="system-ui, 'Segoe UI', Arial, sans-serif">
+  <title>Guidance cues in a side-view platformer level</title>
+  <desc>A side view of a level with four platforms running left to right. The player stands at the start on the left. The first platform has chevrons on its floor pointing right (a leading line). Arcs of coins trace the jumps between platforms (breadcrumbs). At the far right a tall dark tower glows with bright light, acting as a landmark that draws the eye.</desc>
+  <rect width="640" height="280" fill="#fffdf8"/>
+  <g fill="#e4dfd4" stroke="#6b665e" stroke-width="2">
+    <rect x="20" y="200" width="130" height="22"/>
+    <rect x="200" y="180" width="80" height="22"/>
+    <rect x="330" y="160" width="80" height="22"/>
+    <rect x="470" y="200" width="150" height="22"/>
+  </g>
+  <g fill="none" stroke="#9a4517" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M45 204 l7 7 l-7 7"/>
+    <path d="M70 204 l7 7 l-7 7"/>
+    <path d="M95 204 l7 7 l-7 7"/>
+    <path d="M120 204 l7 7 l-7 7"/>
+  </g>
+  <circle cx="50" cy="170" r="8" fill="#1f1d1a"/>
+  <rect x="44" y="178" width="12" height="20" fill="#1f1d1a"/>
+  <text x="50" y="150" font-size="15" font-weight="700" text-anchor="middle" fill="#1f1d1a">Start</text>
+  <g fill="#f0b429" stroke="#7a5a00" stroke-width="2">
+    <circle cx="162" cy="168" r="7"/><circle cx="175" cy="152" r="7"/><circle cx="188" cy="168" r="7"/>
+    <circle cx="292" cy="148" r="7"/><circle cx="305" cy="132" r="7"/><circle cx="318" cy="148" r="7"/>
+    <circle cx="422" cy="150" r="7"/><circle cx="440" cy="132" r="7"/><circle cx="458" cy="150" r="7"/>
+  </g>
+  <text x="130" y="100" font-size="15" font-weight="700" fill="#1f1d1a">Breadcrumbs: coins trace the jumps</text>
+  <path d="M200 106 L180 142" stroke="#1f1d1a" stroke-width="1.5" fill="none"/>
+  <circle cx="578" cy="110" r="46" fill="#ffe9a0" opacity="0.45"/>
+  <circle cx="578" cy="110" r="28" fill="#ffe9a0" opacity="0.8"/>
+  <rect x="560" y="95" width="36" height="105" fill="#3a2f26" stroke="#1f1d1a" stroke-width="2"/>
+  <polygon points="556,95 578,70 600,95" fill="#3a2f26" stroke="#1f1d1a" stroke-width="2"/>
+  <rect x="570" y="115" width="16" height="22" fill="#ffd54a" stroke="#7a5a00" stroke-width="1.5"/>
+  <text x="620" y="40" font-size="15" font-weight="700" text-anchor="end" fill="#1f1d1a">Landmark: lit tower</text>
+  <text x="620" y="252" font-size="15" text-anchor="end" fill="#1f1d1a">Light draws the eye to it</text>
+  <text x="20" y="252" font-size="15" fill="#1f1d1a">Leading line: floor chevrons</text>
+</svg>
+      <figcaption>Figure 1. Four ways to guide a player with the level itself: floor chevrons, coins that trace the jumps, light, and a landmark tower in the distance. Notice that none of them is a sign or an instruction.</figcaption>
+    </figure>
+
+    <div class="box misconception">
+      <span class="label">A common mix-up (M3)</span>
+      <p>"Good guidance means making the path obvious, so nobody is ever lost." This is tempting because a lost player is frustrated. But a path that is too obvious removes the feeling of discovery, and the same Unity guide warns that heavy signposting can make a world feel like a theme park, which suits some games but works against others.<sup><a href="#ref-1">[1]</a></sup> The aim is the lightest hint that still works, tested on real players. If your testers never hesitate, you may have guided too much. If they wander for a minute, add one more cue, not ten.</p>
+    </div>
+
+    <div class="check" data-check>
+      <span class="label">Check yourself</span>
+      <p>Your level has a long, dark tunnel with one fork. The left branch leads to the exit and the right to a dead end. Which change guides players best?</p>
+      <ul class="choices">
+        <li><button type="button" data-correct="false" data-why="A floating arrow works, but it is telling, not guiding. It breaks the feel of discovery and is the heavy-handed option the guide warns about.">Add a glowing arrow sign that points left at the fork</button></li>
+        <li><button type="button" data-correct="false" data-why="Locking the right branch removes the choice entirely. With no choice there is nothing to guide, and the player learns nothing about the space.">Block the right branch with a locked gate players cannot open</button></li>
+        <li><button type="button" data-correct="true" data-why="Light draws the eye, and a lit exit is the example the guide itself gives. The player still chooses, but the left branch is the one that stands out.">Light the left branch with warm light and leave the right dim</button></li>
+      </ul>
+      <p class="feedback" aria-live="polite"></p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>The third option. Lighting is a guide that leaves the choice with the player. The arrow tells instead of guiding, and the locked gate removes the choice.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="teach">
+    <h2>Teaching a mechanic safely <span class="section-time">7 min</span></h2>
+    <p>Good levels also teach. A <dfn>mechanic</dfn> is a thing the player can do, such as jumping, swinging or pushing a block. A player who has never met a mechanic cannot be asked to use it under pressure. So a well-designed level introduces it in a safe place first.</p>
+    <p>Compare it to learning a new recipe. You do not try a three-tier cake first. You make a plain sponge, then add a filling, then a layer, and only then the tiered cake for company. Each step reuses what you learned in the last.</p>
+    <p>Game Maker's Toolkit described the same shape in Nintendo's Super Mario 3D World levels, which Nintendo Life summarized as four steps.<sup><a href="#ref-2">[2]</a></sup> The step names in the table are this lesson's own labels for the four steps the source describes.</p>
+    <table>
+      <thead><tr><th>Step</th><th>What happens</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td>1. Introduction</td><td>The mechanic appears in a safe place, with no cost for failing.</td><td>The player experiments freely.</td></tr>
+        <tr><td>2. Dangerous variation</td><td>The same mechanic returns, now with a threat nearby.</td><td>The player proves they understood.</td></tr>
+        <tr><td>3. Twist</td><td>The mechanic is used in a surprising way.</td><td>Mastery becomes fresh instead of repetitive.</td></tr>
+        <tr><td>4. Conclusion</td><td>A final test uses everything, often ending the level.</td><td>The player feels earned success.</td></tr>
+      </tbody>
+    </table>
+    <p>In the Nintendo Life summary, the conclusion is usually the flagpole at the level's end, reached by using the skills the stage taught.<sup><a href="#ref-2">[2]</a></sup> Notice that nothing here needs a text tutorial. The level itself does the teaching, and Unity's guide gives the same advice: introduce one new ability at a time, in a safe spot, with consistent rules.<sup><a href="#ref-1">[1]</a></sup> A caution: designers often make the first challenge too hard, because they know their own mechanics so well that "easy" feels easy only to them.<sup><a href="#ref-3">[3]</a></sup> Always test the introduction on someone who has never seen the game.</p>
+
+    <figure>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" font-family="system-ui, 'Segoe UI', Arial, sans-serif">
+  <title>The four-step way a level teaches a mechanic</title>
+  <desc>Four boxes in a row joined by arrows. Step 1, Introduction: a platform over a pond, safe with no cost for failing. Step 2, Dangerous variation: the same platform over spikes, a threat nearby. Step 3, Twist: two platforms with arrows of different lengths, the mechanic used in a surprising way. Step 4, Conclusion: a flag, a final test using everything.</desc>
+  <rect width="640" height="290" fill="#fffdf8"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1f1d1a"/></marker>
+  </defs>
+  <g fill="#f7ede4" stroke="#9a4517" stroke-width="2">
+    <rect x="15" y="20" width="135" height="250" rx="8"/>
+    <rect x="173" y="20" width="135" height="250" rx="8"/>
+    <rect x="331" y="20" width="135" height="250" rx="8"/>
+    <rect x="489" y="20" width="135" height="250" rx="8"/>
+  </g>
+  <g stroke="#1f1d1a" stroke-width="2.5" marker-end="url(#ah)">
+    <line x1="150" y1="145" x2="171" y2="145"/>
+    <line x1="308" y1="145" x2="329" y2="145"/>
+    <line x1="466" y1="145" x2="487" y2="145"/>
+  </g>
+  <g font-size="16" font-weight="700" text-anchor="middle" fill="#1f1d1a">
+    <text x="82" y="50">1. Introduction</text>
+    <text x="240" y="50">2. Dangerous</text><text x="240" y="69">variation</text>
+    <text x="398" y="50">3. Twist</text>
+    <text x="556" y="50">4. Conclusion</text>
+  </g>
+  <rect x="45" y="120" width="74" height="12" fill="#e4dfd4" stroke="#6b665e" stroke-width="2"/>
+  <path d="M30 160 q9 -10 18 0 t18 0 t18 0 t18 0 t18 0" fill="none" stroke="#1f5f8a" stroke-width="3"/>
+  <path d="M30 176 q9 -10 18 0 t18 0 t18 0 t18 0 t18 0" fill="none" stroke="#1f5f8a" stroke-width="3"/>
+  <rect x="203" y="120" width="74" height="12" fill="#e4dfd4" stroke="#6b665e" stroke-width="2"/>
+  <g fill="#8c2f39" stroke="#1f1d1a" stroke-width="1.5">
+    <polygon points="188,185 202,150 216,185"/><polygon points="216,185 230,150 244,185"/>
+    <polygon points="244,185 258,150 272,185"/><polygon points="272,185 286,150 300,185"/>
+  </g>
+  <rect x="346" y="110" width="50" height="10" fill="#e4dfd4" stroke="#6b665e" stroke-width="2"/>
+  <rect x="346" y="160" width="50" height="10" fill="#e4dfd4" stroke="#6b665e" stroke-width="2"/>
+  <g stroke="#1f1d1a" stroke-width="3" marker-end="url(#ah)">
+    <line x1="400" y1="115" x2="445" y2="115"/>
+    <line x1="400" y1="165" x2="422" y2="165"/>
+  </g>
+  <line x1="545" y1="105" x2="545" y2="185" stroke="#1f1d1a" stroke-width="4"/>
+  <polygon points="545,105 585,120 545,135" fill="#2f6b3a" stroke="#1f1d1a" stroke-width="2"/>
+  <rect x="520" y="185" width="70" height="10" fill="#e4dfd4" stroke="#6b665e" stroke-width="2"/>
+  <g font-size="15" text-anchor="middle" fill="#1f1d1a">
+    <text x="82" y="230">Safe place,</text><text x="82" y="249">no cost to fail</text>
+    <text x="240" y="230">Same mechanic,</text><text x="240" y="249">threat nearby</text>
+    <text x="398" y="230">Used in a</text><text x="398" y="249">surprising way</text>
+    <text x="556" y="230">Final test of</text><text x="556" y="249">everything</text>
+  </g>
+</svg>
+      <figcaption>Figure 2. A mechanic is taught in four steps: try it safely, face it with danger, see it twisted, then use it in a final test. Each box reuses the same skill; only the situation around it changes.</figcaption>
+    </figure>
+
+    <div class="check" data-check>
+      <span class="label">Check yourself</span>
+      <p>A level adds a swinging rope. Right after the player first grabs it over a harmless pond, a second rope appears over spikes. Which step is the second rope?</p>
+      <ul class="choices">
+        <li><button type="button" data-correct="false" data-why="The introduction is the safe first use. The pond already played that role, since failing there costs nothing.">Introduction, where the rope is used safely</button></li>
+        <li><button type="button" data-correct="false" data-why="A twist changes how the mechanic works or what it is combined with. Same rope, same use, only higher stakes, is not a twist.">Twist, where the rope is used surprisingly</button></li>
+        <li><button type="button" data-correct="true" data-why="Same mechanic, now with danger attached: that is the dangerous variation. It checks the player learned the rope.">Dangerous variation, where the stakes now rise</button></li>
+      </ul>
+      <p class="feedback" aria-live="polite"></p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>The third option. The pond was the introduction. Spikes make it the dangerous variation. A twist would be something like swinging while a platform moves beneath you.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="curve">
+    <h2>The difficulty curve and pacing <span class="section-time">7 min</span></h2>
+    <p>The <dfn>difficulty curve</dfn> is how hard the game feels over time. A balanced level does not climb in a straight line. Think about a college student's week: Monday is light, midweek has a problem set and a lab, and Friday has the exam. Nobody would design a week where every day is exam day. You need breaks between pushes, or the student burns out by Wednesday.</p>
+    <p><dfn>Pacing</dfn> is that rhythm of intense moments and quiet ones. Game Developer's discussion of pacing problems describes two pacing styles that each carry a risk: front-loading, where the player gets everything at the start, and a slow burn, where mechanics arrive so gradually that the game can drag.<sup><a href="#ref-4">[4]</a></sup> A good level avoids both extremes. A reasonable shape, and this is the lesson's own advice, is tension, then a breather, then a slightly higher tension.</p>
+    <p>A breather is not wasted space. It is a reasonable place for players to explore, collect rewards and absorb what they just learned, and for the next cue to appear. This is a design judgment, not a law, so test it. In baking terms, it is the time the dough rests: skipping it usually makes the bread worse.</p>
+    <p>Here is a quick way to plan a curve. Take a sheet of paper and list your level's challenges in the order the player meets them. Next to each, write a number from 1 (easy) to 5 (hard). Now read the numbers aloud like a heartbeat. If you see 2, 3, 4, 5, 5, 5, 5, you built a ramp with no recovery. If you see 2, 3, 2, 4, 3, 5, you built a rhythm. Neither is wrong in every game, but for a first level the rhythm is the safer shape, because new players often tire or get frustrated sooner than experienced ones. This is the lesson's own rule of thumb, so check it against your testers.</p>
+    <p>Two more habits keep a curve honest. First, put the hardest moment near the end; designers commonly argue that the ending leaves the strongest impression, though this is advice, not a rule. Second, do not spend your best idea in the first minute. If the opening already uses your most spectacular mechanic, everything after it feels like a step down, and the curve drops when it should climb. Save the biggest twist for the third step of the arc.</p>
+
+    <figure>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" font-family="system-ui, 'Segoe UI', Arial, sans-serif">
+  <title>Difficulty curve of an example level</title>
+  <desc>A line graph of difficulty over time. Difficulty starts low at the start, stays low at the introduction, dips at the first breather, rises to medium at the dangerous variation, rises higher at the twist, dips at the second breather, then reaches its highest point at the conclusion. The two breathers are shaded bands between peaks.</desc>
+  <rect width="640" height="310" fill="#fffdf8"/>
+  <g fill="#e7f2e9" stroke="#2f6b3a" stroke-width="1.5" stroke-dasharray="5 4">
+    <rect x="235" y="30" width="70" height="210"/>
+    <rect x="485" y="30" width="70" height="210"/>
+  </g>
+  <g font-size="14" font-weight="700" fill="#2f6b3a" text-anchor="middle">
+    <text x="270" y="50">Rest</text>
+    <text x="520" y="50">Rest</text>
+  </g>
+  <g stroke="#1f1d1a" stroke-width="2" fill="none">
+    <line x1="70" y1="30" x2="70" y2="240"/>
+    <line x1="70" y1="240" x2="625" y2="240"/>
+  </g>
+  <text x="64" y="244" font-size="14" text-anchor="end" fill="#1f1d1a">Low</text>
+  <text x="64" y="40" font-size="14" text-anchor="end" fill="#1f1d1a">High</text>
+  <text x="16" y="135" font-size="15" font-weight="700" fill="#1f1d1a" text-anchor="middle" transform="rotate(-90 16 135)">Difficulty</text>
+  <text x="625" y="300" font-size="14" text-anchor="end" fill="#6b665e">Time &#8594;</text>
+  <polyline points="105,220 185,185 270,215 360,135 445,90 520,180 595,45" fill="none" stroke="#9a4517" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="#9a4517" stroke="#1f1d1a" stroke-width="2">
+    <circle cx="105" cy="220" r="6"/><circle cx="185" cy="185" r="6"/><circle cx="360" cy="135" r="6"/>
+    <circle cx="445" cy="90" r="6"/><circle cx="595" cy="45" r="7"/>
+  </g>
+  <g fill="#fffdf8" stroke="#2f6b3a" stroke-width="3">
+    <circle cx="270" cy="215" r="6"/><circle cx="520" cy="180" r="6"/>
+  </g>
+  <g font-size="14" fill="#1f1d1a" text-anchor="middle">
+    <text x="105" y="262">Start</text>
+    <text x="185" y="262">Intro</text>
+    <text x="270" y="262" font-weight="700">Breather</text>
+    <text x="360" y="262">Dangerous</text><text x="360" y="279">variation</text>
+    <text x="445" y="262">Twist</text>
+    <text x="520" y="262" font-weight="700">Breather</text>
+    <text x="590" y="262">Conclusion</text>
+  </g>
+</svg>
+      <figcaption>Figure 3. An example level's difficulty (the Bridge Run plan you will build below) climbs in pushes, with a rest after the introduction and another before the final test. Notice the line is jagged, not straight: each peak is higher than the one before.</figcaption>
+    </figure>
+
+    <div class="box misconception">
+      <span class="label">A common mix-up (M2)</span>
+      <p>"A harder level just has more enemies and obstacles." It is tempting because quantity is easy to add. But ten identical enemies in a row test the same skill ten times, so after the first one or two they mostly cost the player time. A more reliable way to raise difficulty is to ask for something new: a new mechanic, a new combination of mechanics, or less time to react. In practice, a handful of well-ordered, different challenges usually plays better than a long run of copies of one.</p>
+    </div>
+
+    <div class="check" data-check>
+      <span class="label">Check yourself</span>
+      <p>A playtester says your level "gets harder and harder with no time to breathe, and I quit at the end." What is the best fix?</p>
+      <ul class="choices">
+        <li><button type="button" data-correct="true" data-why="The complaint is about rhythm. A quiet stretch after each peak lets the player recover and keeps the whole curve climbing.">Insert short calm stretches after each major challenge</button></li>
+        <li><button type="button" data-correct="false" data-why="Removing all challenge flattens the curve. The player lacked rest, not difficulty, so this swaps one problem for boredom.">Remove half the challenges from the whole level</button></li>
+        <li><button type="button" data-correct="false" data-why="This raises difficulty again. The tester already said it was too relentless, and more obstacles never fix a pacing issue.">Add more obstacles so that the ending feels earned</button></li>
+      </ul>
+      <p class="feedback" aria-live="polite"></p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>The first option. The problem is pacing, not total difficulty, so add rest between peaks and keep the challenges.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="playtest">
+    <h2>Checking your plan <span class="section-time">3 min</span></h2>
+    <p>A plan on paper is a guess. Designers check it by watching someone play. Unity's guide warns about heavy signposting and, separately, stresses iteration and regular playtesting.<sup><a href="#ref-1">[1]</a></sup> The same guide also gives three habits that make a level easier to read: start players facing the right way so their first move is clear, keep the rules consistent so a lesson learned once still works later, and let the environment tell a small story, such as a scorched figure by a fence that warns of fire nearby.<sup><a href="#ref-1">[1]</a></sup></p>
+    <p>When you watch a tester, do not explain. Stay quiet and write down three things: where they hesitated (guidance gap), where they failed more than twice in a row (a step that is too steep), and where they looked bored (a stretch that is too flat). Those three marks map straight onto this lesson: guidance, challenge, pacing. Fix the one that appears most, then test again with a different person, because someone who has watched you test already knows the route.</p>
+    <p>Think of it like serving a new recipe to a friend. You do not stand over them explaining the flavors. You watch their face at the first bite, and that tells you what to change.</p>
+    <div class="box misconception">
+      <span class="label">One more mix-up (M1, from your first quiz)</span>
+      <p>"The prettiest level is the best level." Visuals matter, and the landmark and lighting tools above are both visual. But they matter because they serve play. Judge every decoration by one question: does it help the player see, decide or feel something? A tester who hesitates at a beautiful fork has told you the beauty did not do its job.</p>
+    </div>
+  </section>
+
+  <section id="practice">
+    <h2>Worked example and your turn <span class="section-time">5 min</span></h2>
+    <div class="box worked">
+      <span class="label">Worked example: "Bridge Run", a 5-minute platformer level</span>
+      <p>The new mechanic is a <em>moving platform</em>. The level should teach it, test it, twist it, and finish. Here is the plan, with the reason for each choice.</p>
+      <ol>
+        <li><strong>Start and guide.</strong> The player spawns facing right, with a lit tower on the horizon as the landmark. Coins trace the first two jumps (breadcrumbs). Reason: the player knows where to go within seconds, with no text.</li>
+        <li><strong>Introduction (low difficulty).</strong> One slow platform crosses a shallow pond. Falling costs a few seconds, not a life. Reason: a safe place to experiment.<sup><a href="#ref-2">[2]</a></sup></li>
+        <li><strong>Breather.</strong> A quiet garden with a few coins and one hidden collectible, enclosed by tall hedges so the tower drops out of sight. Reason: the player absorbs the mechanic and explores, and the tower's disappearance sets up reward and denial.</li>
+        <li><strong>Dangerous variation (medium).</strong> The same slow platform now crosses spikes. Reason: it proves the player learned it, using the same mechanic with higher stakes.</li>
+        <li><strong>Twist (higher).</strong> Two platforms move at different speeds, and one enemy patrols the far ledge. Reason: the mechanic is now combined with something else, so it still feels fresh.</li>
+        <li><strong>Breather, then conclusion (peak).</strong> A short calm stretch, then a final sequence using every earlier idea, ending at the tower the player has seen all along. Reason: the tower reappears up close as the player rounds the last hedge, so reward and denial pays off, and the level ends on earned success.</li>
+      </ol>
+      <p>Difficulty reads low, rest, medium, higher, rest, then the highest point. Each push is higher than the last, and a rest sits before the finale.</p>
+    </div>
+    <div class="check">
+      <span class="label">Your turn</span>
+      <p>Design "Cafeteria Rush", a short level whose new mechanic is a <em>conveyor belt</em> that carries the player sideways. Give the first step done for you: the player starts at the cafeteria door, with a bright serving counter visible far across the room as the landmark. Write down in a few lines: (a) the introduction, (b) the dangerous variation, (c) the twist, (d) where you put two breathers, and (e) one cue that guides the player without text.</p>
+      <details>
+        <summary>Show a sample solution</summary>
+        <p>(a) A slow belt over a clean floor with nothing dangerous, so the player can ride it and step off freely. (b) The same belt now runs toward a hot grill, so the player must jump off in time. (c) A belt running the opposite way next to the first, so the player must read which direction each belt goes. (d) One breather after the introduction, a quiet table area with a few collectibles, and one after the twist before the final run. (e) A trail of food collectibles along the safe route, with the serving counter lit warmly. Your answer can differ; check that the difficulty rises with rests between peaks, and that the mechanic is used safely before it is dangerous.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="summary">
+    <h2>Summary <span class="section-time">2 min</span></h2>
+    <div class="box summary">
+      <ul>
+        <li>Guide with the environment (light, contrast, lines, landmarks, breadcrumbs), using the lightest hint that works.</li>
+        <li>Teach in four steps: safe introduction, dangerous variation, twist, conclusion.</li>
+        <li>Difficulty comes from new demands on skill, not from a bigger pile of obstacles.</li>
+        <li>Pace the level like a good week: peaks with rests between them, each peak a little higher.</li>
+        <li>Test with players who have never seen the level.</li>
+      </ul>
+      <p><strong>Say it in your own words:</strong> without looking up, explain to a friend how you would build a level around one new mechanic, from first use to final test.</p>
+    </div>
+  </section>
+
+  <section id="further" class="go-further">
+    <h2>Go further</h2>
+    <p><strong>Read next:</strong> <a href="https://unity.com/blog/level-design-basics">Level design basics: Guiding players without telling them</a> (Unity), the best single next step, since it shows more guidance techniques with examples.</p>
+    <ul>
+      <li><a href="https://www.nintendolife.com/news/2015/03/video_nintendos_four_step_stage_design_is_why_you_love_super_mario_games_so_much">Nintendo's four step stage design</a> (Nintendo Life): a short summary of the Game Maker's Toolkit video on the four steps.</li>
+      <li><a href="https://www.gamedeveloper.com/design/pacing-problems-in-game-design">Pacing Problems in Game Design</a> (Game Developer): what goes wrong when mechanics come too fast or too slow.</li>
+    </ul>
+    <p><strong>Test it with others:</strong> look for a level design community, such as the level design forums on Reddit, or a campus game design club. Post a paper plan like Bridge Run and ask where players would feel lost, bored or overwhelmed.</p>
+  </section>
+
+  <section id="references">
+    <h2>References</h2>
+    <ol class="refs">
+      <li id="ref-1">Unity Team, Unity Technologies. <a href="https://unity.com/blog/level-design-basics" target="_blank" rel="noopener">Level design basics: Guiding players without telling them</a>.</li>
+      <li id="ref-2">McFerran, D. (2015). <a href="https://www.nintendolife.com/news/2015/03/video_nintendos_four_step_stage_design_is_why_you_love_super_mario_games_so_much" target="_blank" rel="noopener">Video: Nintendo's Four Step Stage Design Is Why You Love Super Mario Games So Much</a>. Nintendo Life.</li>
+      <li id="ref-3">Pugh, T. (2018). <a href="https://www.gamedeveloper.com/design/level-design-tips-and-tricks" target="_blank" rel="noopener">Level design tips and tricks</a>. Game Developer.</li>
+      <li id="ref-4">Game Developer. <a href="https://www.gamedeveloper.com/design/pacing-problems-in-game-design" target="_blank" rel="noopener">Pacing Problems in Game Design</a>.</li>
+    </ol>
+  </section>
+
+  <footer class="closing">
+    <p>Anything unclear? Ask me in the chat; I can explain any part again, another way, or go deeper.</p>
+    <p>A short quiz on this lesson is ready (quiz 2): ask me for it when you want to check what stuck.</p>
+  </footer>
+
+</main>
+<script>
+  document.querySelectorAll("[data-check]").forEach(function (box) {
+    var buttons = box.querySelectorAll("button[data-correct]");
+    var out = box.querySelector(".feedback");
+    buttons.forEach(function (button) {
+      button.addEventListener("click", function () {
+        buttons.forEach(function (b) { b.classList.remove("right", "wrong"); });
+        var right = button.getAttribute("data-correct") === "true";
+        button.classList.add(right ? "right" : "wrong");
+        if (out) { out.textContent = (right ? "Yes. " : "Not quite. ") + (button.getAttribute("data-why") || ""); }
+      });
+    });
+  });
+</script>
+</body>
+</html>

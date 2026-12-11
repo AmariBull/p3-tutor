@@ -1,0 +1,64 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Diagnosing and Fixing Level Design Problems",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "In playtests of a cave level, players wander between identical-looking tunnels and often lose track of where the goal is. The designer wants players to keep exploring but find their way more easily. Which change fits best?",
+      "options": [
+        {"id": "a", "text": "Add finer rock textures and lighting effects to every tunnel"},
+        {"id": "b", "text": "Add a distinct lit landmark visible from each tunnel junction"},
+        {"id": "c", "text": "Add more enemies in the tunnels so players keep moving"},
+        {"id": "d", "text": "Add a permanent on-screen arrow that always points at the goal"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Playtesters finish a level quickly. They say every room felt alike, nothing built up, and there was never a moment that stood out. Nobody got lost and almost nobody died. Which design problem do these comments point to?",
+      "options": [
+        {"id": "a", "text": "Player navigation"},
+        {"id": "b", "text": "Pacing"},
+        {"id": "c", "text": "Difficulty"},
+        {"id": "d", "text": "Environmental storytelling"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "objective": "O3",
+      "stem": "A level places five intense combat arenas back to back. Playtesters say they feel worn out by the fourth one and stop caring. What kind of section should the designer add between the arenas so players get a break?"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A designer wants players to sense that the soldiers who held a guard room fled in a hurry, without any text or cutscene. Which change tells that story best?",
+      "options": [
+        {"id": "a", "text": "Add a large, highly detailed statue in the middle of the room"},
+        {"id": "b", "text": "Leave weapons racked and beds made, with the front door shut"},
+        {"id": "c", "text": "Leave chairs overturned and food spilled, with the back door open"}
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O3",
+      "stem": "A level's first room is easy. Then, with no warning, players must use a brand-new double-jump ability to cross a long gap-filled course, and most of them quit there. What should the designer add before that course so the jump in difficulty is not sudden?"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Adding more enemies and obstacles throughout a level is a reliable way to fix a level that playtesters call boring.",
+      "options": [
+        {"id": "a", "text": "True"},
+        {"id": "b", "text": "False"}
+      ]
+    }
+  ]
+}

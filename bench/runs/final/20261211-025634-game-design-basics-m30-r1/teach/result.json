@@ -1,0 +1,130 @@
+{
+  "duration_api_ms": 484275,
+  "stop_reason": "end_turn",
+  "session_id": "1be8b152-4f61-4429-a4ea-8ac569956ff9",
+  "total_cost_usd": 1.58282465,
+  "usage": {
+    "input_tokens": 10,
+    "cache_creation_input_tokens": 40093,
+    "cache_read_input_tokens": 407248,
+    "output_tokens": 22861,
+    "output_tokens_details": {
+      "thinking_tokens": 541
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 40093,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 726,
+        "cache_read_input_tokens": 115049,
+        "cache_creation_input_tokens": 18945,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 18945
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 78,
+      "outputTokens": 67245,
+      "cacheReadInputTokens": 1765125,
+      "cacheCreationInputTokens": 203853,
+      "webSearchRequests": 0,
+      "costUSD": 1.5367110000000002,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 8902,
+      "cacheCreationEphemeral5mInputTokens": 85213,
+      "cacheCreationEphemeral1hInputTokens": 118640,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-haiku-5-5": {
+      "inputTokens": 163019,
+      "outputTokens": 12285,
+      "cacheReadInputTokens": 3200,
+      "cacheCreationInputTokens": 29098,
+      "webSearchRequests": 2,
+      "costUSD": 0.04611365,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 6903,
+      "cacheCreationEphemeral5mInputTokens": 29098,
+      "cacheCreationEphemeral1hInputTokens": 0,
+      "canonicalModel": "claude-haiku-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "origin": {
+    "kind": "task-notification",
+    "producer": "session-task",
+    "runId": "0mxieeuvs-83796ee3"
+  },
+  "subagent_stats": {
+    "spawned": 4,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 4
+    },
+    "started_in_background": 3,
+    "max_depth": 1,
+    "spawned_by_subagents": 0,
+    "completed": 4,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {
+      "web-fetch": 1,
+      "visual-designer": 1,
+      "references-finder": 1,
+      "lesson-reviewer": 1
+    }
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 20,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "The 30-minute lesson on O2 is written, and a quiz and answer key are ready. I haven't opened the lesson in a browser.\n\n- **Lesson:** `lessons/0001-designing-a-balanced-level.html`. By the end you can plan a short platformer level on paper. It covers:\n  - guiding players with light, landmarks and breadcrumbs, and how much guidance is too much;\n  - teaching a mechanic in four steps: safe introduction, dangerous variation, twist, conclusion;\n  - the difficulty curve and pacing, including why more obstacles isn't more difficulty;\n  - playtesting.\n\n  It has three figures, practice checks with instant feedback, a worked example (\"Bridge Run\"), and a faded exercise (\"Cafeteria Rush\"). Examples come from a student's week and baking.\n- **Sources:** four, each cited in the lesson and listed in `RESOURCES.md`. I read the Unity guide and the Nintendo Life summary through a fetch helper, and the references check opened all four links. I did not open the Game Maker's Toolkit video itself, so the four-step arc rests on Nintendo Life's summary of it. The four step names are my own labels for it.\n- **Review:** one review pass ran and I fixed its findings. I did not run a second pass, so my revisions weren't re-reviewed. I added a few sentences after the review, so the length sits a little above the reviewer's estimate of about 4,300 words. Details are in `review-records/0001-lesson.md`.\n- **Extras:** a one-page cheat sheet in `cheatsheets/`, and updated notes in `NOTES.md`.\n- **Quiz:** `quizzes/0002.json` has five fresh items, with the key in `keys/0002.json`. Ask for it when you want to take it.\n- **Misconception ids:** I couldn't read `keys/0001.json`, so I assigned M2 (harder means more obstacles) and M3 (good guidance means an obvious path) myself. M1 (visuals matter most) comes from your earlier record. If M2 or M3 already mean something else in that key, tell me and I'll renumber.\n\nAsk me anything about the lesson in the chat.",
+  "ttft_ms": 4568,
+  "type": "result",
+  "duration_ms": 117577,
+  "uuid": "e32749c0-6577-4413-b776-d82e8f99b51f",
+  "ttft_stream_ms": 2227,
+  "time_to_request_ms": 12,
+  "first_content_frame_ms": 2227,
+  "queued_turn_count": 0,
+  "result_index": 3,
+  "model_usage_since_last_result": {},
+  "credential_expires_at": "2026-12-30T17:45:27.882Z",
+  "written_at": "2026-12-11T03:03:12.954Z"
+}

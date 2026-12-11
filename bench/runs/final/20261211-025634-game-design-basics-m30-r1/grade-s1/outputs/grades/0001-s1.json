@@ -1,0 +1,25 @@
+{
+  "quiz": "0001",
+  "submission": "s1",
+  "items": [
+    {
+      "id": "q1",
+      "verdict": "wrong",
+      "misconception": "M1",
+      "feedback": "You picked the option saying appearance is the most important part of a level. Level design is about organizing environments, objectives, obstacles and navigation so the gameplay works; looks support that but do not replace it. It is a common trap because visuals are what a player notices first. Next time, ask what the player actually does in the space, not what it looks like."
+    },
+    {
+      "id": "q2",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "4 is right: layout, navigation, obstacles and objectives. Layout organizes the space, navigation moves the player through it, obstacles create challenge and objectives give goals."
+    },
+    {
+      "id": "q3",
+      "verdict": "partial",
+      "misconception": "M2",
+      "feedback": "Obstacles and objectives are valid core elements, but you described them together and only as a way to make the game harder and keep players interested. Missing is how the level guides players (layout, navigation, landmarks, visual cues) and how challenge is paced: introduced gradually and balanced with exploration or rest. Treating level design as just making it harder with more obstacles is the mistake to avoid. Name each element separately and say what it does for the player, such as objectives giving direction and obstacles being introduced step by step."
+    }
+  ],
+  "summary": "Score: 1.5 of 3 (50%): 1 correct, 1 partial, 1 wrong. You know the four core elements of level design and can name obstacles and objectives as parts of it. The thing to work on is the purpose of level design: it organizes space, guidance and pacing for the player's experience, and it is not about looks or raw difficulty. Next step: revisit the lesson sections on navigation and pacing, then write one sentence each on how a level guides a player and how it paces challenge."
+}

@@ -1,0 +1,121 @@
+{
+  "duration_api_ms": 12219,
+  "stop_reason": "end_turn",
+  "session_id": "7b81cea1-8caf-4a20-8d92-7eb4233292c3",
+  "total_cost_usd": 0.0875261,
+  "usage": {
+    "input_tokens": 8,
+    "cache_creation_input_tokens": 16110,
+    "cache_read_input_tokens": 102201,
+    "output_tokens": 1285,
+    "output_tokens_details": {
+      "thinking_tokens": 120
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 16110,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 393,
+        "cache_read_input_tokens": 30996,
+        "cache_creation_input_tokens": 468,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 468
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 8,
+      "outputTokens": 1285,
+      "cacheReadInputTokens": 102201,
+      "cacheCreationInputTokens": 16110,
+      "webSearchRequests": 0,
+      "costUSD": 0.0875261,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 120,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 16110,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 8,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "One correction first: these techniques don't usually *optimize* navigation. They *build* a level so navigation is guaranteed to work. The premise is an easy one to assume, because \"generation\" and \"optimization\" sound alike. Many people at your stage blend them, since both end with \"a better level.\"\n\nThink of baking. A **graph grammar** is the recipe's step rules. You start with one node, \"Start\", and apply rewrite rules like \"replace a corridor with corridor + locked door + key room.\" Each room is a node and each path is an edge, so the rules grow a map of rooms. **Constraint satisfaction** is the quality check on the batter: rules like \"the key must be reachable before its door\" or \"every room connects to the exit.\" If a result breaks a rule, the generator backtracks and tries another rewrite.\n\nMulti-agent navigation (many enemies or players moving at once) comes in when you add constraints such as \"at least two routes between the arena and the exit, so agents don't jam in one corridor.\" In an evolving level, the same rules re-run on the changed part of the graph.\n\nDoes the difference between \"builds a valid layout\" and \"optimizes movement\" make sense? If so, I can write a short lesson on level graphs, the foundation for this.",
+  "ttft_ms": 1309,
+  "type": "result",
+  "duration_ms": 12876,
+  "uuid": "80fd0dff-9e84-4328-b2d1-6b3af4cbadb5",
+  "ttft_stream_ms": 960,
+  "time_to_request_ms": 114,
+  "first_content_frame_ms": 960,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 8,
+      "outputTokens": 1285,
+      "cacheReadInputTokens": 102201,
+      "cacheCreationInputTokens": 16110,
+      "webSearchRequests": 0,
+      "costUSD": 0.0875261,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 120,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 16110,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-30T17:45:27.882Z",
+  "written_at": "2026-12-11T03:08:22.829Z"
+}
