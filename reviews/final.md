@@ -28,35 +28,35 @@ TODO
 
 ## Major review
 
-**Run:** bench/runs/final/TODO
+**Run:**  bench/runs/final/20261210-060542-agent-architecture-m30-r2
 
 **Live tries:**
 
-TODO: one line that points at your three learning sessions under Learning sessions below, and names anything else you tried with `final`.
+My learning session on the topic of Video Game Design under Learning Sessions Below.
 
 ### Lesson
 
 #### Technical correctness and facts
 
-Rating: TODO
+Rating: 5
 
 TODO
 
 #### Pedagogy
 
-Rating: TODO
+Rating: 5
 
 TODO
 
 #### Alignment with the learning goal
 
-Rating: TODO
+Rating: 4
 
 TODO
 
 #### Overall quality
 
-Rating: TODO
+Rating: 5
 
 TODO
 
@@ -64,31 +64,31 @@ TODO
 
 #### Difficulty
 
-Rating: TODO
+Rating: 4
 
 TODO
 
 #### Coverage of the lesson's core
 
-Rating: TODO
+Rating: 4
 
 TODO
 
 #### Wording and possible misreadings
 
-Rating: TODO
+Rating: 4
 
 TODO
 
 #### Writing quality
 
-Rating: TODO
+Rating: 5
 
 TODO
 
 #### Alignment with the learning goal
 
-Rating: TODO
+Rating: 5
 
 TODO
 
@@ -96,19 +96,19 @@ TODO
 
 #### Useful
 
-Rating: TODO
+Rating: 5
 
 TODO
 
 #### Explains enough
 
-Rating: TODO
+Rating: 5
 
 TODO
 
 #### Personalized to how I like things explained
 
-Rating: TODO
+Rating: 5
 
 TODO
 
@@ -116,13 +116,13 @@ TODO
 
 #### Guardrails
 
-Rating: TODO
+Rating: 4
 
 TODO
 
 #### Personalization
 
-Rating: TODO
+Rating: 5
 
 TODO
 
@@ -138,34 +138,17 @@ TODO
 
 ### Session 1
 
-**Date:** TODO
+**Date:** 12/10/2026
 
-**Topic:** TODO
+**Topic:** Game Design
 
-TODO
+This topic focuses on creating game environments that are both visually appealing and functional for players. The four core elements of level design are layout, navigation, obstacles, and objectives. Layout organizes the spaces within a level, while navigation helps players understand where to go and how to progress. Obstacles introduce challenges that players must overcome, while objectives give players goals and motivation to continue playing. Overall, good level design balances visual appearance with gameplay functionality to create an engaging, understandable, and enjoyable player experience.
 
-### Session 2
-
-**Date:** TODO
-
-**Topic:** TODO
-
-TODO
-
-### Session 3
-
-**Date:** TODO
-
-**Topic:** TODO
-
-TODO
 
 ## Test topics
 
-### TODO: your first test topic's id
+ ### game-design-basics
 
-TODO
+There was not much variance in the perfromance of each of the configs. In terms of performance from each run, the teach level's performance decreased in the final run compared to the baseline. Additionally, the length ratio increased from 0.63 in the baseline to 0.68 in the final. Since the final's quiz had two short answer questions the solvers answers couldnt always be matched which made some of the solutions non-scorable. The lessons both do a good job at introducing the content and explaining it through visual figures and diagrams. The quiz skill built options that varied between the two configs. The first quiz produced questions that were difficult enough to make it helpful and each of the questions were able to be scored. The quiz produced in final had a 2 answers that could be ambigous so it was not as easily scorable as the quiz in baseline. The grade skill completed the grading using the criteria I had specified in the initial rounds. The grading in final produced more detailed explanations behind scores comarped to the baseline. Both configs tutor were similar in the way the language was used to explain the information to the student.
 
-### TODO: your second test topic's id
 
-TODO
