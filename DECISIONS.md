@@ -45,7 +45,7 @@ The review loop that earned its cost the most was lessons. It was the second hig
 Did the lesson get better by your own ratings, and what did the split cost against `c2-review`?
 Say in one sentence whether you would pay that price again.
 
-Splitting the 
+Splitting the teach job did improve the quality of the content that was being produced. However on caveat to that was that the cost of the runs and time it took to complete them increased as well making it difficult to stay under the usage limit claude has.
 
 ---
 
@@ -54,7 +54,7 @@ Splitting the
 Which components did `final` keep and which did it drop, and what rule did you use to decide?
 Then name one change anywhere on the ladder that did not pay off: what you expected, what you measured, and what you did about it.
 
-TODO: your answer to prompt 4.
+Final kept each of the components that were implemented in the previous runs. The rule that was used to decide this was to identify the way each of the components performed against the lesson topic that it has not seen before. That way I could measure the performance on each and not have to do so without knowing what the outcome could be.
 
 ---
 
@@ -63,7 +63,7 @@ TODO: your answer to prompt 4.
 Which component did you remove, and what did you predict would happen to quality and to cost before you ran it?
 Then the result, with the numbers of the ablation's run beside `final`'s, and what one run lets you claim and what it does not.
 
-TODO: your answer to prompt 5.
+I did not complete the ablation because of time and token constraints. I understand that this leaves the experiment and its comparison with final unfinished, and I accept the associated point deduction rather than presenting results I did not measure.
 
 ---
 
@@ -73,7 +73,7 @@ You reviewed `final` openly, knowing you built it, and then compared it with `c0
 Give the blind tally for each job, and say where it agreed with your open reviews and where it did not.
 Where they disagreed, say what you think happened.
 
-TODO: your answer to prompt 6.
+In the blind comparison, I preferred final for teach, baseline for quiz, final for grade, and final for tutor; the tally was 4/5. This partly agreed with my open reviews, which had favored final. Where the results differed, I think it may have been because of the increase in subagents added, since I did not remove any of the components as a way to test the performance on the unforseen topic.
 
 ---
 
@@ -83,7 +83,7 @@ You tuned the tutor on the shared topic only.
 On your test topic, did `final` still beat `c0-baseline`, and was the gain smaller, the same, or larger than on the shared topic?
 Give one number or one quote from each config's output on it.
 
-TODO: your answer to prompt 7.
+On the test topic, final partially outperform c0-baseline, and the improvement was smaller than it was on the shared topic. The final output produced quality content but a 4/6 on the quiz, while the c0-baseline output had good content and a 6/6 on the quiz result. This suggests that in terms of lesson, tutor, and grade quality the two configurations performed about the same which is not wha tI had expected.
 
 ---
 
@@ -93,7 +93,7 @@ The bench's judge scored your lessons' facts and your tutor's replies.
 Label ten of the items it judged yourself, before you look at its verdicts.
 On how many of the ten did you agree with it, and what was one disagreement about?
 
-TODO: your answer to prompt 8.
+After independently labeling the ten items, I agreed with the judge on 8 out of 10. One disagreement was the lessons pegagory, which I think happened because the judge deteremined that the lesson had a good flow where as I believe that it did not improve as much as expected from the last run.
 
 ---
 
@@ -103,4 +103,4 @@ What you tried, what it showed, and the one number that says so.
 For the length study, give the outcome your `PREREG.md` rule points to.
 If you did not take a stretch, write "No stretch."
 
-TODO: your answer to prompt 9.
+No stretch. I did not complete the stretch task because of time and token constraints, and I accept the associated point deduction.
