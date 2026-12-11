@@ -45,7 +45,7 @@ The review loop that earned its cost the most was lessons. It was the second hig
 Did the lesson get better by your own ratings, and what did the split cost against `c2-review`?
 Say in one sentence whether you would pay that price again.
 
-TODO: your answer to prompt 3.
+Splitting the 
 
 ---
 
