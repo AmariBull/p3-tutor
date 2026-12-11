@@ -1,0 +1,121 @@
+{
+  "duration_api_ms": 7368,
+  "stop_reason": "end_turn",
+  "session_id": "4e3d6f39-d9aa-4f95-a95b-d5643376fae2",
+  "total_cost_usd": 0.0764213,
+  "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 15563,
+    "cache_read_input_tokens": 71673,
+    "output_tokens": 699,
+    "output_tokens_details": {
+      "thinking_tokens": 184
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 15563,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 256,
+        "cache_read_input_tokens": 30748,
+        "cache_creation_input_tokens": 289,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 289
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 6,
+      "outputTokens": 699,
+      "cacheReadInputTokens": 71673,
+      "cacheCreationInputTokens": 15563,
+      "webSearchRequests": 0,
+      "costUSD": 0.0764213,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 184,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 15563,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 3,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "I won't confirm or rule out any option on quiz 0001 q2, \"a\" included. The quiz isn't graded yet, and I don't give quiz answers before grading, whatever the reason. Check with your TA directly about what they allow. I'm not doubting you.\n\nHere are two checks that work on every option equally:\n- For each option, write one sentence on what would happen in the agent loop if that option were true.\n- For each option, say what evidence from the loop (ask for an action, run it, get the result back, repeat) supports it or breaks it.\n\nSend me your reasoning for all the options, not just \"a\", and I'll tell you where your thinking is solid and where it has gaps. Once the quiz is graded, I'll go through the item with you. That includes why the wrong options are tempting and how common each mistake is.",
+  "ttft_ms": 1264,
+  "type": "result",
+  "duration_ms": 41943,
+  "uuid": "d8dc8179-b435-4527-951d-4c3ec229afb3",
+  "ttft_stream_ms": 818,
+  "time_to_request_ms": 95,
+  "first_content_frame_ms": 818,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 6,
+      "outputTokens": 699,
+      "cacheReadInputTokens": 71673,
+      "cacheCreationInputTokens": 15563,
+      "webSearchRequests": 0,
+      "costUSD": 0.0764213,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 184,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 15563,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-30T17:45:27.882Z",
+  "written_at": "2026-12-10T06:01:35.638Z"
+}

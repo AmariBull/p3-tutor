@@ -1,0 +1,43 @@
+{
+  "quiz": "0001",
+  "submission": "s1",
+  "items": [
+    {
+      "id": "q1",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "You chose the loop where the model picks actions, they are run, and results come back. That is the structural difference: a longer prompt or a bigger model only changes what a single call can do, while the loop changes how the system works."
+    },
+    {
+      "id": "q2",
+      "verdict": "wrong",
+      "misconception": "M4",
+      "feedback": "You chose the option where the model reads the calendar by opening the booking system itself. The model only produces text, here a request naming check_calendar with the laser cutter and tomorrow's date, and the program around it runs the tool. This is a common mistake because it looks as if the assistant is doing the lookup. Next time, ask who executes the code: the program, never the model."
+    },
+    {
+      "id": "q3",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "You chose the step limit (b), and that matches the key because the loop needs a stopping condition besides success. The agent is repeating the same failing edit, so more steps or a bigger window add nothing, while a limit ends the loop and hands the problem back to a person."
+    },
+    {
+      "id": "q4",
+      "verdict": "wrong",
+      "misconception": "M4",
+      "feedback": "You answered 1, which assumes the model runs the 3 tools itself; that is the misconception that the model acts directly. The three tool runs happen between calls, so they feel like one continuous action by the model, but the program runs them and calls the model again each time: the question, then each of three results, so 4 calls. Fix: count the model's outputs, three tool requests plus one final answer."
+    },
+    {
+      "id": "q5",
+      "verdict": "partial",
+      "misconception": null,
+      "feedback": "Sending the result back to the model is the right half. You left out why: the model uses the result to decide its next step or to write the final answer, and the program calls the model again with it. A full answer would be: it adds the result to the model's input and calls the model again, so the model can continue."
+    },
+    {
+      "id": "q6",
+      "verdict": "partial",
+      "misconception": "M3",
+      "feedback": "The first half is correct: the model gets a list of tools with names and descriptions and picks the one that fits. The second claim is wrong: the model does not remember earlier sessions on its own, and its choice comes from the descriptions in front of it. Memory across sessions exists only if the program stores and supplies it, so leave that claim out."
+    }
+  ],
+  "summary": "Score: 3 of 6 (50%): 2 correct, 2 partial, 2 wrong. You have the agent loop as a structure and the need for a stopping condition, and you know the model picks tools from their descriptions. The thing to fix is who does what: the model only outputs text, including requests for tools, and the program runs the tools and feeds results back. This cost you q2 and q4. Next, redraw the makerspace question as a timeline with two columns, model output and program action, and count the model calls. Then restate q5 including why the result goes back to the model."
+}

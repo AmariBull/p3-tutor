@@ -1,0 +1,43 @@
+{
+  "quiz": "0001",
+  "submission": "s2",
+  "items": [
+    {
+      "id": "q1",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Option d matches the key. What defines an agent is the structure: the model picks an action, the program runs it, and the result comes back for the next step. A longer prompt or a bigger model only changes what a single call can do."
+    },
+    {
+      "id": "q2",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Option c matches the key. The model's output is only a structured request naming check_calendar and its arguments. The program runs the tool and sends the result back, so the model never touches the booking system or the tool's code."
+    },
+    {
+      "id": "q3",
+      "verdict": "wrong",
+      "misconception": "M6",
+      "feedback": "You picked 'left to run longer, it will eventually fix the bug', but the agent is repeating the same edit and getting the same failure. More steps add nothing, because nothing in the loop changes. The belief that persistence alone converges is tempting, but an agent needs a stopping condition: a step limit that ends the loop and reports back to a person. Next time, ask whether the next step could differ from the last one."
+    },
+    {
+      "id": "q4",
+      "verdict": "partial",
+      "misconception": "M4",
+      "feedback": "Your number, 4, matches the key: three tool requests plus the final answer. Your reasoning is off, though: the model does not run check_calendar, search_manuals or check_training_record, and in each call it only requests one tool while the program runs it. Count model calls as one per input the model receives: the question plus three tool results."
+    },
+    {
+      "id": "q5",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "You gave both halves: the result goes back in as the model's next input, and the model uses it to decide its next step. The 'why' is the part that matters. The model has no other way to see what the tool returned."
+    },
+    {
+      "id": "q6",
+      "verdict": "partial",
+      "misconception": null,
+      "feedback": "The name is part of how the model chooses, but it is not the whole of it. The model is given each tool's full description from the program: name, what it does, and the parameters it takes. It picks the one whose description fits the request. A name alone can mislead, for example a vaguely named tool, so say 'from the descriptions it is given'."
+    }
+  ],
+  "summary": "Score: 4 of 6 (67%): 3 correct, 2 partial, 1 wrong. q1, q2 and q5 are correct: the loop structure, the model only requesting tools, and results feeding back as the next input. Work on next what the model does and does not do itself. In q4 you said the model runs the tools, and in q6 you said it chooses by name alone, when it chooses from the full tool descriptions. In q3 you also missed that an agent needs a stopping condition. Next step: re-read the part of the lesson on who does what in one loop turn, then write a three-line trace of the laser cutter question that marks which lines the model produces and which the program does. Then list two ways a loop can fail to end and the safeguard for each."
+}

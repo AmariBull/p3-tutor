@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" font-family="system-ui, Segoe UI, Arial, sans-serif">
+  <title>Retrieval: prepare a library once, fetch a few chunks for each question</title>
+  <desc>Top lane, done once ahead of time: manuals are split into chunks and stored in a library with their embeddings. Bottom lane, every request: the question is matched against the library, the closest few chunks are fetched and placed in the context, and the model answers from them.</desc>
+  <rect width="640" height="360" fill="#fffdf8"/>
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9a4517"/></marker>
+  </defs>
+  <text x="15" y="28" font-size="16" font-weight="700" fill="#9a4517">1. Once, ahead of time</text>
+  <rect x="15" y="40" width="140" height="70" rx="6" fill="#f3efe6" stroke="#1f1d1a" stroke-width="2"/>
+  <text x="85" y="82" font-size="16" fill="#1f1d1a" text-anchor="middle">Manuals</text>
+  <rect x="245" y="40" width="140" height="70" rx="6" fill="#f3efe6" stroke="#1f1d1a" stroke-width="2"/>
+  <text x="315" y="82" font-size="16" fill="#1f1d1a" text-anchor="middle">Chunks</text>
+  <rect x="475" y="40" width="150" height="70" rx="6" fill="#f7ede4" stroke="#9a4517" stroke-width="3"/>
+  <text x="550" y="82" font-size="16" font-weight="700" fill="#1f1d1a" text-anchor="middle">Library</text>
+  <path d="M155 75 L243 75" stroke="#9a4517" stroke-width="3" fill="none" marker-end="url(#a)"/>
+  <path d="M385 75 L473 75" stroke="#9a4517" stroke-width="3" fill="none" marker-end="url(#a)"/>
+  <text x="199" y="65" font-size="14" fill="#1f1d1a" text-anchor="middle">split</text>
+  <text x="429" y="65" font-size="14" fill="#1f1d1a" text-anchor="middle">store</text>
+  <text x="15" y="188" font-size="16" font-weight="700" fill="#9a4517">2. Every request</text>
+  <rect x="15" y="215" width="140" height="70" rx="6" fill="#fffdf8" stroke="#1f1d1a" stroke-width="2"/>
+  <text x="85" y="256" font-size="16" fill="#1f1d1a" text-anchor="middle">Question</text>
+  <rect x="245" y="215" width="140" height="70" rx="6" fill="#e7f2e9" stroke="#2f6b3a" stroke-width="2"/>
+  <text x="315" y="245" font-size="16" fill="#1f1d1a" text-anchor="middle">Top few chunks</text>
+  <text x="315" y="267" font-size="16" fill="#1f1d1a" text-anchor="middle">on the desk</text>
+  <rect x="475" y="215" width="150" height="70" rx="6" fill="#fffdf8" stroke="#1f1d1a" stroke-width="2"/>
+  <text x="550" y="256" font-size="16" fill="#1f1d1a" text-anchor="middle">Answer</text>
+  <path d="M155 250 L243 250" stroke="#9a4517" stroke-width="3" fill="none" marker-end="url(#a)"/>
+  <path d="M385 250 L473 250" stroke="#9a4517" stroke-width="3" fill="none" marker-end="url(#a)"/>
+  <text x="199" y="240" font-size="14" fill="#1f1d1a" text-anchor="middle">search</text>
+  <text x="429" y="240" font-size="14" fill="#1f1d1a" text-anchor="middle">read</text>
+  <path d="M550 110 L550 150 L315 150 L315 213" stroke="#9a4517" stroke-width="3" stroke-dasharray="8 6" fill="none" marker-end="url(#a)"/>
+  <text x="440" y="143" font-size="14" fill="#1f1d1a" text-anchor="middle">closest chunks</text>
+</svg>

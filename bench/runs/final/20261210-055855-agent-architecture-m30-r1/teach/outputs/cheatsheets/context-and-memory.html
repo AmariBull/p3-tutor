@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cheat sheet: context and memory in an agent</title>
+  <link rel="stylesheet" href="../assets/lesson.css">
+</head>
+<body>
+<main>
+  <h1>Cheat sheet: context and memory</h1>
+  <p>From <a href="../lessons/0001-context-and-memory.html">Lesson 1</a>.</p>
+  <table>
+    <thead><tr><th>Kind</th><th>Lives in</th><th>Lasts</th><th>Put here</th></tr></thead>
+    <tbody>
+      <tr><td>Context</td><td>Model input</td><td>One call</td><td>What this step needs</td></tr>
+      <tr><td>Transcript</td><td>Your program</td><td>One session</td><td>Messages and tool results, re-sent each call</td></tr>
+      <tr><td>Saved notes</td><td>File or database</td><td>Across sessions</td><td>Small facts about a person, loaded when needed</td></tr>
+      <tr><td>Retrieval library</td><td>Indexed store</td><td>Until changed</td><td>Large, stable text such as manuals</td></tr>
+    </tbody>
+  </table>
+  <h2>Rules</h2>
+  <ul>
+    <li>The model remembers nothing between calls; your program re-sends the history.</li>
+    <li>Each step re-reads the whole transcript, so cost grows with every step.</li>
+    <li>A fuller context is not better: aim for the smallest set of useful tokens.</li>
+    <li>Relief valves: return small tool results, clear used results, compact by summary.</li>
+    <li>Fast-changing facts (the calendar): call the tool, do not store.</li>
+    <li>Retrieval puts passages in context for one call; the model does not learn them.</li>
+  </ul>
+  <h2>Placing an item</h2>
+  <ol>
+    <li>Is it about one person and small? Saved notes.</li>
+    <li>Does it change constantly in another system? Call a tool.</li>
+    <li>Is it large and stable? Retrieval library.</li>
+  </ol>
+</main>
+</body>
+</html>

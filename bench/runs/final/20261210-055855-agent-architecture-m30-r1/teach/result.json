@@ -1,0 +1,129 @@
+{
+  "duration_api_ms": 452293,
+  "stop_reason": "end_turn",
+  "session_id": "fa9ad142-13d4-4d75-bf6a-fe3c0baed2cb",
+  "total_cost_usd": 1.727508,
+  "usage": {
+    "input_tokens": 14,
+    "cache_creation_input_tokens": 42516,
+    "cache_read_input_tokens": 707167,
+    "output_tokens": 24974,
+    "output_tokens_details": {
+      "thinking_tokens": 1451
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 42516,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 624,
+        "cache_read_input_tokens": 137672,
+        "cache_creation_input_tokens": 3127,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3127
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 72,
+      "outputTokens": 68760,
+      "cacheReadInputTokens": 1878653,
+      "cacheCreationInputTokens": 246276,
+      "webSearchRequests": 0,
+      "costUSD": 1.6792868,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 5631,
+      "cacheCreationEphemeral5mInputTokens": 120951,
+      "cacheCreationEphemeral1hInputTokens": 125325,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-haiku-5-5": {
+      "inputTokens": 133447,
+      "outputTokens": 9753,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "webSearchRequests": 3,
+      "costUSD": 0.0482212,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 6272,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 0,
+      "canonicalModel": "claude-haiku-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "origin": {
+    "kind": "task-notification",
+    "producer": "session-task",
+    "runId": "0mxh5hgbk-47a25c59"
+  },
+  "subagent_stats": {
+    "spawned": 3,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 3
+    },
+    "started_in_background": 3,
+    "max_depth": 1,
+    "spawned_by_subagents": 0,
+    "completed": 3,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {
+      "visual-designer": 1,
+      "references-finder": 1,
+      "lesson-reviewer": 1
+    }
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 12,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "The O3 lesson is written, at `lessons/0001-context-and-memory.html` (30 minutes). It teaches you to decide, for each piece of information in the makerspace assistant, whether it belongs in context, saved notes or a retrieval library.\n\nIt covers:\n- **Context window:** what it is, how tokens are counted, why a bigger window costs more, and context rot.\n- **Between steps:** the model remembers nothing between calls. Your program re-sends the transcript every step, so each call is bigger than the last.\n- **When it fills up:** small tool results, clearing old results, and compaction.\n- **Between sessions:** saved notes as memory, and what to save, when to load it and what not to trust.\n- **Retrieval:** chunks, embeddings, search as a tool, and why retrieval doesn't mean the model learned the manuals.\n\nIt also has four figures, a worked example, practice questions and eight cited sources. The analogies are a study desk and a recipe card box, as your preferences ask. The lesson ends by pointing you to the Anthropic context-engineering post as the main thing to read next.\n\n- **Quiz:** quiz 0002 (five items) and its key are ready. Ask me for it when you want to take it.\n- **Cheat sheet:** `cheatsheets/context-and-memory.html`.\n- **Workspace files:** I created `RESOURCES.md` and updated `NOTES.md`. I put the shared styling in `assets/lesson.css` so later lessons look the same.\n- **Review:** I ran one review pass and fixed its findings, including a wrong citation and a quiz that didn't exist yet. I skipped the second pass because the fixes were small. The figures were not rendered in a browser. The notes are in `review-records/0001-lesson.md`.\n\nAsk me anything about the lesson. One question for you: do you want a community to test your design with beyond your own team? I've listed none for now.",
+  "ttft_ms": 2078,
+  "type": "result",
+  "duration_ms": 134054,
+  "uuid": "45a16498-3938-43cd-b858-2ac131882281",
+  "ttft_stream_ms": 711,
+  "time_to_request_ms": 13,
+  "first_content_frame_ms": 711,
+  "queued_turn_count": 0,
+  "result_index": 2,
+  "model_usage_since_last_result": {},
+  "credential_expires_at": "2026-12-30T17:45:27.882Z",
+  "written_at": "2026-12-10T06:05:32.829Z"
+}

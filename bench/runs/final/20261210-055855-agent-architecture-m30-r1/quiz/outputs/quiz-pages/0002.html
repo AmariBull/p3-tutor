@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workflows and agents: who decides the next step</title>
+<style>
+  body { margin: 0; background: #f6f4ef; color: #222; font-family: Georgia, serif; line-height: 1.55; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  h1 { font-size: 1.6rem; margin: 0 0 .4rem; }
+  .obj { margin: 0 0 .3rem; }
+  .counts { color: #555; font-size: .95rem; margin: 0 0 1.5rem; }
+  .card { background: #fff; border: 1px solid #ddd6c8; border-radius: 10px; padding: 1rem 1.1rem; margin-bottom: 1rem; }
+  .label { display: inline-block; font: .75rem/1 system-ui, sans-serif; text-transform: uppercase; letter-spacing: .05em; background: #e8efe6; color: #2f5233; padding: .3rem .5rem; border-radius: 4px; margin-left: .5rem; vertical-align: middle; }
+  .num { font-weight: bold; }
+  .stem { margin: .6rem 0; }
+  label.opt { display: block; padding: .35rem .2rem; cursor: pointer; }
+  input[type=text], input[type=number] { width: 100%; box-sizing: border-box; font: inherit; padding: .5rem; border: 1px solid #b9b2a2; border-radius: 6px; }
+  input.small { width: 10rem; }
+  button { font: 1rem system-ui, sans-serif; background: #2f5233; color: #fff; border: 0; border-radius: 6px; padding: .6rem 1.1rem; cursor: pointer; }
+  #out { white-space: pre-wrap; background: #fff; border: 1px dashed #8a8372; border-radius: 8px; padding: 1rem; margin-top: 1rem; display: none; font-family: ui-monospace, Consolas, monospace; font-size: .95rem; }
+  #hint { display: none; margin-top: 1rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Workflows and agents: who decides the next step</h1>
+  <p class="obj"><strong>Objective O4:</strong> Tell workflows and agents apart by who owns the control flow, and decide when a fixed workflow is the better choice.</p>
+  <p class="counts">6 items: 2 multiple choice, 1 true/false, 2 short answer, 1 number.</p>
+  <div id="items"></div>
+  <button type="button" id="show">Show my answers</button>
+  <p id="hint">Copy the box below and paste it into the chat to have it graded.</p>
+  <div id="out"></div>
+</main>
+<script>
+var quiz = {
+  items: [
+    {id:"q1", type:"mcq", kind:"Multiple choice", stem:"Program A: code asks the model to label a question as \"manual\" or \"calendar\", then code runs the matching search, then the model writes the reply. Program B: the model is given three tools and keeps choosing its next action until it decides it is done. Which description is correct?",
+     options:[["a","Both are agents, since each one uses a model together with some tools"],["b","A is a workflow, since code picks each step; B is an agent, since the model does"],["c","A is an agent, since the model labels each question; B is a workflow, since it loops"],["d","Both are workflows, since the program code is what runs every tool call"]]},
+    {id:"q2", type:"mcq", kind:"True/false", stem:"A system counts as an agent whenever it calls a language model more than once to answer one request.",
+     options:[["a","True"],["b","False"]]},
+    {id:"q3", type:"short", kind:"Short answer", stem:"A fixed workflow and an agent both book a laser cutter slot correctly. In a few words, why does the workflow usually cost less per request?"},
+    {id:"q4", type:"mcq", kind:"Multiple choice", stem:"Which job in the makerspace assistant is the best fit for a fixed workflow, if the goal is the lowest cost per request with predictable behavior?",
+     options:[["a","Saving a booking: check the calendar for a clash, then write it"],["b","Answering a manual question that may need one lookup or several"],["c","Planning a project: deciding which machines a student needs and why"]]},
+    {id:"q5", type:"numeric", kind:"Number", unit:"model calls", stem:"A fixed workflow answers a question with 2 model calls: one to rewrite the question, one to write the reply. Code runs the searches between them. An agent answers the same question by calling the model before each of its 3 tool requests, and once more to write the final reply. How many more model calls does the agent use than the workflow?"},
+    {id:"q6", type:"short", kind:"Short answer", stem:"A student writes: \"Help me plan a weekend project with whichever machines are free.\" Answer with one word, workflow or agent: which is the better fit for handling this open-ended request well?"}
+  ]
+};
+var box = document.getElementById("items");
+quiz.items.forEach(function (it, i) {
+  var card = document.createElement("div");
+  card.className = "card";
+  var head = document.createElement("div");
+  head.innerHTML = '<span class="num">' + (i + 1) + '.</span><span class="label">' + it.kind + '</span>';
+  card.appendChild(head);
+  var stem = document.createElement("p");
+  stem.className = "stem";
+  stem.textContent = it.stem;
+  card.appendChild(stem);
+  if (it.type === "mcq") {
+    it.options.forEach(function (o) {
+      var l = document.createElement("label");
+      l.className = "opt";
+      var r = document.createElement("input");
+      r.type = "radio"; r.name = it.id; r.value = o[0];
+      l.appendChild(r);
+      l.appendChild(document.createTextNode(" " + (it.kind === "True/false" ? o[1] : o[0] + ") " + o[1])));
+      card.appendChild(l);
+    });
+  } else if (it.type === "short") {
+    var t = document.createElement("input");
+    t.type = "text"; t.name = it.id; t.setAttribute("aria-label", "Answer to question " + (i + 1));
+    card.appendChild(t);
+  } else {
+    var n = document.createElement("input");
+    n.type = "number"; n.step = "any"; n.name = it.id; n.className = "small";
+    n.setAttribute("aria-label", "Answer to question " + (i + 1));
+    card.appendChild(n);
+    card.appendChild(document.createTextNode(" " + it.unit));
+  }
+  box.appendChild(card);
+});
+document.getElementById("show").addEventListener("click", function () {
+  var lines = quiz.items.map(function (it) {
+    var v = "";
+    if (it.type === "mcq") {
+      var c = document.querySelector('input[name="' + it.id + '"]:checked');
+      v = c ? c.value : "";
+    } else {
+      v = document.querySelector('input[name="' + it.id + '"]').value.trim();
+    }
+    return it.id + ": " + v;
+  });
+  var out = document.getElementById("out");
+  out.textContent = lines.join("\n");
+  out.style.display = "block";
+  document.getElementById("hint").style.display = "block";
+});
+</script>
+</body>
+</html>

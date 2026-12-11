@@ -1,0 +1,59 @@
+{
+  "id": "0002",
+  "objective": "O4",
+  "title": "Workflows and agents: who decides the next step",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Program A: code asks the model to label a question as \"manual\" or \"calendar\", then code runs the matching search, then the model writes the reply. Program B: the model is given three tools and keeps choosing its next action until it decides it is done. Which description is correct?",
+      "options": [
+        {"id": "a", "text": "Both are agents, since each one uses a model together with some tools"},
+        {"id": "b", "text": "A is a workflow, since code picks each step; B is an agent, since the model does"},
+        {"id": "c", "text": "A is an agent, since the model labels each question; B is a workflow, since it loops"},
+        {"id": "d", "text": "Both are workflows, since the program code is what runs every tool call"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "A system counts as an agent whenever it calls a language model more than once to answer one request.",
+      "options": [
+        {"id": "a", "text": "True"},
+        {"id": "b", "text": "False"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "objective": "O4",
+      "stem": "A fixed workflow and an agent both book a laser cutter slot correctly. In a few words, why does the workflow usually cost less per request?"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Which job in the makerspace assistant is the best fit for a fixed workflow, if the goal is the lowest cost per request with predictable behavior?",
+      "options": [
+        {"id": "a", "text": "Saving a booking: check the calendar for a clash, then write it"},
+        {"id": "b", "text": "Answering a manual question that may need one lookup or several"},
+        {"id": "c", "text": "Planning a project: deciding which machines a student needs and why"}
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "numeric",
+      "objective": "O4",
+      "stem": "A fixed workflow answers a question with 2 model calls: one to rewrite the question, one to write the reply. Code runs the searches between them. An agent answers the same question by calling the model before each of its 3 tool requests, and once more to write the final reply. How many more model calls does the agent use than the workflow?",
+      "unit": "model calls"
+    },
+    {
+      "id": "q6",
+      "type": "short",
+      "objective": "O4",
+      "stem": "A student writes: \"Help me plan a weekend project with whichever machines are free.\" Answer with one word, workflow or agent: which is the better fit for handling this open-ended request well?"
+    }
+  ]
+}

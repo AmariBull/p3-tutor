@@ -1,0 +1,56 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in an agent",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A student writes \"Book the laser cutter.\" The assistant replies with a question, and the student answers \"Make it Friday.\" Your program sends the model only the newest student message on each turn. What happens on the second turn?",
+      "options": [
+        {"id": "a", "text": "The model recalls the first message and books Friday"},
+        {"id": "b", "text": "The model checks its own training data for the booking"},
+        {"id": "c", "text": "The model cannot tell what \"it\" refers to"},
+        {"id": "d", "text": "The model reads the earlier turn from the window"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Which item is the best candidate for a saved note that the assistant loads at the start of a returning student's next session?",
+      "options": [
+        {"id": "a", "text": "The full text of the CNC router manual"},
+        {"id": "b", "text": "Which machine trainings Priya has completed"},
+        {"id": "c", "text": "Today's calendar results for the vinyl cutter"},
+        {"id": "d", "text": "The model's instructions for how to use tools"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "numeric",
+      "objective": "O3",
+      "stem": "Each model call in a request is sent the full transcript so far. The instructions and tool descriptions take 2,000 tokens and the student's question takes 100 tokens. Each tool request plus its result adds 1,500 tokens. The request makes three model calls: the first has no tool results yet, the second follows one tool request and result, and the third follows two. Ignoring caching and the model's output, how many input tokens are sent across all three calls in total?",
+      "unit": "tokens"
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "objective": "O3",
+      "stem": "A teammate says: \"With retrieval, the assistant has learned the machine manuals.\" In one sentence, say what retrieval actually does."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A long session is compacted: the model writes a summary and the next calls continue from that summary instead of the full transcript. What is the main risk of this step?",
+      "options": [
+        {"id": "a", "text": "The model forgets how to call its tools"},
+        {"id": "b", "text": "Every later call costs more than before"},
+        {"id": "c", "text": "The model's training data gets overwritten"},
+        {"id": "d", "text": "The summary may drop a detail that mattered"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "c",
+      "rationale": "The model keeps nothing between calls, so without the first message it has no referent for \"it\". Picking a or d shows the belief that the model remembers the conversation on its own."
+    },
+    {
+      "id": "q2",
+      "answer": "b",
+      "rationale": "A per-student fact that is small and stable belongs in saved notes. The manual belongs in a retrieval library, the calendar result should be fetched fresh each time, and tool instructions belong in every call's context."
+    },
+    {
+      "id": "q3",
+      "answer": 10800,
+      "tolerance": 0,
+      "rationale": "Call 1 sends 2,000 + 100 = 2,100. Call 2 sends 2,100 + 1,500 = 3,600. Call 3 sends 3,600 + 1,500 = 5,100. The total is 10,800. An answer of 5,100 counts only the last call and misses that every call re-sends the transcript."
+    },
+    {
+      "answer": "It finds the relevant manual passages and puts them in the context for that call; the model itself is not changed.",
+      "id": "q4",
+      "accepted": [
+        "it puts relevant passages into the context for the call",
+        "it fetches relevant passages and adds them to the context, the model learns nothing",
+        "it looks up relevant text and gives it to the model for that request only",
+        "it finds the relevant pages and places them in the context window"
+      ],
+      "rationale": "Retrieval only searches a library and places the matching passages in the context for one call. The model's knowledge is unchanged, so an answer of 'the model learned the manuals' is the misconception."
+    },
+    {
+      "id": "q5",
+      "answer": "d",
+      "rationale": "Compaction replaces the transcript with a summary, so any detail the summary leaves out is no longer available to the model. It does not change the model, its tools or its training."
+    }
+  ]
+}

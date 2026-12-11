@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" font-family="system-ui, Segoe UI, Arial, sans-serif">
+  <title>The context window as a desk</title>
+  <desc>A large desk labelled context window holds five items the model can use on this call: instructions, tool descriptions, conversation, tool results and the question. To the right, a dashed backpack holding the manuals is labelled as not on the desk, so the model cannot use it.</desc>
+  <rect width="640" height="340" fill="#fffdf8"/>
+  <rect x="15" y="15" width="410" height="310" rx="10" fill="#f7ede4" stroke="#9a4517" stroke-width="3"/>
+  <text x="30" y="46" font-size="18" font-weight="700" fill="#9a4517">Context window = the desk</text>
+  <text x="30" y="68" font-size="14" fill="#1f1d1a">Usable on this call</text>
+  <g fill="#fffdf8" stroke="#1f1d1a" stroke-width="2" font-size="16" fill-opacity="1">
+    <rect x="35" y="85" width="175" height="55" rx="6"/>
+    <rect x="230" y="85" width="175" height="55" rx="6"/>
+    <rect x="35" y="160" width="175" height="55" rx="6"/>
+    <rect x="230" y="160" width="175" height="55" rx="6"/>
+    <rect x="132" y="235" width="175" height="55" rx="6"/>
+  </g>
+  <g font-size="16" fill="#1f1d1a" text-anchor="middle">
+    <text x="122" y="118">Instructions</text>
+    <text x="317" y="118">Tool descriptions</text>
+    <text x="122" y="193">Conversation</text>
+    <text x="317" y="193">Tool results</text>
+    <text x="220" y="268">The question</text>
+  </g>
+  <rect x="465" y="85" width="160" height="150" rx="14" fill="#f3efe6" stroke="#6b665e" stroke-width="3" stroke-dasharray="8 6"/>
+  <g font-size="16" fill="#1f1d1a" text-anchor="middle">
+    <text x="545" y="130" font-weight="700">Backpack</text>
+    <text x="545" y="162">Manuals</text>
+    <text x="545" y="198" font-size="14" fill="#8c2f39" font-weight="700">NOT on the desk:</text>
+    <text x="545" y="218" font-size="14" fill="#8c2f39" font-weight="700">cannot be used</text>
+  </g>
+</svg>
