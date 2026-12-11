@@ -1,0 +1,25 @@
+{
+  "quiz": "0001",
+  "submissions": {
+    "s1": [
+      {
+        "id": "q1",
+        "verdict": "wrong",
+        "misconception": "M1",
+        "why": "The learner selected option A, which suggests that visual appearance is the most important part of level design. However, effective level design must also consider gameplay elements such as navigation, objectives, obstacles, and challenges. A visually attractive environment alone does not guarantee an engaging gameplay experience."
+      },
+      {
+        "id": "q2",
+        "verdict": "correct",
+        "misconception": null,
+        "why": "The learner correctly identified four core elements of level design: layout, navigation, obstacles, and player objectives. These elements work together to shape how players experience and interact with a level."
+      },
+      {
+        "id": "q3",
+        "verdict": "partial",
+        "misconception": null,
+        "why": "The learner correctly identified obstacles and objectives as important elements of level design and recognized that they help create challenges and maintain player interest. However, the response does not fully explain how these elements contribute to gameplay, and it does not identify or explain other elements such as layout and navigation."
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+
+{
+  "id": "game-design-basics",
+  "title": "Fundamentals of Level Design in Game Development",
+  "learner_summary": "The learner has a basic understanding of video games and general game development concepts but may have limited experience designing playable levels. They are familiar with how players interact with game environments and are ready to learn how level layouts, pacing, challenges, and environmental storytelling influence gameplay.",
+  "minutes": 30,
+  "teach_objective": "O2",
+  "quiz_objective": "O3",
+  "graded_quiz": "0001",
+  "submissions": [
+    "s1"
+  ],
+  "objectives": [
+    {
+      "id": "O1",
+      "text": "Identify the core elements of level design and explain how layout, navigation, obstacles, and player objectives contribute to the overall gameplay experience."
+    },
+    {
+      "id": "O2",
+      "text": "Apply fundamental level design principles to create a balanced and engaging level that guides players, introduces challenges, and maintains an appropriate difficulty curve."
+    },
+    {
+      "id": "O3",
+      "text": "Evaluate level design decisions by identifying problems with player navigation, pacing, difficulty, and environmental storytelling and selecting appropriate improvements."
+    }
+  ],
+  "facts": [
+    {
+      "id": "F2.1",
+      "objective": "O2",
+      "text": "A level's layout should communicate important paths, objectives, and points of interest through visual hierarchy, environmental landmarks, lighting, and other navigation cues."
+    },
+    {
+      "id": "F2.2",
+      "objective": "O2",
+      "text": "A difficulty curve should introduce mechanics and challenges progressively, allowing players to learn and practice a mechanic before encountering more complex combinations of that mechanic."
+    },
+    {
+      "id": "F2.3",
+      "objective": "O2",
+      "text": "Pacing is influenced by the placement and frequency of combat encounters, exploration opportunities, puzzles, rewards, and safe areas; alternating between intense and quieter moments can help maintain player engagement."
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "M1",
+      "text": "A good level design is primarily about making a visually attractive environment.",
+      "correction": "Visual presentation is important, but effective level design must also support gameplay through readable navigation, meaningful player choices, balanced challenges, and clear objectives. A visually impressive level can still be poorly designed if players cannot understand where to go or how to progress."
+    },
+    {
+      "id": "M2",
+      "text": "Making a level more difficult automatically makes it more challenging and enjoyable.",
+      "correction": "Difficulty should be intentional and balanced with the player's abilities and knowledge. Effective level design introduces mechanics gradually, provides opportunities to learn, and increases complexity through thoughtful combinations of challenges rather than relying only on stronger enemies, fewer resources, or more obstacles."
+    }
+  ]
+}

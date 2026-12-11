@@ -1,0 +1,29 @@
+
+{
+  "id": "0001",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "B is correct because effective level design balances visual presentation with functional gameplay elements. A well-designed level uses clear navigation, meaningful objectives, obstacles, and appropriately balanced challenges to create an enjoyable player experience. A visually attractive environment alone does not guarantee good level design.",
+      "distractors": {
+        "a": "M1",
+        "c": "M2"
+      }
+    },
+    {
+      "id": "q2",
+      "answer": 4,
+      "tolerance": 0.5,
+      "rationale": "The four core elements are layout, navigation, obstacles, and objectives. Together, they organize the level, guide player movement, create challenges, and establish player goals."
+    },
+    {
+      "id": "q3",
+      "answer": "A well-designed level uses visual cues, landmarks, and environmental layout to guide players toward objectives while introducing challenges progressively and balancing intense gameplay with opportunities for exploration or rest.",
+      "accepted": [
+        "Good level design guides players through visual landmarks and environmental cues, gradually increases difficulty, and balances challenges with exploration and quieter moments."
+      ],
+      "rationale": "A correct answer must explain at least two important level design principles, including how players are guided through an environment and how challenges or pacing are managed. Answers should demonstrate an understanding that level design involves both functional gameplay and the overall player experience."
+    }
+  ]
+}

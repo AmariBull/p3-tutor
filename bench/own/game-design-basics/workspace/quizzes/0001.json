@@ -1,0 +1,41 @@
+
+{
+  "id": "0001",
+  "objective": "O1",
+  "title": "Level Design Fundamentals Quiz",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O1",
+      "stem": "Which of the following best describes the primary purpose of level design in game development?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To create visually attractive environments, since appearance is the most important part of a level."
+        },
+        {
+          "id": "b",
+          "text": "To organize environments, objectives, obstacles, and navigation in ways that create an engaging gameplay experience."
+        },
+        {
+          "id": "c",
+          "text": "To make every level increasingly difficult by adding more enemies and obstacles."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "objective": "O1",
+      "stem": "How many core elements are identified in this lesson as contributing to the overall gameplay experience: layout, navigation, obstacles, and player objectives?",
+      "unit": "elements"
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "objective": "O1",
+      "stem": "Name two core elements of level design and briefly explain how each contributes to the player's gameplay experience."
+    }
+  ]
+}
