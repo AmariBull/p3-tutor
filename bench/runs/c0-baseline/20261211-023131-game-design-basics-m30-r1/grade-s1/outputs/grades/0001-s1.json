@@ -1,0 +1,25 @@
+{
+  "quiz": "0001",
+  "submission": "s1",
+  "items": [
+    {
+      "id": "q1",
+      "verdict": "wrong",
+      "misconception": "M1",
+      "feedback": "You picked 'a', which treats appearance as the most important part of a level. That is tempting because visuals are what we notice first when we play. But level design is about organizing the environment, objectives, obstacles and navigation so the experience is engaging, which is option 'b'. A gorgeous level where players get lost or bored is still a poorly designed level."
+    },
+    {
+      "id": "q2",
+      "verdict": "correct",
+      "misconception": null,
+      "feedback": "Correct: layout, navigation, obstacles and objectives make four. Next, practice saying what job each one does, since that is what q3 asked for."
+    },
+    {
+      "id": "q3",
+      "verdict": "partial",
+      "misconception": null,
+      "feedback": "You named two real elements, obstacles and objectives, and you are right that they create challenge and keep players interested. What is missing is the how: how objectives give players a goal to move toward, and how obstacles should be introduced gradually and paced with quieter moments. The question also asked for the contribution of each element, and your answer covered them together. Try one sentence per element, for example: 'Objectives tell players where to go and why. Obstacles test what they have learned, and should ramp up step by step.' Guidance through visual cues and landmarks is the other idea to add."
+    }
+  ],
+  "summary": "You know the four core elements of level design. The idea to fix is what a level is for: it is organized to shape the player's experience, not to look good. Your q3 answer also needs the how, meaning guiding players, ramping challenge up gradually, and pacing. Next step: write one sentence per element (layout, navigation, obstacles, objectives) saying what it does for the player, then send them to me and I will check them."
+}

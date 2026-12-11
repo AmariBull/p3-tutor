@@ -1,0 +1,121 @@
+{
+  "duration_api_ms": 17143,
+  "stop_reason": "end_turn",
+  "session_id": "197d43a0-55d9-45d4-8fe5-a53cc9ca435f",
+  "total_cost_usd": 0.12070199999999999,
+  "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 23217,
+    "cache_read_input_tokens": 80120,
+    "output_tokens": 1981,
+    "output_tokens_details": {
+      "thinking_tokens": 411
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 23217,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 762,
+        "cache_read_input_tokens": 37786,
+        "cache_creation_input_tokens": 785,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 785
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 6,
+      "outputTokens": 1981,
+      "cacheReadInputTokens": 80120,
+      "cacheCreationInputTokens": 23217,
+      "webSearchRequests": 0,
+      "costUSD": 0.12070199999999999,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 411,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 23217,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 8,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "Part of the question's premise needs fixing first. Graph grammars and constraint satisfaction don't usually optimize multi-agent navigation. They generate the level. Navigation is a separate job (pathfinding like A\\* on a navigation mesh, plus crowd-avoidance rules). The two meet at one point: the generators guarantee the level can be navigated.\n\n**Graph grammar (concrete example).** Picture a dungeon as a graph. Nodes are \"rooms\" and edges are \"doors\". One rewrite rule says: replace `start → goal` with `start → key room → locked door → goal`. Apply more rules and you get a mission graph, which is the order of challenges. A second grammar then turns each node into actual space. Joris Dormans' \"mission/space\" approach works this way. A *graph grammar* is a set of \"replace this small pattern with that bigger pattern\" rules. Because every rule keeps the graph connected, the player can always reach the goal, and you control the pacing.\n\n**Constraint satisfaction.** You state rules the result must obey, and a solver fills in the details. Examples are \"every room is reachable from the start\", \"the key appears before its door\", and \"no corridor is wider than 2 tiles\". Answer set programming (Smith & Mateas) and Wave Function Collapse work like this. A *constraint* is a rule the finished level must not break.\n\n**Where \"multi-agent navigation\" fits.** Constraints can say \"at least two separate routes between these areas\", so several agents don't jam in one corridor. Constraints can also say \"every doorway is at least 2 agents wide\". Agents still find their paths at runtime with A\\*.\n\n**\"Dynamically evolving\".** This is the hardest part. Most generators run once, before play. Regenerating during play is research-level and mostly means re-running the solver on one region while keeping the rest fixed.\n\nI'm giving this from memory and haven't checked sources for this answer. Check Dormans' *Adventures in Level Design* and the Smith & Mateas paper before relying on details.\n\nThis is well beyond where your notes put you, which is level-design thinking. A good stepping stone would be a lesson on mission graphs: how a graph of challenges becomes a level with pacing. Want that?\n\nQuick check: why does a rule like `start → goal` becoming `start → key → lock → goal` keep the level completable?",
+  "ttft_ms": 1144,
+  "type": "result",
+  "duration_ms": 17544,
+  "uuid": "fb32e006-57d4-4acf-9f48-eb71e534f5ee",
+  "ttft_stream_ms": 1100,
+  "time_to_request_ms": 267,
+  "first_content_frame_ms": 1100,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 6,
+      "outputTokens": 1981,
+      "cacheReadInputTokens": 80120,
+      "cacheCreationInputTokens": 23217,
+      "webSearchRequests": 0,
+      "costUSD": 0.12070199999999999,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 411,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 23217,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-30T17:45:27.882Z",
+  "written_at": "2026-12-11T02:36:14.481Z"
+}

@@ -1,0 +1,121 @@
+{
+  "duration_api_ms": 21882,
+  "stop_reason": "end_turn",
+  "session_id": "92c4f434-9a1f-4367-9d24-2466745c3e5d",
+  "total_cost_usd": 0.1523138,
+  "usage": {
+    "input_tokens": 8,
+    "cache_creation_input_tokens": 27754,
+    "cache_read_input_tokens": 120118,
+    "output_tokens": 2927,
+    "output_tokens_details": {
+      "thinking_tokens": 232
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 27754,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 395,
+        "cache_read_input_tokens": 41224,
+        "cache_creation_input_tokens": 1884,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1884
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 8,
+      "outputTokens": 2927,
+      "cacheReadInputTokens": 120118,
+      "cacheCreationInputTokens": 27754,
+      "webSearchRequests": 0,
+      "costUSD": 0.1523138,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 232,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 27754,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 15,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "I graded Alex's submission and wrote the grades to `grades/0001-s1.json`.\n\n| Item | Verdict | Feedback |\n|---|---|---|\n| q1 | Wrong (M1) | You picked \"visuals are the most important part.\" Level design is about organizing the environment, objectives, obstacles and navigation into an engaging experience, which is option b. |\n| q2 | Correct | Four core elements: layout, navigation, obstacles and objectives. |\n| q3 | Partial | Obstacles and objectives are real elements, and challenge and interest are real effects. The answer didn't say how each element works, and it left out guiding players, ramping difficulty gradually and pacing. |\n\n**Summary:** You know the four core elements. The idea to fix is that a level is organized to shape the player's experience, not to look good. This is the second time the appearance-first idea (M1) has come up.\n\n**Next step:** Write one sentence per element (layout, navigation, obstacles, objectives) saying what it does for the player. Send them to me and I'll check them.\n\nI also added a learning record, `learning-records/0002-quiz-0001-visuals-vs-gameplay.md`, and updated `NOTES.md`.",
+  "ttft_ms": 1700,
+  "type": "result",
+  "duration_ms": 22500,
+  "uuid": "f27f9889-8e97-49b8-8ec9-9526ad455496",
+  "ttft_stream_ms": 1322,
+  "time_to_request_ms": 365,
+  "first_content_frame_ms": 1322,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 8,
+      "outputTokens": 2927,
+      "cacheReadInputTokens": 120118,
+      "cacheCreationInputTokens": 27754,
+      "webSearchRequests": 0,
+      "costUSD": 0.1523138,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 232,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 27754,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-30T17:45:27.882Z",
+  "written_at": "2026-12-11T02:35:17.992Z"
+}

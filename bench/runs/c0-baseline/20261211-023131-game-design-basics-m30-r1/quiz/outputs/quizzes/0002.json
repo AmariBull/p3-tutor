@@ -1,0 +1,73 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Evaluating Level Design Decisions",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Playtesters in a cave level keep getting lost, because every tunnel junction looks the same. Which change best fixes this navigation problem?",
+      "options": [
+        {"id": "a", "text": "Add more enemies in the tunnels so players move faster"},
+        {"id": "b", "text": "Raise the texture quality so each tunnel looks sharper"},
+        {"id": "c", "text": "Place a distinct, visible landmark near each major junction"},
+        {"id": "d", "text": "Add more tunnels so players can find the exit by chance"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A level has five intense combat arenas in a row. Playtesters say they feel exhausted by the end and stop enjoying the fights. What is the best improvement?",
+      "options": [
+        {"id": "a", "text": "Add extra enemies to the last arena to restore excitement"},
+        {"id": "b", "text": "Insert a quiet exploration space between the arenas"},
+        {"id": "c", "text": "Improve the lighting and effects inside each arena"},
+        {"id": "d", "text": "Make every arena longer so players settle in more"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A level teaches a new double-jump ability, then immediately demands a long chain of precise double-jumps over a pit. Most players quit there. Which fix best addresses the problem?",
+      "options": [
+        {"id": "a", "text": "Let players practice the ability safely, then ramp up the jumps"},
+        {"id": "b", "text": "Keep the chain but add enemies to hold the players' attention"},
+        {"id": "c", "text": "Keep the chain but make the pit's background more attractive"},
+        {"id": "d", "text": "Make the chain longer so the ability feels more important"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "objective": "O3",
+      "stem": "Telemetry shows players pass the first three rooms of a level with almost no deaths, but die about twelve times on average in room four, which has triple the enemies of room three. In two or three words, what kind of difficulty problem is this?"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A designer builds an abandoned camp whose scattered belongings tell a story, but the pile of crates, bedrolls and tents blocks the only route forward, and players cannot tell where to go. What is the best improvement?",
+      "options": [
+        {"id": "a", "text": "Remove the story props entirely so the route is clear"},
+        {"id": "b", "text": "Add a text box that explains the camp's story"},
+        {"id": "c", "text": "Make the props smaller and more detailed to read better"},
+        {"id": "d", "text": "Move the story props beside a clear route, not across it"}
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "Playtesters say a level's glowing floor arrows make the route feel like a hallway with no discovery. The designer still wants players to find the route. Which replacement best keeps guidance while feeling less forced?",
+      "options": [
+        {"id": "a", "text": "Make the arrows larger so no one can miss them"},
+        {"id": "b", "text": "Block every side path so only one route exists"},
+        {"id": "c", "text": "Add more enemies along the route so it feels active"},
+        {"id": "d", "text": "Use lighting, a far landmark and leading lines of terrain"}
+      ]
+    }
+  ]
+}

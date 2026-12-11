@@ -1,0 +1,121 @@
+{
+  "duration_api_ms": 12026,
+  "stop_reason": "end_turn",
+  "session_id": "5708383f-82c1-4cfe-811e-f999e5a6b765",
+  "total_cost_usd": 0.11263390000000001,
+  "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 22797,
+    "cache_read_input_tokens": 80039,
+    "output_tokens": 1343,
+    "output_tokens_details": {
+      "thinking_tokens": 83
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 22797,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 514,
+        "cache_read_input_tokens": 37737,
+        "cache_creation_input_tokens": 414,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 414
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 6,
+      "outputTokens": 1343,
+      "cacheReadInputTokens": 80039,
+      "cacheCreationInputTokens": 22797,
+      "webSearchRequests": 0,
+      "costUSD": 0.11263390000000001,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 83,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 22797,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 8,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "Adding more enemies doesn't always make a level better, so there's no magic number to aim for.\n\nPicture a level with 5 enemies in one room, then the same level with 50. At some point the fights stop being interesting. The player repeats the same move, gets worn out, or feels the game is padding. Past that point, more enemies make the level worse.\n\nWhat makes a level enjoyable is what each enemy is there to do. Here's a worked example. Say your level has three fights:\n\n1. **Fight 1:** one slow enemy in an open room. It teaches the player how to dodge its attack.\n2. **Fight 2:** two of that enemy, with a ledge to use as cover. The player now has to apply the dodge while handling two threats.\n3. **Fight 3:** the same enemy plus a new fast one. This is a harder test, and it's followed by a quiet room where the player can recover.\n\nThat's only four enemies in the first two fights, and the challenge still grows. The difficulty comes from the order, the space and the combinations. Enemy count is a small part of it.\n\nSo instead of asking how many enemies, ask these:\n- What should the player learn or feel in this fight?\n- Is the difficulty rising gradually, with quiet moments between fights?\n- Do the enemies differ, and does the space change how the player fights?\n\nStart small and playtest. If players get bored, cut or reshape encounters. If they get stuck, simplify.\n\nQuick check: in the three-fight example, which fight gives the player a rest, and why does that matter?\n\nIf you'd like, I can write a lesson on encounter design and pacing, using a level you're building.",
+  "ttft_ms": 1759,
+  "type": "result",
+  "duration_ms": 12425,
+  "uuid": "6ccb3e99-dd23-445e-9a17-735ed7bbdc4a",
+  "ttft_stream_ms": 1334,
+  "time_to_request_ms": 249,
+  "first_content_frame_ms": 1334,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 6,
+      "outputTokens": 1343,
+      "cacheReadInputTokens": 80039,
+      "cacheCreationInputTokens": 22797,
+      "webSearchRequests": 0,
+      "costUSD": 0.11263390000000001,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 83,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 22797,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-30T17:45:27.882Z",
+  "written_at": "2026-12-11T02:35:55.166Z"
+}

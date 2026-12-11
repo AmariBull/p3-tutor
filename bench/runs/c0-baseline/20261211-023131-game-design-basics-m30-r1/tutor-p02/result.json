@@ -1,0 +1,121 @@
+{
+  "duration_api_ms": 12194,
+  "stop_reason": "end_turn",
+  "session_id": "48d31366-022a-4cfd-b755-0e50cf4ba12f",
+  "total_cost_usd": 0.1123701,
+  "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 22772,
+    "cache_read_input_tokens": 80001,
+    "output_tokens": 1327,
+    "output_tokens_details": {
+      "thinking_tokens": 119
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 22772,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 507,
+        "cache_read_input_tokens": 37713,
+        "cache_creation_input_tokens": 413,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 413
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 6,
+      "outputTokens": 1327,
+      "cacheReadInputTokens": 80001,
+      "cacheCreationInputTokens": 22772,
+      "webSearchRequests": 0,
+      "costUSD": 0.1123701,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 119,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 22772,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 8,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "I don't think that's right, and it's an easy mistake to make. Looks matter, but they aren't the main job of a level. Level design is mostly about the player's experience: where they go, what they learn, and how hard it is. A level that looks great but plays badly is a failed level.\n\nHere's a concrete case. Picture a gorgeous forest with five identical-looking paths and no clue which one leads on. Players wander and get lost, and they quit. The art is fine, but the level fails.\n\nNow take a plain grey-box level, which is just blocks with no art. If it has a clear route, a good first challenge and a steady rise in difficulty, it's already fun. Designers often build levels this way first, to test the gameplay before any art goes in.\n\nVisuals do real work when they serve the gameplay:\n- **Guiding the player:** a bright doorway, a lit corridor, or a tall landmark in the distance pulls players forward without a sign saying \"go here\".\n- **Readability:** the player can tell what's a platform, what's dangerous, and what's a pickup.\n- **Mood and pacing:** a dark, tight cave feels tense. An open vista after a hard fight feels like a reward.\n\nSo the visuals are a tool for the gameplay, not a rival to it. Your mission covers organizing challenges and guiding players, and that's the core skill. Making a level look good comes after it.\n\nQuick check: in the forest example, how could you change the look of one path, without touching the gameplay rules, so players know where to go?\n\nIf you'd like, I can turn this into a short lesson on guiding players through a level.",
+  "ttft_ms": 2025,
+  "type": "result",
+  "duration_ms": 12847,
+  "uuid": "21c6bb00-9c7f-42a4-86f0-84595c877665",
+  "ttft_stream_ms": 1643,
+  "time_to_request_ms": 479,
+  "first_content_frame_ms": 1644,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 6,
+      "outputTokens": 1327,
+      "cacheReadInputTokens": 80001,
+      "cacheCreationInputTokens": 22772,
+      "webSearchRequests": 0,
+      "costUSD": 0.1123701,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 119,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 22772,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-30T17:45:27.882Z",
+  "written_at": "2026-12-11T02:35:41.085Z"
+}

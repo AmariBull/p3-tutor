@@ -1,0 +1,153 @@
+{
+  "duration_api_ms": 163628,
+  "stop_reason": "end_turn",
+  "session_id": "9809aba0-8896-43f5-ab0c-7d3d34222252",
+  "total_cost_usd": 0.5335359,
+  "usage": {
+    "input_tokens": 16,
+    "cache_creation_input_tokens": 61922,
+    "cache_read_input_tokens": 311300,
+    "output_tokens": 21884,
+    "output_tokens_details": {
+      "thinking_tokens": 1192
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 61922,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 651,
+        "cache_read_input_tokens": 72311,
+        "cache_creation_input_tokens": 4965,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4965
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 16,
+      "outputTokens": 21884,
+      "cacheReadInputTokens": 311300,
+      "cacheCreationInputTokens": 61922,
+      "webSearchRequests": 0,
+      "costUSD": 0.49769,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 1192,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 61922,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-haiku-5-5": {
+      "inputTokens": 43444,
+      "outputTokens": 3003,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "webSearchRequests": 3,
+      "costUSD": 0.0358459,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 585,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 0,
+      "canonicalModel": "claude-haiku-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 24,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "I wrote the 30-minute lesson on O2, `lessons/0001-designing-a-balanced-level.html`, along with a quiz and a cheat sheet. I haven't opened it in a browser or measured its length. By my estimate it comes to roughly 3,500 words, inside the bench's 2,700–6,750 range.\n\nThe lesson teaches four principles: guiding players without signs, teaching one new mechanic at a time, shaping the difficulty curve, and pacing with rest. It opens with two recall questions from your first session. Each principle starts from an everyday example (an airport, learning to drive, a gym trainer, a road trip) and ends with a check that gives feedback straight away. It also has four figures, a worked \"Clock Tower\" level plan, a \"Flooded Mine\" plan for you to do yourself, and a final \"Go further\" section. It directly addresses the two mix-ups in your notes: that appearance makes a level good, and that harder means more enemies.\n\n- **Quiz:** `quizzes/0002.json` has five questions, and its key is `keys/0002.json`. They are different from the lesson's practice questions. Ask when you want to take it.\n- **Cheat sheet:** `cheatsheets/level-beat-planner.html` is a one-page version of the four principles and the beat-plan template.\n- **Workspace files:** I created `RESOURCES.md` and added a working note to `NOTES.md`.\n- **Sources:** The lesson cites Wikipedia's World 1-1 page and several Game Developer posts and blogs. They came from web search results. I did not open the pages, so I kept the claims general. Most of these are practitioner blogs, not peer-reviewed work, and `RESOURCES.md` lists a stronger book or course as a gap.\n- **Community link:** I mention r/leveldesign by name only, without a link, because I couldn't verify its URL.\n\nWould you like a shorter or longer version, or more depth on one principle, such as the difficulty curve?",
+  "ttft_ms": 1616,
+  "type": "result",
+  "duration_ms": 151733,
+  "uuid": "85aa0796-a2ef-4262-a33d-b2f0b6ecb453",
+  "ttft_stream_ms": 1245,
+  "time_to_request_ms": 77,
+  "first_content_frame_ms": 1245,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 16,
+      "outputTokens": 21884,
+      "cacheReadInputTokens": 311300,
+      "cacheCreationInputTokens": 61922,
+      "webSearchRequests": 0,
+      "costUSD": 0.49769,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 1192,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 61922,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-haiku-5-5": {
+      "inputTokens": 43444,
+      "outputTokens": 3003,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "webSearchRequests": 3,
+      "costUSD": 0.0358459,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 585,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 0,
+      "canonicalModel": "claude-haiku-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-30T17:45:27.882Z",
+  "written_at": "2026-12-11T02:34:04.489Z"
+}

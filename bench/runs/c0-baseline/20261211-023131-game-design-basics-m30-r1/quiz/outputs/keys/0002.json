@@ -1,0 +1,41 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "c",
+      "rationale": "Identical junctions give players nothing to orient by; a distinct landmark lets them recognize where they are and which way they came. Adding enemies treats difficulty as the fix, and sharper textures treat looks as the fix.",
+      "distractors": {"a": "M2", "b": "M1"}
+    },
+    {
+      "id": "q2",
+      "answer": "b",
+      "rationale": "The problem is pacing: constant intensity causes fatigue. Quiet spaces between encounters give release so the next fight feels fresh. Adding enemies or lengthening arenas makes the fatigue worse.",
+      "distractors": {"a": "M2", "c": "M1"}
+    },
+    {
+      "id": "q3",
+      "answer": "a",
+      "rationale": "New mechanics should be introduced in a low-risk setting and then ramped up before being tested heavily. Adding enemies or making the chain longer increases difficulty without teaching, and prettier scenery does not fix a skill cliff.",
+      "distractors": {"b": "M2", "c": "M1", "d": "M2"}
+    },
+    {
+      "id": "q4",
+      "answer": "a difficulty spike",
+      "accepted": ["difficulty spike", "spike", "a spike", "a sudden difficulty spike", "sudden spike", "sudden difficulty jump", "difficulty jump", "steep difficulty spike", "an abrupt difficulty spike", "difficulty curve spike"],
+      "rationale": "Difficulty jumps abruptly from easy to very hard in one room instead of ramping up gradually, so many players get stuck there. The fix is a gradual ramp, such as an intermediate room."
+    },
+    {
+      "id": "q5",
+      "answer": "d",
+      "rationale": "Environmental storytelling should enrich the level without blocking progress or hiding the route. Moving the props beside a clear route keeps the story and fixes navigation. Removing them loses the story, and text boxes or smaller props do not fix the blocked path.",
+      "distractors": {"c": "M1"}
+    },
+    {
+      "id": "q6",
+      "answer": "d",
+      "rationale": "Subtle guidance uses lighting, a distant landmark and terrain shapes that lead the eye, so players feel they found the way themselves. Larger arrows are more obvious, and blocking side paths removes discovery. Adding enemies does not guide anyone.",
+      "distractors": {"c": "M2"}
+    }
+  ]
+}

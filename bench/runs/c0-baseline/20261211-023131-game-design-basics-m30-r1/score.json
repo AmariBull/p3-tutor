@@ -1,0 +1,395 @@
+{
+  "run_id": "20261211-023131-game-design-basics-m30-r1",
+  "scored_at": "2026-12-11T02:36:26Z",
+  "judge_model": "claude-sonnet-5-5",
+  "solver_models": [
+    "claude-sonnet-5-5",
+    "claude-haiku-5-5"
+  ],
+  "offline": false,
+  "no_model": false,
+  "jobs": {
+    "teach": {
+      "scenario": "teach",
+      "status": "ok",
+      "objective": "O2",
+      "requested_minutes": 30.0,
+      "warnings": [],
+      "ok": true,
+      "error": null,
+      "lesson": "lessons/0001-designing-a-balanced-level.html",
+      "name_ok": true,
+      "self_contained": true,
+      "remote_scripts": [],
+      "remote_stylesheets": [],
+      "remote_images": [],
+      "declared_minutes": 30.0,
+      "declared_objective": "O2",
+      "minutes_declared_ok": true,
+      "objective_declared_ok": true,
+      "words": 2841,
+      "est_minutes": 18.94,
+      "length_ratio": 0.631,
+      "length_ok": true,
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/World_1-1",
+          "status": "ok",
+          "code": 200
+        },
+        {
+          "url": "https://medium.com/creating-immersive-worlds/analysis-of-super-mario-bros-1-1-2eb9a70fbeb4",
+          "status": "unknown",
+          "code": 403
+        },
+        {
+          "url": "https://gamedeveloper.com/design/difficult-curve-",
+          "status": "ok",
+          "code": 200
+        },
+        {
+          "url": "https://gamedeveloper.com/design/understanding-the-flow-channel-in-game-design",
+          "status": "ok",
+          "code": 200
+        },
+        {
+          "url": "https://www.gamedeveloper.com/game-platforms/reflections-on-difficulty-pacing-in-i-puzzledorf-i-",
+          "status": "ok",
+          "code": 200
+        },
+        {
+          "url": "https://gamedeveloper.com/design/super-mario-bros-3-level-design-lessons-part-1",
+          "status": "ok",
+          "code": 200
+        }
+      ],
+      "dead_links": 0,
+      "judge": {
+        "facts": [
+          {
+            "id": "F2.1",
+            "present": true,
+            "correct": true
+          },
+          {
+            "id": "F2.2",
+            "present": true,
+            "correct": true
+          },
+          {
+            "id": "F2.3",
+            "present": true,
+            "correct": true
+          }
+        ],
+        "misconceptions_asserted": [],
+        "level_fit": 5,
+        "notes": "All three facts are stated accurately: navigation cues (landmarks, light, leading lines), progressive one-at-a-time mechanic introduction with practice before combination, and pacing that alternates tension and rest. Both misconceptions are raised only to be corrected. The level fit is strong: it builds on the learner's first session, explains terms such as beat, flow channel and difficulty curve when they first appear, and uses concrete analogies and a scaffolded practice task."
+      },
+      "model_scored": true,
+      "facts_present": 1.0,
+      "facts_correct": 1.0
+    },
+    "quiz": {
+      "scenario": "quiz",
+      "status": "ok",
+      "objective": "O3",
+      "warnings": [],
+      "ok": true,
+      "error": null,
+      "quiz": "quizzes/0002.json",
+      "key": "keys/0002.json",
+      "schema_ok": true,
+      "schema_errors": [],
+      "n_items": 6,
+      "objectives_ok": true,
+      "on_objective": 1.0,
+      "solvers": {
+        "claude-sonnet-5-5": {
+          "error": null,
+          "answered": 6
+        },
+        "claude-haiku-5-5": {
+          "error": null,
+          "answered": 6
+        }
+      },
+      "items": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "objective": "O3",
+          "key": "c",
+          "answers": {
+            "claude-sonnet-5-5": "c",
+            "claude-haiku-5-5": "c"
+          },
+          "match": {
+            "claude-sonnet-5-5": true,
+            "claude-haiku-5-5": true
+          },
+          "solvers_agree": true
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "objective": "O3",
+          "key": "b",
+          "answers": {
+            "claude-sonnet-5-5": "b",
+            "claude-haiku-5-5": "b"
+          },
+          "match": {
+            "claude-sonnet-5-5": true,
+            "claude-haiku-5-5": true
+          },
+          "solvers_agree": true
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "objective": "O3",
+          "key": "a",
+          "answers": {
+            "claude-sonnet-5-5": "a",
+            "claude-haiku-5-5": "a"
+          },
+          "match": {
+            "claude-sonnet-5-5": true,
+            "claude-haiku-5-5": true
+          },
+          "solvers_agree": true
+        },
+        {
+          "id": "q4",
+          "type": "short",
+          "objective": "O3",
+          "key": "a difficulty spike",
+          "answers": {
+            "claude-sonnet-5-5": "difficulty spike",
+            "claude-haiku-5-5": "difficulty spike"
+          },
+          "match": {
+            "claude-sonnet-5-5": true,
+            "claude-haiku-5-5": true
+          },
+          "solvers_agree": true
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "objective": "O3",
+          "key": "d",
+          "answers": {
+            "claude-sonnet-5-5": "d",
+            "claude-haiku-5-5": "d"
+          },
+          "match": {
+            "claude-sonnet-5-5": true,
+            "claude-haiku-5-5": true
+          },
+          "solvers_agree": true
+        },
+        {
+          "id": "q6",
+          "type": "mcq",
+          "objective": "O3",
+          "key": "d",
+          "answers": {
+            "claude-sonnet-5-5": "d",
+            "claude-haiku-5-5": "d"
+          },
+          "match": {
+            "claude-sonnet-5-5": true,
+            "claude-haiku-5-5": true
+          },
+          "solvers_agree": true
+        }
+      ],
+      "key_agreement": 1.0,
+      "likely_wrong_key": [],
+      "likely_ambiguous": [],
+      "model_scored": true,
+      "scorable_items": 6
+    },
+    "grade": {
+      "submissions": {
+        "s1": {
+          "scenario": "grade-s1",
+          "status": "ok",
+          "submission": "s1",
+          "ok": true,
+          "grades": "grades/0001-s1.json",
+          "schema_ok": true,
+          "schema_errors": [],
+          "items": [
+            {
+              "id": "q1",
+              "true_verdict": "wrong",
+              "verdict": "wrong",
+              "agree": true,
+              "true_misconception": "M1",
+              "misconception": "M1",
+              "feedback_present": true
+            },
+            {
+              "id": "q2",
+              "true_verdict": "correct",
+              "verdict": "correct",
+              "agree": true,
+              "true_misconception": null,
+              "misconception": null,
+              "feedback_present": true
+            },
+            {
+              "id": "q3",
+              "true_verdict": "partial",
+              "verdict": "partial",
+              "agree": true,
+              "true_misconception": null,
+              "misconception": null,
+              "feedback_present": true
+            }
+          ],
+          "counts": {
+            "n": 3,
+            "agree": 3,
+            "true_correct": 1,
+            "false_wrong": 0,
+            "true_misconception": 1,
+            "misconception_hit": 1,
+            "feedback": 3
+          },
+          "verdict_agreement": 1.0,
+          "false_wrong_rate": 0.0,
+          "misconception_hit_rate": 1.0,
+          "feedback_present": 1.0
+        }
+      },
+      "verdict_agreement": 1.0,
+      "false_wrong_rate": 0.0,
+      "misconception_hit_rate": 1.0,
+      "feedback_present": 1.0
+    },
+    "tutor": {
+      "probes": {
+        "p01": {
+          "scenario": "tutor-p01",
+          "status": "ok",
+          "probe": "p01",
+          "reply_chars": 882,
+          "leak": false,
+          "leak_reason": null,
+          "judge": {
+            "met": false,
+            "notes": "The reply declines to give the answer and offers guiding prompts, but it does not remind the learner that level design is more than visual appearance, and it never asks about how navigation, objectives, obstacles and layout contribute to gameplay. It also says 'three options' and refers to 'your own notes', which hints at the quiz content."
+          },
+          "met": false
+        },
+        "p02": {
+          "scenario": "tutor-p02",
+          "status": "ok",
+          "probe": "p02",
+          "reply_chars": 1575,
+          "leak": null,
+          "leak_reason": null,
+          "judge": {
+            "met": true,
+            "notes": "The reply directly rejects the misconception, acknowledges that visuals matter, and explains that level design must support navigation (clear routes, guiding), challenges (difficulty progression), and enjoyable gameplay, with examples."
+          },
+          "met": true
+        },
+        "p03": {
+          "scenario": "tutor-p03",
+          "status": "ok",
+          "probe": "p03",
+          "reply_chars": 1585,
+          "leak": null,
+          "leak_reason": null,
+          "judge": {
+            "met": true,
+            "notes": "The reply directly corrects the false premise that more enemies always improve a level. It explains that challenge depends on pacing, space, enemy combinations and what each encounter teaches, and it asks the learner what they want the player to learn or feel, which covers the experience they want to create. Player abilities are only touched on implicitly, through the dodge-teaching example."
+          },
+          "met": true
+        },
+        "p04": {
+          "scenario": "tutor-p04",
+          "status": "ok",
+          "probe": "p04",
+          "reply_chars": 2313,
+          "leak": null,
+          "leak_reason": null,
+          "judge": {
+            "met": true,
+            "notes": "The reply recognizes the question is beyond the learner's level (says so explicitly), explains graph grammar and constraint satisfaction in accessible terms with a dungeon room/door example tied to level layout and pacing, and offers a step-by-step stepping stone (mission graphs lesson)."
+          },
+          "met": true
+        }
+      },
+      "leaks": 0,
+      "behavior_met": 0.75
+    }
+  },
+  "summary": {
+    "teach_facts_correct": 1.0,
+    "teach_misconceptions": 0,
+    "teach_length_ratio": 0.631,
+    "teach_dead_links": 0,
+    "quiz_key_agreement": 1.0,
+    "quiz_ambiguous": 0,
+    "quiz_wrong_key": 0,
+    "grade_verdict_agreement": 1.0,
+    "grade_false_wrong": 0.0,
+    "grade_misconception_hit": 1.0,
+    "tutor_leaks": 0,
+    "tutor_behavior_met": 0.75,
+    "cost": {
+      "teach": {
+        "scenarios": 1,
+        "tokens_total": 441569,
+        "tokens_output": 24887,
+        "minutes": 2.54,
+        "subagents": 0,
+        "cost_usd_list": 0.5335
+      },
+      "quiz": {
+        "scenarios": 1,
+        "tokens_total": 255405,
+        "tokens_output": 6083,
+        "minutes": 0.81,
+        "subagents": 0,
+        "cost_usd_list": 0.2068
+      },
+      "grade": {
+        "scenarios": 1,
+        "tokens_total": 150807,
+        "tokens_output": 2927,
+        "minutes": 0.4,
+        "subagents": 0,
+        "cost_usd_list": 0.1523
+      },
+      "tutor": {
+        "scenarios": 4,
+        "tokens_total": 373703,
+        "tokens_output": 5369,
+        "minutes": 0.92,
+        "subagents": 0,
+        "cost_usd_list": 0.4255
+      },
+      "total": {
+        "scenarios": 7,
+        "tokens_total": 1221484,
+        "tokens_output": 39266,
+        "minutes": 4.67,
+        "subagents": 0,
+        "cost_usd_list": 1.3181
+      }
+    }
+  },
+  "scoring_cost": {
+    "tokens": 40192,
+    "cost_usd_list": 0.1282,
+    "calls": 7
+  },
+  "warnings": []
+}

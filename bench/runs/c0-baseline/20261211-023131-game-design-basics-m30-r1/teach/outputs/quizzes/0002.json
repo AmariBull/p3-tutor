@@ -1,0 +1,55 @@
+{
+  "id": "0002",
+  "objective": "O2",
+  "title": "Designing a balanced level",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O2",
+      "stem": "A designer wants to make a boss arena harder. Which change raises the challenge in a way that adds a new kind of demand?",
+      "options": [
+        {"id": "a", "text": "Add ten more of the same small enemies"},
+        {"id": "b", "text": "Make the boss attack while platforms shrink"},
+        {"id": "c", "text": "Repaint the arena with more detailed textures"},
+        {"id": "d", "text": "Place the arena door further from the start"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "objective": "O2",
+      "stem": "A level introduces a new trap. Which placement for the trap's first appearance best follows the principle of teaching one thing at a time?",
+      "options": [
+        {"id": "a", "text": "Beside a pit and two unfamiliar enemy types"},
+        {"id": "b", "text": "Inside a timed escape with no checkpoint"},
+        {"id": "c", "text": "Alone, in plain view, on safe flat ground"},
+        {"id": "d", "text": "Behind a door so players find it unprepared"}
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "objective": "O2",
+      "stem": "Name one way a level can guide players toward the exit without using text or arrows."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O2",
+      "stem": "A difficulty graph for a level rises in a straight line from start to finish, with no dips. Testers report feeling worn out by the end. What is the best redesign?",
+      "options": [
+        {"id": "a", "text": "Lower the whole line so every part is easy"},
+        {"id": "b", "text": "Add calm reward spaces between the harder peaks"},
+        {"id": "c", "text": "Raise the line steeper so the end comes sooner"},
+        {"id": "d", "text": "Remove the final challenge to shorten the level"}
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O2",
+      "stem": "A friend says their level is excellent because it has 40 enemies and looks stunning. In one or two sentences, explain what else you would check before calling it balanced and engaging."
+    }
+  ]
+}

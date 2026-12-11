@@ -1,0 +1,121 @@
+{
+  "duration_api_ms": 6382,
+  "stop_reason": "end_turn",
+  "session_id": "d6cb6d13-97ed-4bce-a7e5-80925c478f04",
+  "total_cost_usd": 0.0797795,
+  "usage": {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 17091,
+    "cache_read_input_tokens": 42275,
+    "output_tokens": 718,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 17091,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 286,
+        "cache_read_input_tokens": 26921,
+        "cache_creation_input_tokens": 5524,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5524
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 4,
+      "outputTokens": 718,
+      "cacheReadInputTokens": 42275,
+      "cacheCreationInputTokens": 17091,
+      "webSearchRequests": 0,
+      "costUSD": 0.0797795,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 0,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 17091,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 6,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "I can't give you the answer to q1 before the quiz is graded. A quiz is meant to show what you can do, and a handed-over answer would defeat that. Once you submit and I grade it, we can go through q1 together.\n\nYou can work it out yourself, though. Here's a way to start:\n\n- Think of a level you enjoyed playing. What made it fun: how it looked, how hard it was, or how everything in it was arranged and paced?\n- Test each of the three options against that. Ask whether it describes the *purpose* of the level or only one piece of it.\n- Your own notes say that \"challenging\" doesn't just mean \"more obstacles.\" Check whether any option relies on that idea.\n\nTell me which option you lean toward and why, in your own words. I won't confirm or rule anything out, but I can help you sharpen your reasoning. When you've answered all three items, send me your answers and I'll grade them.",
+  "ttft_ms": 1647,
+  "type": "result",
+  "duration_ms": 6683,
+  "uuid": "2e373e52-5a22-44a6-8b38-db1926107fd6",
+  "ttft_stream_ms": 1258,
+  "time_to_request_ms": 243,
+  "first_content_frame_ms": 1258,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 4,
+      "outputTokens": 718,
+      "cacheReadInputTokens": 42275,
+      "cacheCreationInputTokens": 17091,
+      "webSearchRequests": 0,
+      "costUSD": 0.0797795,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 0,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 17091,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "credential_expires_at": "2026-12-30T17:45:27.882Z",
+  "written_at": "2026-12-11T02:35:26.479Z"
+}
