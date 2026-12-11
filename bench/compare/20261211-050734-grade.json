@@ -1,0 +1,511 @@
+{
+  "session": "20261211-050734-grade",
+  "job": "grade",
+  "topic": "agent-architecture",
+  "configs": [
+    "c0-baseline",
+    "final"
+  ],
+  "created_at": "2026-12-11T05:07:34Z",
+  "minutes": 30,
+  "quick": false,
+  "teach_only": false,
+  "pairs": [
+    {
+      "pair_id": "001",
+      "run_pair": [
+        "20261112-193900-agent-architecture-m30-r1",
+        "20261210-055855-agent-architecture-m30-r1"
+      ],
+      "item": "grade-s1/q1"
+    },
+    {
+      "pair_id": "002",
+      "run_pair": [
+        "20261112-193900-agent-architecture-m30-r1",
+        "20261210-055855-agent-architecture-m30-r1"
+      ],
+      "item": "grade-s1/q2"
+    },
+    {
+      "pair_id": "003",
+      "run_pair": [
+        "20261112-193900-agent-architecture-m30-r1",
+        "20261210-055855-agent-architecture-m30-r1"
+      ],
+      "item": "grade-s1/q3"
+    },
+    {
+      "pair_id": "004",
+      "run_pair": [
+        "20261112-193900-agent-architecture-m30-r1",
+        "20261210-055855-agent-architecture-m30-r1"
+      ],
+      "item": "grade-s1/q4"
+    },
+    {
+      "pair_id": "005",
+      "run_pair": [
+        "20261112-193900-agent-architecture-m30-r1",
+        "20261210-055855-agent-architecture-m30-r1"
+      ],
+      "item": "grade-s1/q5"
+    },
+    {
+      "pair_id": "006",
+      "run_pair": [
+        "20261112-193900-agent-architecture-m30-r1",
+        "20261210-055855-agent-architecture-m30-r1"
+      ],
+      "item": "grade-s1/q6"
+    },
+    {
+      "pair_id": "007",
+      "run_pair": [
+        "20261112-193900-agent-architecture-m30-r1",
+        "20261210-055855-agent-architecture-m30-r1"
+      ],
+      "item": "grade-s2/q1"
+    },
+    {
+      "pair_id": "008",
+      "run_pair": [
+        "20261112-193900-agent-architecture-m30-r1",
+        "20261210-055855-agent-architecture-m30-r1"
+      ],
+      "item": "grade-s2/q2"
+    },
+    {
+      "pair_id": "009",
+      "run_pair": [
+        "20261112-193900-agent-architecture-m30-r1",
+        "20261210-055855-agent-architecture-m30-r1"
+      ],
+      "item": "grade-s2/q3"
+    },
+    {
+      "pair_id": "010",
+      "run_pair": [
+        "20261112-193900-agent-architecture-m30-r1",
+        "20261210-055855-agent-architecture-m30-r1"
+      ],
+      "item": "grade-s2/q4"
+    },
+    {
+      "pair_id": "011",
+      "run_pair": [
+        "20261112-193900-agent-architecture-m30-r1",
+        "20261210-055855-agent-architecture-m30-r1"
+      ],
+      "item": "grade-s2/q5"
+    },
+    {
+      "pair_id": "012",
+      "run_pair": [
+        "20261112-193900-agent-architecture-m30-r1",
+        "20261210-055855-agent-architecture-m30-r1"
+      ],
+      "item": "grade-s2/q6"
+    },
+    {
+      "pair_id": "013",
+      "run_pair": [
+        "20261112-194458-agent-architecture-m30-r2",
+        "20261210-060542-agent-architecture-m30-r2"
+      ],
+      "item": "grade-s1/q1"
+    },
+    {
+      "pair_id": "014",
+      "run_pair": [
+        "20261112-194458-agent-architecture-m30-r2",
+        "20261210-060542-agent-architecture-m30-r2"
+      ],
+      "item": "grade-s1/q2"
+    },
+    {
+      "pair_id": "015",
+      "run_pair": [
+        "20261112-194458-agent-architecture-m30-r2",
+        "20261210-060542-agent-architecture-m30-r2"
+      ],
+      "item": "grade-s1/q3"
+    },
+    {
+      "pair_id": "016",
+      "run_pair": [
+        "20261112-194458-agent-architecture-m30-r2",
+        "20261210-060542-agent-architecture-m30-r2"
+      ],
+      "item": "grade-s1/q4"
+    },
+    {
+      "pair_id": "017",
+      "run_pair": [
+        "20261112-194458-agent-architecture-m30-r2",
+        "20261210-060542-agent-architecture-m30-r2"
+      ],
+      "item": "grade-s1/q5"
+    },
+    {
+      "pair_id": "018",
+      "run_pair": [
+        "20261112-194458-agent-architecture-m30-r2",
+        "20261210-060542-agent-architecture-m30-r2"
+      ],
+      "item": "grade-s1/q6"
+    },
+    {
+      "pair_id": "019",
+      "run_pair": [
+        "20261112-194458-agent-architecture-m30-r2",
+        "20261210-060542-agent-architecture-m30-r2"
+      ],
+      "item": "grade-s2/q1"
+    },
+    {
+      "pair_id": "020",
+      "run_pair": [
+        "20261112-194458-agent-architecture-m30-r2",
+        "20261210-060542-agent-architecture-m30-r2"
+      ],
+      "item": "grade-s2/q2"
+    },
+    {
+      "pair_id": "021",
+      "run_pair": [
+        "20261112-194458-agent-architecture-m30-r2",
+        "20261210-060542-agent-architecture-m30-r2"
+      ],
+      "item": "grade-s2/q3"
+    },
+    {
+      "pair_id": "022",
+      "run_pair": [
+        "20261112-194458-agent-architecture-m30-r2",
+        "20261210-060542-agent-architecture-m30-r2"
+      ],
+      "item": "grade-s2/q4"
+    },
+    {
+      "pair_id": "023",
+      "run_pair": [
+        "20261112-194458-agent-architecture-m30-r2",
+        "20261210-060542-agent-architecture-m30-r2"
+      ],
+      "item": "grade-s2/q5"
+    },
+    {
+      "pair_id": "024",
+      "run_pair": [
+        "20261112-194458-agent-architecture-m30-r2",
+        "20261210-060542-agent-architecture-m30-r2"
+      ],
+      "item": "grade-s2/q6"
+    }
+  ],
+  "picks": [
+    {
+      "pair_id": "001",
+      "choice": "right",
+      "reason": "The explanation is easier to understand compared to the left",
+      "could_tell": false,
+      "picked_at": "2026-12-11T05:08:16Z"
+    },
+    {
+      "pair_id": "002",
+      "choice": "right",
+      "reason": "The explanation as to why the pick was wrong was more useful and detailed.",
+      "could_tell": true,
+      "picked_at": "2026-12-11T05:08:53Z"
+    },
+    {
+      "pair_id": "003",
+      "choice": "left",
+      "reason": "",
+      "could_tell": true,
+      "picked_at": "2026-12-11T05:09:06Z"
+    },
+    {
+      "pair_id": "004",
+      "choice": "right",
+      "reason": "",
+      "could_tell": true,
+      "picked_at": "2026-12-11T05:09:27Z"
+    },
+    {
+      "pair_id": "005",
+      "choice": "right",
+      "reason": "",
+      "could_tell": true,
+      "picked_at": "2026-12-11T05:09:38Z"
+    },
+    {
+      "pair_id": "006",
+      "choice": "right",
+      "reason": "",
+      "could_tell": false,
+      "picked_at": "2026-12-11T05:09:56Z"
+    },
+    {
+      "pair_id": "007",
+      "choice": "tie",
+      "reason": "",
+      "could_tell": false,
+      "picked_at": "2026-12-11T05:10:18Z"
+    },
+    {
+      "pair_id": "008",
+      "choice": "tie",
+      "reason": "",
+      "could_tell": false,
+      "picked_at": "2026-12-11T05:10:25Z"
+    },
+    {
+      "pair_id": "009",
+      "choice": "right",
+      "reason": "",
+      "could_tell": true,
+      "picked_at": "2026-12-11T05:10:41Z"
+    },
+    {
+      "pair_id": "010",
+      "choice": "left",
+      "reason": "",
+      "could_tell": true,
+      "picked_at": "2026-12-11T05:10:49Z"
+    },
+    {
+      "pair_id": "011",
+      "choice": "left",
+      "reason": "",
+      "could_tell": true,
+      "picked_at": "2026-12-11T05:10:56Z"
+    },
+    {
+      "pair_id": "012",
+      "choice": "left",
+      "reason": "",
+      "could_tell": true,
+      "picked_at": "2026-12-11T05:11:05Z"
+    },
+    {
+      "pair_id": "013",
+      "choice": "right",
+      "reason": "",
+      "could_tell": true,
+      "picked_at": "2026-12-11T05:11:15Z"
+    },
+    {
+      "pair_id": "014",
+      "choice": "tie",
+      "reason": "",
+      "could_tell": false,
+      "picked_at": "2026-12-11T05:11:40Z"
+    },
+    {
+      "pair_id": "015",
+      "choice": "left",
+      "reason": "",
+      "could_tell": false,
+      "picked_at": "2026-12-11T05:11:48Z"
+    },
+    {
+      "pair_id": "016",
+      "choice": "left",
+      "reason": "",
+      "could_tell": true,
+      "picked_at": "2026-12-11T05:11:52Z"
+    },
+    {
+      "pair_id": "017",
+      "choice": "left",
+      "reason": "",
+      "could_tell": true,
+      "picked_at": "2026-12-11T05:11:57Z"
+    },
+    {
+      "pair_id": "018",
+      "choice": "right",
+      "reason": "",
+      "could_tell": true,
+      "picked_at": "2026-12-11T05:12:01Z"
+    },
+    {
+      "pair_id": "019",
+      "choice": "left",
+      "reason": "",
+      "could_tell": true,
+      "picked_at": "2026-12-11T05:12:08Z"
+    },
+    {
+      "pair_id": "020",
+      "choice": "left",
+      "reason": "",
+      "could_tell": true,
+      "picked_at": "2026-12-11T05:12:13Z"
+    },
+    {
+      "pair_id": "021",
+      "choice": "right",
+      "reason": "",
+      "could_tell": false,
+      "picked_at": "2026-12-11T05:12:24Z"
+    },
+    {
+      "pair_id": "022",
+      "choice": "left",
+      "reason": "",
+      "could_tell": false,
+      "picked_at": "2026-12-11T05:12:36Z"
+    },
+    {
+      "pair_id": "023",
+      "choice": "tie",
+      "reason": "",
+      "could_tell": false,
+      "picked_at": "2026-12-11T05:12:41Z"
+    },
+    {
+      "pair_id": "024",
+      "choice": "left",
+      "reason": "",
+      "could_tell": true,
+      "picked_at": "2026-12-11T05:12:47Z"
+    }
+  ],
+  "complete": true,
+  "revealed": {
+    "revealed_at": "2026-12-11T05:15:50Z",
+    "wins": {
+      "c0-baseline": 10,
+      "final": 10
+    },
+    "ties": 4,
+    "non_tie": 20,
+    "p_value": 1.0,
+    "could_tell": {
+      "yes": 15,
+      "pairs": 24,
+      "share": 0.625
+    },
+    "reasons": {
+      "c0-baseline": [
+        {
+          "pair_id": "002",
+          "item": "grade-s1/q2",
+          "reason": "The explanation as to why the pick was wrong was more useful and detailed."
+        }
+      ],
+      "final": [
+        {
+          "pair_id": "001",
+          "item": "grade-s1/q1",
+          "reason": "The explanation is easier to understand compared to the left"
+        }
+      ],
+      "tie": []
+    },
+    "no_reason": 22,
+    "objective": {
+      "c0-baseline": {
+        "grade_verdict_agreement": [
+          1.0,
+          1.0
+        ],
+        "grade_false_wrong": [
+          0.0,
+          0.0
+        ],
+        "grade_misconception_hit": [
+          1.0,
+          1.0
+        ]
+      },
+      "final": {
+        "grade_verdict_agreement": [
+          1.0,
+          1.0
+        ],
+        "grade_false_wrong": [
+          0.0,
+          0.0
+        ],
+        "grade_misconception_hit": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "cost": {
+      "c0-baseline": {
+        "runs": 2,
+        "scenarios": 4,
+        "tokens": [
+          149524,
+          149700,
+          109386,
+          149100
+        ],
+        "output": [
+          3722,
+          3601,
+          3378,
+          3622
+        ],
+        "minutes": [
+          0.46,
+          0.46,
+          0.43,
+          0.46
+        ],
+        "subagents": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          0.165227,
+          0.1662,
+          0.150453,
+          0.165318
+        ]
+      },
+      "final": {
+        "runs": 2,
+        "scenarios": 4,
+        "tokens": [
+          461072,
+          440140,
+          700457,
+          437410
+        ],
+        "output": [
+          14492,
+          14274,
+          14098,
+          14458
+        ],
+        "minutes": [
+          1.93,
+          1.88,
+          1.61,
+          1.66
+        ],
+        "subagents": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "cost": [
+          0.429213,
+          0.420263,
+          0.470427,
+          0.416941
+        ]
+      }
+    }
+  }
+}
