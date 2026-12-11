@@ -128,11 +128,11 @@ TODO
 
 ### Compared with the previous step
 
-TODO
+Compared to the previous step this final review does not push the values from the result much higher. The cost increased due to the influx in subagents being applied and the work that needed to be researched. Due to this the amount of time it took for the process to run was also also increased and took about 15 minutes for t to complete.
 
 ### What I would do next
 
-TODO
+Next I would develop a new subagent that would make it so that the cheatsheet could be reviewed and more customized to the revisions that the user suggests. This way the process can be imporved based on the information a student wants to focus on or save for later.
 
 ## Learning sessions
 
@@ -140,7 +140,7 @@ TODO
 
 **Date:** 12/10/2026
 
-**Topic:** Game Design
+**Topic:**  game-design-basics, level design
 
 This topic focuses on creating game environments that are both visually appealing and functional for players. The four core elements of level design are layout, navigation, obstacles, and objectives. Layout organizes the spaces within a level, while navigation helps players understand where to go and how to progress. Obstacles introduce challenges that players must overcome, while objectives give players goals and motivation to continue playing. Overall, good level design balances visual appearance with gameplay functionality to create an engaging, understandable, and enjoyable player experience.
 
