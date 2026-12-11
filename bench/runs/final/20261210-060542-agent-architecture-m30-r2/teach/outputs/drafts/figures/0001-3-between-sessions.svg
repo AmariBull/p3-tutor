@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" font-family="system-ui, 'Segoe UI', Arial, sans-serif">
+  <title>Why the assistant forgets a student between visits, and what fixes it</title>
+  <desc>Three boxes from left to right. Monday's session context holds the student's chat and is gone when the session ends. An arrow, step 1, program saves, leads to a saved record in the middle, which says training done and stays until deleted. A second arrow, step 2, program loads, leads to Thursday's session context, which starts blank and then holds the record.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f1d1a"/></marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="300" rx="8" fill="#fffdf8" stroke="#e4dfd4"/>
+
+  <text x="105" y="40" text-anchor="middle" font-size="17" font-weight="700" fill="#1f1d1a">Monday</text>
+  <rect x="20" y="50" width="170" height="130" rx="10" fill="#f7ede4" stroke="#9a4517" stroke-width="3"/>
+  <text x="105" y="95" text-anchor="middle" font-size="16" font-weight="700" fill="#9a4517">Context</text>
+  <text x="105" y="125" text-anchor="middle" font-size="15" fill="#1f1d1a">chat with student</text>
+  <line x1="105" y1="184" x2="105" y2="202" stroke="#8c2f39" stroke-width="2.5" stroke-dasharray="4 3"/>
+  <text x="105" y="224" text-anchor="middle" font-size="15" font-weight="700" fill="#8c2f39">Gone when it ends</text>
+
+  <text x="320" y="40" text-anchor="middle" font-size="17" font-weight="700" fill="#1f1d1a">Saved</text>
+  <rect x="235" y="50" width="170" height="130" rx="10" fill="#e7f2e9" stroke="#2f6b3a" stroke-width="3"/>
+  <text x="320" y="95" text-anchor="middle" font-size="16" font-weight="700" fill="#2f6b3a">Record</text>
+  <text x="320" y="125" text-anchor="middle" font-size="15" fill="#1f1d1a">training done</text>
+  <line x1="320" y1="184" x2="320" y2="202" stroke="#2f6b3a" stroke-width="2.5"/>
+  <text x="320" y="224" text-anchor="middle" font-size="15" font-weight="700" fill="#2f6b3a">Stays until deleted</text>
+
+  <text x="535" y="40" text-anchor="middle" font-size="17" font-weight="700" fill="#1f1d1a">Thursday</text>
+  <rect x="450" y="50" width="170" height="130" rx="10" fill="#f7ede4" stroke="#9a4517" stroke-width="3"/>
+  <text x="535" y="95" text-anchor="middle" font-size="16" font-weight="700" fill="#9a4517">Context</text>
+  <text x="535" y="125" text-anchor="middle" font-size="15" fill="#1f1d1a">starts blank, then</text>
+  <text x="535" y="147" text-anchor="middle" font-size="15" fill="#1f1d1a">holds the record</text>
+
+  <line x1="192" y1="115" x2="232" y2="115" stroke="#1f1d1a" stroke-width="3" marker-end="url(#ah)"/>
+  <line x1="407" y1="115" x2="447" y2="115" stroke="#1f1d1a" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="212" y="270" text-anchor="middle" font-size="14" font-weight="700" fill="#1f1d1a">1: program saves</text>
+  <text x="427" y="270" text-anchor="middle" font-size="14" font-weight="700" fill="#1f1d1a">2: program loads</text>
+</svg>

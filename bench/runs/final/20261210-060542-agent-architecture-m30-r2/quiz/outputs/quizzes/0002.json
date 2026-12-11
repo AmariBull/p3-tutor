@@ -1,0 +1,59 @@
+{
+  "id": "0002",
+  "objective": "O4",
+  "title": "Workflows and agents: who decides the next step?",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Which statement correctly tells a workflow apart from an agent?",
+      "options": [
+        {"id": "a", "text": "A workflow answers from the model's own text, while an agent uses tools"},
+        {"id": "b", "text": "A workflow calls the model once, while an agent calls the model many times"},
+        {"id": "c", "text": "A workflow's steps are set in code, while an agent's model picks its steps"},
+        {"id": "d", "text": "A workflow needs a person to approve each step, while an agent runs alone"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "short",
+      "objective": "O4",
+      "stem": "In a fixed workflow, what decides which step runs after the current one finishes?"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "A system is an agent whenever it calls the language model more than once to finish a request.",
+      "options": [
+        {"id": "a", "text": "True"},
+        {"id": "b", "text": "False"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "objective": "O4",
+      "stem": "Which makerspace task has steps you can write down in advance, so that fixed code can run it without the model choosing what to do next?",
+      "options": [
+        {"id": "a", "text": "Helping a student pick a machine for a vague project, deciding what to ask and which manuals to read"},
+        {"id": "b", "text": "Booking a machine once the student has named the machine and the time"},
+        {"id": "c", "text": "Finding out why a print failed by trying manuals, logs and past bookings"},
+        {"id": "d", "text": "Handling one request that mixes training, scheduling and safety questions"}
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O4",
+      "stem": "In a few words, what kind of task makes an agent worth its extra cost compared with a fixed workflow?"
+    },
+    {
+      "id": "q6",
+      "type": "short",
+      "objective": "O4",
+      "stem": "Your sponsor's model budget is small. What extra model work does an agent do at each step that a fixed workflow skips, which makes the agent cost more per request?"
+    }
+  ]
+}

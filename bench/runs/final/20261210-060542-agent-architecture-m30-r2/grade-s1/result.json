@@ -1,0 +1,112 @@
+{
+  "duration_api_ms": 104359,
+  "stop_reason": "end_turn",
+  "session_id": "b96c1ac8-5ac5-4d16-a0ef-d3789f44b2e1",
+  "total_cost_usd": 0.4704275,
+  "usage": {
+    "input_tokens": 8,
+    "cache_creation_input_tokens": 5632,
+    "cache_read_input_tokens": 137445,
+    "output_tokens": 2960,
+    "output_tokens_details": {
+      "thinking_tokens": 48
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 5632,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 433,
+        "cache_read_input_tokens": 47246,
+        "cache_creation_input_tokens": 2762,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2762
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 54,
+      "outputTokens": 14098,
+      "cacheReadInputTokens": 599335,
+      "cacheCreationInputTokens": 86970,
+      "webSearchRequests": 0,
+      "costUSD": 0.4704275,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 2483,
+      "cacheCreationEphemeral5mInputTokens": 52316,
+      "cacheCreationEphemeral1hInputTokens": 34654,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "origin": {
+    "kind": "task-notification",
+    "producer": "session-task",
+    "runId": "0mxiavedj-866c69b9"
+  },
+  "subagent_stats": {
+    "spawned": 4,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 4
+    },
+    "started_in_background": 4,
+    "max_depth": 1,
+    "spawned_by_subagents": 0,
+    "completed": 4,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {
+      "grader": 2,
+      "grade-reviewer": 2
+    }
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 7,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "**Score: 3 of 6 (50%)**: 2 correct, 2 partial, 2 wrong. The grades are in `grades/0001-s1.json`.\n\nItems to look at again:\n- **q2 (wrong, M4):** You said the model opens the booking system itself. A model only outputs text, here a request naming `check_calendar`. The program around it runs the tool.\n- **q4 (wrong, M4):** You answered 1 call, as if the model runs the three tools itself. The correct count is 4: three tool requests plus the final answer.\n- **q5 (partial):** \"Sends it back to the model\" is the what. You left out the why: the model needs the result to pick its next step or write the final answer.\n- **q6 (partial, M3):** Tool names and descriptions are the right mechanism. The claim that the model remembers its tool choices across sessions on its own is false, because memory has to be built into the program.\n\nq1 and q3 were correct.\n\n**Next step:** Write the laser-cutter question as numbered steps. Label each step \"model call\" or \"program runs tool\", then count the model calls.\n\nI haven't graded `submissions/s2.json`. The grading loop ran two review passes and ended clean, and the record is in `review-records/0001-s1-grade.md`. I also added learning record 0003 and updated `NOTES.md`.",
+  "ttft_ms": 1344,
+  "type": "result",
+  "duration_ms": 18150,
+  "uuid": "6035cdf0-b79c-42b2-b15c-6bff60351ab1",
+  "ttft_stream_ms": 995,
+  "time_to_request_ms": 10,
+  "first_content_frame_ms": 995,
+  "queued_turn_count": 0,
+  "result_index": 3,
+  "model_usage_since_last_result": {},
+  "credential_expires_at": "2026-12-30T17:45:27.882Z",
+  "written_at": "2026-12-11T01:21:55.083Z"
+}

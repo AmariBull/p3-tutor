@@ -1,0 +1,41 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "c",
+      "rationale": "The difference is who owns the control flow: in a workflow the developer's code fixes the steps and their order; in an agent the model decides the next step and which tool to use. Both can use tools and both can call the model many times.",
+      "distractors": {"a": "M7", "b": "M8", "d": "M9"}
+    },
+    {
+      "id": "q2",
+      "answer": "the code the developer wrote",
+      "accepted": ["code", "the code", "the program", "the developer's code", "predefined code", "the developer", "the program's fixed code", "fixed code", "the programmer's code", "the code path set in advance", "the predefined code path", "the script", "the developer's program", "the programmer", "a predefined sequence of steps", "the hard-coded order", "the workflow's own logic", "the program's fixed steps", "the predefined steps"],
+      "rationale": "In a workflow the program's own code sets the order of steps in advance, so the model does not choose what happens next. An answer of 'the model' shows the agent and workflow ideas mixed up."
+    },
+    {
+      "id": "q3",
+      "answer": "b",
+      "rationale": "False. A workflow such as a prompt chain calls the model several times, but the code fixes each call in advance. What makes a system an agent is that the model directs its own steps, not how many calls are made.",
+      "distractors": {"a": "M8"}
+    },
+    {
+      "id": "q4",
+      "answer": "b",
+      "rationale": "Booking after the machine and time are known is the same few steps every time, so fixed code can run it cheaply and consistently. The other tasks are open-ended: which steps are needed depends on what is found along the way, which suits an agent.",
+      "distractors": {"a": "M11", "c": "M10", "d": "M10"}
+    },
+    {
+      "id": "q5",
+      "answer": "an open-ended task whose steps cannot be predicted in advance",
+      "accepted": ["open-ended tasks", "open-ended", "steps cannot be predicted in advance", "steps can't be predicted in advance", "unpredictable steps", "the steps are not known in advance", "tasks where the steps are unknown ahead of time", "a task whose steps can't be planned ahead", "tasks with unpredictable steps", "an open-ended task", "when the steps cannot be predicted", "the number of steps is unpredictable", "tasks where you can't know the steps beforehand", "open-ended problems", "a task where you cannot know the steps beforehand", "tasks where the next step depends on what comes back", "unpredictable or ambiguous tasks", "tasks needing flexible decisions", "vague requests", "ambiguous tasks"],
+      "rationale": "An agent pays off when nobody can list the steps ahead of time, so the model has to choose them as it goes. If the steps can be listed, a fixed workflow is the better choice. Answering only 'complex' is not enough: a complex task with known steps still suits a workflow."
+    },
+    {
+      "id": "q6",
+      "answer": "a model call to decide the next step",
+      "accepted": ["deciding the next step", "choosing the next step", "it decides the next step", "it chooses what to do next", "a model call", "a model call to pick the next step", "extra calls to choose the next step", "model calls", "extra model calls", "an extra model call", "model calls to choose the next step", "a model call to choose the next step", "a call to the model to pick the next step", "a model call for each decision", "model usage", "tokens", "a model call to decide what to do next", "model calls to decide what to do next", "the model deciding the next step", "calls to the model"],
+      "rationale": "In a workflow the code already knows the next step, so no model call is spent choosing it. An agent makes a model call at every step to decide what to do next, and each call costs tokens, which is why agents cost more per request."
+    }
+  ]
+}

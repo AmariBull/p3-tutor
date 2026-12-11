@@ -1,0 +1,40 @@
+{
+  "id": "0002",
+  "items": [
+    {
+      "id": "q1",
+      "answer": "b",
+      "rationale": "The model keeps nothing between calls or sessions; it sees only the text in the current request. Anything from Monday must be saved by the program and loaded again. Options a and c treat the model or window as persistent storage."
+    },
+    {
+      "id": "q2",
+      "answer": 4250,
+      "tolerance": 0,
+      "rationale": "Step 1 sends 1,050; step 2 sends 1,050 + 300 = 1,350; step 3 sends 1,350 + 500 = 1,850. Total 1,050 + 1,350 + 1,850 = 4,250. An answer of 1,850 counts only the last call and misses that the transcript is re-sent every step; 1,850 is the size of the final transcript, not the tokens sent in total."
+    },
+    {
+      "id": "q3",
+      "answer": "c",
+      "rationale": "Long documents stay outside the context; chunks are indexed and a search tool fetches only the best few into the context. Putting everything in the prompt costs tokens on every call and crowds the window; discarding pages loses information; the model cannot write manuals it was never given."
+    },
+    {
+      "id": "q4",
+      "answer": "The chunk has lost its subject, so nothing links it to the laser cutter; add the machine name and section title (context) to the chunk before indexing.",
+      "accepted": [
+        "It doesn't say which machine, so the search can't match it; prepend the machine name to the chunk",
+        "The chunk lacks context about the machine; add the machine name and section title to every chunk",
+        "Chunk is missing the machine name so it won't match the query; fix by prepending context such as the machine and section"
+      ],
+      "rationale": "A chunk pulled out of its manual can lose what it is about. Fix: prepend the machine name and section title (contextual retrieval). A fix of enlarging the context window or loading all manuals does not address the cause."
+    },
+    {
+      "id": "q5",
+      "answer": "Training status is a must-be-correct fact with a clear shape, so the program stores and loads it reliably; a soft preference is flexible and low-risk, so a note the model writes is fine.",
+      "accepted": [
+        "Training status must be accurate and structured so the program handles it; preferences are soft and can be left to the model's notes",
+        "Safety-critical facts should not depend on the model remembering to write them; a style preference is low-stakes"
+      ],
+      "rationale": "Program-managed records are predictable and testable, right for facts that must be correct. Model-written notes are flexible but can be missed or stale, which is acceptable for soft preferences."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "0002",
+  "objective": "O3",
+  "title": "Context and memory in an agent",
+  "items": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "A student chats with your makerspace assistant on Monday and starts a brand-new session on Thursday. The program saved nothing from Monday. What can the model use on Thursday?",
+      "options": [
+        {"id": "a", "text": "Monday's transcript, because the model keeps every session it has had"},
+        {"id": "b", "text": "Only the text in Thursday's request, which holds no Monday content"},
+        {"id": "c", "text": "Monday's transcript, because the window stays full until it is cleared"},
+        {"id": "d", "text": "Only the student's question, since the system prompt resets each day"}
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "numeric",
+      "objective": "O3",
+      "stem": "An agent's fixed overhead (system prompt plus tool descriptions) is 1,000 tokens and the student's question is 50 tokens. Step 1 sends just those. Step 2 adds 300 tokens (a tool call and its result) to the transcript. Step 3 adds another 500 tokens. The program re-sends the whole transcript at every step. How many tokens are sent to the model in total across the three calls?",
+      "unit": "tokens"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "objective": "O3",
+      "stem": "The makerspace has 500 pages of machine manuals, and each student question needs only a few of them. Which design is the best way to let the assistant answer from the manuals?",
+      "options": [
+        {"id": "a", "text": "Put all 500 pages in the system prompt so they are always available"},
+        {"id": "b", "text": "Shrink each manual to one paragraph and discard the full pages"},
+        {"id": "c", "text": "Split them into chunks, index them, and give the model a search tool"},
+        {"id": "d", "text": "Have the model write the manuals into its notes at first startup"}
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "objective": "O3",
+      "stem": "A manual chunk reads only: \"Replace the filter every 40 hours.\" It never names the machine. In one or two sentences, why might a search for the laser cutter's filter schedule miss this chunk, and what is one fix?"
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "objective": "O3",
+      "stem": "For the makerspace assistant, a student's training status goes in a program-managed record, while \"this student prefers short answers\" can go in a model-written note. In one or two sentences, why the different treatment?"
+    }
+  ]
+}

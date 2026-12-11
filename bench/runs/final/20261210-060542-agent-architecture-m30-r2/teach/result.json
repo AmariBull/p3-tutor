@@ -1,0 +1,129 @@
+{
+  "duration_api_ms": 546942,
+  "stop_reason": "end_turn",
+  "session_id": "86699c92-70ab-4b29-862f-cfac1f7c2493",
+  "total_cost_usd": 2.0374708999999998,
+  "usage": {
+    "input_tokens": 14,
+    "cache_creation_input_tokens": 44829,
+    "cache_read_input_tokens": 746884,
+    "output_tokens": 26146,
+    "output_tokens_details": {
+      "thinking_tokens": 1340
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 44829,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 646,
+        "cache_read_input_tokens": 149073,
+        "cache_creation_input_tokens": 1935,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1935
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 96,
+      "outputTokens": 81652,
+      "cacheReadInputTokens": 2518691,
+      "cacheCreationInputTokens": 285758,
+      "webSearchRequests": 0,
+      "costUSD": 1.9864571,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 11993,
+      "cacheCreationEphemeral5mInputTokens": 150104,
+      "cacheCreationEphemeral1hInputTokens": 135654,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-haiku-5-5": {
+      "inputTokens": 73458,
+      "outputTokens": 7336,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "webSearchRequests": 4,
+      "costUSD": 0.0510138,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 3188,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 0,
+      "canonicalModel": "claude-haiku-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "origin": {
+    "kind": "task-notification",
+    "producer": "session-task",
+    "runId": "0mxiamq0s-f8c88fce"
+  },
+  "subagent_stats": {
+    "spawned": 4,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 4
+    },
+    "started_in_background": 4,
+    "max_depth": 1,
+    "spawned_by_subagents": 0,
+    "completed": 4,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {
+      "visual-designer": 1,
+      "references-finder": 1,
+      "lesson-reviewer": 2
+    }
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 14,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "The lesson is written: `lessons/0001-context-and-memory-in-an-agent.html`, 30 minutes, objective O3. It runs about 4,100 words by the reviewer's estimate. I didn't render the page or run any checks on it myself.\n\nIt covers four things:\n- **Context window:** what goes into it, and why tokens set both the limit and the cost.\n- **Between steps:** the program keeps the transcript and re-sends it every step. A worked token tally shows 12,660 tokens sent in total for what is really about 4,850 tokens of content.\n- **Between sessions:** the model keeps nothing, so you save program-managed records and model-written notes (Anthropic's memory tool).\n- **Retrieval:** chunking, keyword versus embedding search, and why a chunk needs context.\n\nYou finish with a sort exercise for the makerspace assistant: should each piece of information go in context, in saved records or notes, or in a searchable manual? The examples use a student's exam sheet, a recipe card and a recipe box.\n\nThe lesson includes four figures, practice checks with instant feedback, and five cited sources. I ran the review loop for two passes and fixed what came up. `review-records/0001-lesson.md` lists each fix. I left one thing unchanged on purpose: Figure 4, the three-place map, sits in the practice section rather than earlier.\n\n**Quiz:** quiz 0002 (five items on O3) is ready, with its key. Ask me when you want to take it. The quiz keys I wrote use no misconception ids, because I couldn't read `keys/0001.json` to see which ids already exist.\n\n**Other files:** I created `RESOURCES.md`, added a line to `NOTES.md`, and wrote `review-records/0001-lesson.md`. I didn't write a cheat sheet this time.\n\nYou can ask me about any part of the lesson in the chat.\n\n**Question for you:** do you want a one-page cheat sheet of the three-place rule for your design review?",
+  "ttft_ms": 3779,
+  "type": "result",
+  "duration_ms": 136546,
+  "uuid": "ca22a1ad-f41a-4978-8f9a-5198d7b2615b",
+  "ttft_stream_ms": 2014,
+  "time_to_request_ms": 19,
+  "first_content_frame_ms": 2015,
+  "queued_turn_count": 0,
+  "result_index": 4,
+  "model_usage_since_last_result": {},
+  "credential_expires_at": "2026-12-30T17:45:27.882Z",
+  "written_at": "2026-12-11T01:17:33.091Z"
+}

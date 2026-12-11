@@ -1,0 +1,111 @@
+{
+  "duration_api_ms": 163887,
+  "stop_reason": "end_turn",
+  "session_id": "600f17f3-ba86-4d3c-9857-7beb2c020504",
+  "total_cost_usd": 0.5630198000000001,
+  "usage": {
+    "input_tokens": 16,
+    "cache_creation_input_tokens": 17186,
+    "cache_read_input_tokens": 376010,
+    "output_tokens": 11236,
+    "output_tokens_details": {
+      "thinking_tokens": 1361
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 17186,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 493,
+        "cache_read_input_tokens": 60949,
+        "cache_creation_input_tokens": 2334,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2334
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 36,
+      "outputTokens": 23555,
+      "cacheReadInputTokens": 573143,
+      "cacheCreationInputTokens": 79276,
+      "webSearchRequests": 0,
+      "costUSD": 0.5630198000000001,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 6364,
+      "cacheCreationEphemeral5mInputTokens": 31347,
+      "cacheCreationEphemeral1hInputTokens": 47929,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "origin": {
+    "kind": "task-notification",
+    "producer": "session-task",
+    "runId": "0mxiardpz-88022ebe"
+  },
+  "subagent_stats": {
+    "spawned": 2,
+    "requested": {
+      "background": 0,
+      "foreground": 1,
+      "unset": 1
+    },
+    "started_in_background": 1,
+    "max_depth": 1,
+    "spawned_by_subagents": 0,
+    "completed": 2,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {
+      "quiz-reviewer": 2
+    }
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 16,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "Quiz 0002 is written, on objective O4 (\"Tell workflows and agents apart by who owns the control flow, and decide when a fixed workflow is the better choice\").\n\n**Open in a browser:** `quiz-pages/0002.html`\n\nIt has six items:\n- **Multiple choice:** 2 items, q1 and q4. Both have four options, and q4 is a makerspace scenario.\n- **True/false:** 1 item, q3.\n- **Short answer:** 3 items, q2, q5 and q6.\n\nYou can answer it on the page, take it here in the chat, or hand in answers to be graded. On the page, \"Show my answers\" lists them for you to paste into the chat.\n\n- **Ahead of the lessons:** there is no lesson on O4 yet, so I wrote the quiz from the standard workflow-versus-agent distinction.\n- **Misconception ids:** I couldn't read `keys/0001.json`, so I used M7 to M11 for this quiz's misconceptions. They are new ids, and the key doesn't define them. If any of them collides with an id the workspace already uses, tell me.\n- **Review:** two review passes ran, and I fixed what they found. The record is in `review-records/0002-quiz.md`.\n\nFiles written:\n- `quizzes/0002.json`\n- `keys/0002.json`\n- `quiz-pages/0002.html`\n- `review-records/0002-quiz.md`\n- `drafts/0002-quiz.json` and `drafts/0002-key.json`",
+  "ttft_ms": 10444,
+  "type": "result",
+  "duration_ms": 92535,
+  "uuid": "b349f4c1-3bec-4746-b72e-27c0c0756907",
+  "ttft_stream_ms": 1218,
+  "time_to_request_ms": 13,
+  "first_content_frame_ms": 1218,
+  "queued_turn_count": 0,
+  "result_index": 1,
+  "model_usage_since_last_result": {},
+  "credential_expires_at": "2026-12-30T17:45:27.882Z",
+  "written_at": "2026-12-11T01:20:18.498Z"
+}

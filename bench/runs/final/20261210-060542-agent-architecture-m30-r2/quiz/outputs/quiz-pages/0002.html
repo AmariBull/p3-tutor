@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workflows and agents: who decides the next step?</title>
+<style>
+  body { max-width: 42rem; margin: 0 auto; padding: 2rem 1rem; font-family: Georgia, serif; line-height: 1.6; color: #222; background: #fafaf7; }
+  h1 { margin-bottom: .2rem; }
+  .meta { color: #555; margin-bottom: 1.5rem; }
+  .card { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 1rem 1.2rem; margin: 1rem 0; }
+  .label { font: 600 .75rem/1 system-ui, sans-serif; text-transform: uppercase; letter-spacing: .05em; color: #6a4c93; }
+  .stem { margin: .4rem 0 .6rem; font-weight: 600; }
+  label.opt { display: block; padding: .25rem 0; cursor: pointer; }
+  input[type=text] { width: 100%; box-sizing: border-box; padding: .5rem; font: inherit; border: 1px solid #bbb; border-radius: 6px; }
+  button { font: 600 1rem system-ui, sans-serif; padding: .6rem 1.2rem; border: 0; border-radius: 6px; background: #6a4c93; color: #fff; cursor: pointer; }
+  #out { white-space: pre-wrap; background: #fff; border: 1px dashed #6a4c93; border-radius: 8px; padding: 1rem; margin-top: 1rem; display: none; font-family: ui-monospace, Consolas, monospace; }
+</style>
+</head>
+<body>
+<main>
+<h1>Workflows and agents: who decides the next step?</h1>
+<p class="meta">Objective O4: Tell workflows and agents apart by who owns the control flow, and decide when a fixed workflow is the better choice.<br>
+6 items: 2 multiple choice, 1 true/false, 3 short answer.</p>
+
+<div class="card" data-id="q1" data-type="mcq">
+  <span class="label">1 · Multiple choice</span>
+  <p class="stem">Which statement correctly tells a workflow apart from an agent?</p>
+  <label class="opt"><input type="radio" name="q1" value="a"> A workflow answers from the model's own text, while an agent uses tools</label>
+  <label class="opt"><input type="radio" name="q1" value="b"> A workflow calls the model once, while an agent calls the model many times</label>
+  <label class="opt"><input type="radio" name="q1" value="c"> A workflow's steps are set in code, while an agent's model picks its steps</label>
+  <label class="opt"><input type="radio" name="q1" value="d"> A workflow needs a person to approve each step, while an agent runs alone</label>
+</div>
+
+<div class="card" data-id="q2" data-type="short">
+  <span class="label">2 · Short answer</span>
+  <p class="stem">In a fixed workflow, what decides which step runs after the current one finishes?</p>
+  <input type="text" name="q2" aria-label="Answer to question 2">
+</div>
+
+<div class="card" data-id="q3" data-type="mcq">
+  <span class="label">3 · True/false</span>
+  <p class="stem">A system is an agent whenever it calls the language model more than once to finish a request.</p>
+  <label class="opt"><input type="radio" name="q3" value="a"> True</label>
+  <label class="opt"><input type="radio" name="q3" value="b"> False</label>
+</div>
+
+<div class="card" data-id="q4" data-type="mcq">
+  <span class="label">4 · Multiple choice</span>
+  <p class="stem">Which makerspace task has steps you can write down in advance, so that fixed code can run it without the model choosing what to do next?</p>
+  <label class="opt"><input type="radio" name="q4" value="a"> Helping a student pick a machine for a vague project, deciding what to ask and which manuals to read</label>
+  <label class="opt"><input type="radio" name="q4" value="b"> Booking a machine once the student has named the machine and the time</label>
+  <label class="opt"><input type="radio" name="q4" value="c"> Finding out why a print failed by trying manuals, logs and past bookings</label>
+  <label class="opt"><input type="radio" name="q4" value="d"> Handling one request that mixes training, scheduling and safety questions</label>
+</div>
+
+<div class="card" data-id="q5" data-type="short">
+  <span class="label">5 · Short answer</span>
+  <p class="stem">In a few words, what kind of task makes an agent worth its extra cost compared with a fixed workflow?</p>
+  <input type="text" name="q5" aria-label="Answer to question 5">
+</div>
+
+<div class="card" data-id="q6" data-type="short">
+  <span class="label">6 · Short answer</span>
+  <p class="stem">Your sponsor's model budget is small. What extra model work does an agent do at each step that a fixed workflow skips, which makes the agent cost more per request?</p>
+  <input type="text" name="q6" aria-label="Answer to question 6">
+</div>
+
+<button type="button" id="show">Show my answers</button>
+<div id="out" aria-live="polite"></div>
+</main>
+<script>
+  document.getElementById('show').addEventListener('click', function () {
+    var lines = [];
+    document.querySelectorAll('.card').forEach(function (card) {
+      var id = card.getAttribute('data-id');
+      var val = '';
+      if (card.getAttribute('data-type') === 'mcq') {
+        var c = card.querySelector('input[type=radio]:checked');
+        val = c ? c.value : '';
+      } else {
+        val = card.querySelector('input[type=text]').value.trim();
+      }
+      lines.push(id + ': ' + val);
+    });
+    var out = document.getElementById('out');
+    out.textContent = lines.join('\n') + '\n\nPaste these answers into the chat to have them graded.';
+    out.style.display = 'block';
+  });
+</script>
+</body>
+</html>
